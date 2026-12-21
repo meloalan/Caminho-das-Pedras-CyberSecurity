@@ -103,6 +103,8 @@ As condições comerciais e técnicas mudam. Antes de criar uma conta, baixar so
 | 13 | [Dashboards úteis para SOC](lab-13-dashboards/README.md) | Painel com indicadores acionáveis e limites |
 | 14 | [Projeto Final SOC End-to-End](projeto-final-soc/README.md) | Repositório-portfólio reproduzível e relatório final |
 
+**Lab extra:** [Introdução à análise estática de arquivos](lab-extra-malware-analysis/README.md) — hashing, inspeção de conteúdo e evidências em VM isolada, usando exclusivamente um arquivo benigno. Roteiro opcional, ainda não executado.
+
 Os seis roteiros detalhados anteriores foram preservados e conectados às etapas: [4625](01-EventID-4625/README.md), [4720](02-EventID-4720/README.md), [Sysmon Event ID 1](03-Sysmon-EventID-1/README.md), [correlação de logins](04-BruteForce-Login-Sucesso/README.md), [coleta Sentinel](05-Microsoft-Sentinel/README.md) e [hunting de PowerShell](06-Threat-Hunting/README.md). São referências de aprofundamento e variações opcionais, não uma trilha paralela obrigatória.
 
 ## Fluxo de eventos
