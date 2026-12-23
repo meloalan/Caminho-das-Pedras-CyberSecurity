@@ -53,3 +53,7 @@ Evite tomar porcentagem de simulado como previsão garantida de nota oficial, es
 Uma credencial sem prática não comprova que alguém consegue operar uma ferramenta. Registre projetos reproduzíveis, decisões, resultados, limites, documentação e comunicação. Após a certificação, pratique os tópicos menos familiares, monitore renovação e aprofunde a especialidade. Nunca publique dados de clientes, questões reais protegidas ou credenciais de acesso.
 
 [Ver os guias por área](README.md) · [Roadmap de 20 especialidades](../14-Roadmap/certificacoes-por-area.md)
+
+## 8. Avalie profundidade antes de pagar pela prova
+
+Escolha três situações da área e explique, sem consultar material, qual problema existe, como seria avaliado, quais controles se aplicam e como testar eficácia. Para prova prática, reproduza um laboratório em ambiente limpo e registre erros. Para governança, explique critério, evidência, proprietário e decisão. O objetivo é aplicar conhecimento a cenário novo, não repetir definições.

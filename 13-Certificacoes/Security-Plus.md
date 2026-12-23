@@ -18,9 +18,9 @@ Relacionar redes, IAM, criptografia, risco, hardening, resposta e governança a 
 
 ## Labs relacionados
 
-- [Lab 01 — Falhas de autenticação (4625)](../12-Labs-Praticos/01-EventID-4625/README.md)
-- [Lab 02 — Criação de usuário (4720)](../12-Labs-Praticos/02-EventID-4720/README.md)
-- [Lab 04 — Falhas seguidas de login com sucesso](../12-Labs-Praticos/04-BruteForce-Login-Sucesso/README.md)
+- [Lab 01: Falhas de autenticação (4625)](../12-Labs-Praticos/01-EventID-4625/README.md)
+- [Lab 02: Criação de usuário (4720)](../12-Labs-Praticos/02-EventID-4720/README.md)
+- [Lab 04: Falhas seguidas de login com sucesso](../12-Labs-Praticos/04-BruteForce-Login-Sucesso/README.md)
 
 ## Checklist de estudos
 
@@ -64,3 +64,29 @@ Estude políticas, avaliação de riscos, terceiros, evidências de controle e c
 Use o [catálogo oficial Security+](https://www.comptia.org/en-us/certifications/security/) para confirmar a versão ativa. A referência SY0-701 do material original é histórica caso uma edição posterior já esteja disponível.
 
 **Próximos passos:** [CySA+](CySA-Plus.md), [PenTest+](PenTest-Plus.md), [SecurityX](SecurityX.md), [SSCP](ISC2-SSCP.md).
+
+## Cenário integrado: risco e defesa em profundidade
+
+Uma empresa fictícia mantém aplicação interna, banco e contas administrativas. A configuração que concede privilégios excessivos é vulnerabilidade; o uso indevido de credenciais representa uma ameaça; o impacto pode incluir exposição, alteração ou indisponibilidade. MFA reduz parte do risco de credenciais, RBAC limita autorização, segmentação restringe caminhos, logs apoiam detecção e backup testado ajuda recuperação.
+
+### Criptografia e confiança
+
+Criptografia simétrica utiliza chave compartilhada para operações de proteção e recuperação; assimétrica utiliza par de chaves. Hash produz resumo para verificar integridade com referência confiável. Assinatura digital permite verificar origem e integridade, conforme implementação. Certificados vinculam identidade a chave pública dentro de modelo de confiança.
+
+| Necessidade | Controle |
+| --- | --- |
+| Proteger confidencialidade em trânsito | TLS corretamente configurado |
+| Verificar se arquivo foi alterado | Hash comparado à referência |
+| Verificar origem e integridade de mensagem | Assinatura digital |
+| Limitar acesso a função administrativa | RBAC e menor privilégio |
+
+### Vulnerabilidades e resposta
+
+CVSS representa severidade técnica, não risco completo. Combine exposição, criticidade, exploração conhecida e controles compensatórios. Um IDS detecta condições suspeitas; IPS pode bloquear. EDR oferece visibilidade e proteção de endpoints; SIEM correlaciona telemetria. Em incidentes, registre evidências e escopo antes de conter.
+
+### Questões autorais comentadas
+
+1. IDS bloqueia automaticamente? **Não.** Sua função típica é detectar; IPS pode interferir.
+2. Assinatura digital mantém conteúdo secreto? **Não.** Verifica origem e integridade.
+3. Qual objetivo limita perda temporal de dados? **RPO.**
+4. CVSS mais alto significa necessariamente maior prioridade? **Não.** O contexto de risco pode alterar prioridade.

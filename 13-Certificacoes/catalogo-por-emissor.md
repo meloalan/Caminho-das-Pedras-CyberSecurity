@@ -119,7 +119,7 @@ Compare as credenciais sem presumir equivalência de dificuldade, reconhecimento
 | Guia | Nome | Nível orientativo |
 | --- | --- | --- |
 | [AWS-Cloud-Practitioner](AWS-Cloud-Practitioner.md) | AWS Certified Cloud Practitioner | Fundamentos |
-| [AWS-Security-Specialty](AWS-Security-Specialty.md) | AWS Certified Security – Specialty | Avançado |
+| [AWS-Security-Specialty](AWS-Security-Specialty.md) | AWS Certified Security: Specialty | Avançado |
 
 ## Cloud Security Alliance
 

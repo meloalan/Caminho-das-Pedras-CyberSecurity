@@ -47,7 +47,7 @@ flowchart TD
 | Cyber Threat Intelligence (CTI) | CC, Security+ | GCTI | GCTI + experiência em inteligência; CISSP para visão ampla |
 | Pentest / Red Team | CC, eJPT | PNPT, PenTest+ ou OSCP/OSCP+ | OSEP, OSWE ou GXPN conforme especialidade |
 | Gestão de vulnerabilidades | CC, Security+ | CySA+ ou PenTest+ | SecurityX, CISSP (governança técnica) |
-| Cloud Security | AZ-900 ou AWS Cloud Practitioner | SC-500, AWS Security – Specialty ou CCSK | CCSP; SC-100 para arquitetura Microsoft |
+| Cloud Security | AZ-900 ou AWS Cloud Practitioner | SC-500, AWS Security: Specialty ou CCSK | CCSP; SC-100 para arquitetura Microsoft |
 | Segurança de redes | Network+ ou CCNA | CCNP Security, GCIA | CCIE Security ou CISSP conforme função |
 | IAM / PAM | CC, SC-900 | SC-300 ou certificação do fornecedor PAM utilizado | CISSP ou SC-100 (arquitetura) |
 | AppSec | CC, fundamentos de desenvolvimento | BSCP ou CSSLP (se elegível) | OSWE ou CSSLP conforme foco |
@@ -127,9 +127,9 @@ Quem passa em exames ISC2 de nível avançado sem cumprir experiência pode veri
 - [ISACA](https://www.isaca.org/credentialing).
 - [OffSec](https://www.offsec.com/), [INE Security](https://security.ine.com/) e [TCM Security](https://certifications.tcm-sec.com/).
 - [Security Blue Team](https://www.securityblue.team/).
-- [AWS Certification](https://aws.amazon.com/certification/), [Cloud Security Alliance — CCSK](https://cloudsecurityalliance.org/education/ccsk) e [Cisco Certifications](https://www.cisco.com/site/us/en/learn/training-certifications/certifications/index.html).
+- [AWS Certification](https://aws.amazon.com/certification/), [Cloud Security Alliance: CCSK](https://cloudsecurityalliance.org/education/ccsk) e [Cisco Certifications](https://www.cisco.com/site/us/en/learn/training-certifications/certifications/index.html).
 - [Linux Foundation Training & Certification](https://training.linuxfoundation.org/).
-- [PortSwigger Web Security Academy — BSCP](https://portswigger.net/web-security/certification).
+- [PortSwigger Web Security Academy: BSCP](https://portswigger.net/web-security/certification).
 - [IAPP](https://iapp.org/certify/) e [ISO/IEC 27001](https://www.iso.org/standard/27001).
 
 Os catálogos são pontos de partida; preços, códigos de exames, disponibilidade regional, requisitos e nomenclaturas podem mudar. Certificados de curso e credenciais profissionais não são necessariamente equivalentes.

@@ -111,7 +111,7 @@ Preços, disponibilidade, políticas e objetivos mudam. Consulte os catálogos o
 | [AZ-900](AZ-900.md) | Fundamentos | Azure Fundamentals |
 | [AWS-Cloud-Practitioner](AWS-Cloud-Practitioner.md) | Fundamentos | AWS Certified Cloud Practitioner |
 | [SC-500](SC-500.md) | Intermediário | Cloud and AI Security Engineer Associate |
-| [AWS-Security-Specialty](AWS-Security-Specialty.md) | Avançado | AWS Certified Security – Specialty |
+| [AWS-Security-Specialty](AWS-Security-Specialty.md) | Avançado | AWS Certified Security: Specialty |
 | [CSA-CCSK](CSA-CCSK.md) | Intermediário | Certificate of Cloud Security Knowledge |
 | [ISC2-CCSP](ISC2-CCSP.md) | Avançado | Certified Cloud Security Professional |
 | [ISACA-AAISM](ISACA-AAISM.md) | Especialista | Advanced in AI Security Management |
@@ -177,6 +177,6 @@ Preços, disponibilidade, políticas e objetivos mudam. Consulte os catálogos o
 
 Os níveis são orientativos e não equivalem a promoções. Algumas credenciais exigem experiência comprovada, outras têm avaliações práticas ou regras próprias de renovação. A inclusão de ISO 27001 Lead Auditor/Implementer descreve caminhos oferecidos por organismos independentes, não uma certificação de pessoa emitida pela ISO. Alguns títulos representam programas de certificado de conhecimento, não credenciais profissionais equivalentes.
 
-Cada guia explica público, temas de estudo, requisitos ou pontos a conferir, plano sugerido, prática, portfólio e fontes oficiais. As trilhas especializadas ampliam o foco original de Blue Team, mas nem todos os exercícios estão implementados como labs. Os objetivos oficiais e regras da edição vigente prevalecem sobre resumos editoriais. Não use dumps.
+Cada guia explica público, requisitos, conceitos técnicos, exemplos profissionais comentados, plano sugerido, prática, portfólio e fontes oficiais. As trilhas especializadas ampliam o foco original de Blue Team, mas nem todos os exercícios estão implementados como labs. Os objetivos oficiais e regras da edição vigente prevalecem sobre resumos editoriais. Não use dumps.
 
 Última revisão editorial: 23/12/2026.
