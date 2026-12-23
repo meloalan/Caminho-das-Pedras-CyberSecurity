@@ -1,4 +1,4 @@
-# ISC2 CC — Princípios de segurança
+# ISC2 CC: Princípios de segurança
 
 [← Guia ISC2 CC](../ISC2-CC.md) · [Catálogo](../README.md)
 
@@ -37,8 +37,24 @@ Integridade. Confidencialidade e disponibilidade podem também ser afetadas conf
 
 ## Fontes e continuidade
 
-- [ISC2 CC — objetivos oficiais](https://www.isc2.org/certifications/cc/cc-certification-exam-outline)
+- [ISC2 CC: objetivos oficiais](https://www.isc2.org/certifications/cc/cc-certification-exam-outline)
 - [Segurança da informação](../../04-Seguranca-da-Informacao/README.md)
 - [Laboratórios práticos](../../12-Labs-Praticos/README.md)
 
 [Governança de segurança](02-Governanca.md) · [Identidade e controle de acesso](03-IAM.md) · [Redes e segurança de nuvem](04-Redes-e-Cloud.md) · [Operações de segurança e resposta a incidentes](05-Operacoes-e-Incidentes.md)
+
+## Propriedades de segurança e controles
+
+Confidencialidade pode ser comprometida por leitura indevida mesmo quando nenhum arquivo muda. Integridade pode ser afetada por edição acidental ou maliciosa. Disponibilidade pode ser afetada por falha de infraestrutura, erro ou ataque. Um incidente pode afetar várias propriedades.
+
+| Controle | Finalidade | Exemplo |
+| --- | --- | --- |
+| Preventivo | Reduz probabilidade | MFA, menor privilégio |
+| Detectivo | Identifica ocorrência | Auditoria de logs |
+| Corretivo | Trata efeito | Recuperação de backup |
+| Administrativo | Define processo | Política |
+| Físico | Protege local | Controle de entrada |
+
+Evitar risco significa não realizar atividade; reduzir significa aplicar controles; transferir distribui parte do impacto; aceitar mantém risco residual por decisão autorizada e documentada. Os cânones ISC2 orientam proteção da sociedade, conduta responsável, diligência e avanço da profissão.
+
+**Caso comentado:** uma aplicação restrita possui backup, mas permite leitura pública. O backup favorece disponibilidade, não confidencialidade. Proponha autorização, teste negativo e investigação da exposição.

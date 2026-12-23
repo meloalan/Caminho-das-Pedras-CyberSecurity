@@ -1,4 +1,4 @@
-# ISC2 CC — Identidade e controle de acesso
+# ISC2 CC: Identidade e controle de acesso
 
 [← Guia ISC2 CC](../ISC2-CC.md) · [Catálogo](../README.md)
 
@@ -37,8 +37,23 @@ Não. Ambos são fatores de conhecimento; MFA requer fatores de categorias disti
 
 ## Fontes e continuidade
 
-- [ISC2 CC — objetivos oficiais](https://www.isc2.org/certifications/cc/cc-certification-exam-outline)
+- [ISC2 CC: objetivos oficiais](https://www.isc2.org/certifications/cc/cc-certification-exam-outline)
 - [Segurança da informação](../../04-Seguranca-da-Informacao/README.md)
 - [Laboratórios práticos](../../12-Labs-Praticos/README.md)
 
 [Princípios de segurança](01-Principios-de-Seguranca.md) · [Governança de segurança](02-Governanca.md) · [Redes e segurança de nuvem](04-Redes-e-Cloud.md) · [Operações de segurança e resposta a incidentes](05-Operacoes-e-Incidentes.md)
+
+## Modelos de autorização
+
+| Modelo | Como decide | Exemplo |
+| --- | --- | --- |
+| DAC | Proprietário ou delegação | Permissões de arquivo |
+| MAC | Política central obrigatória e rótulos | Ambiente classificado |
+| RBAC | Funções organizacionais | Analista lê, gestor aprova |
+| ABAC | Atributos e contexto | Departamento e dispositivo |
+
+Bell-LaPadula enfatiza confidencialidade; Biba enfatiza integridade. SSO reduz logins separados; federação estabelece confiança entre domínios. MFA combina fatores de categorias distintas: conhecimento, posse ou inerência.
+
+Na admissão, conceda acesso conforme função; na mudança de cargo, revise o acesso anterior; no desligamento, revogue contas e sessões conforme procedimento. Contas de serviço exigem dono, escopo e rastreabilidade.
+
+**Caso comentado:** administrador usa conta privilegiada para ler e-mail cotidiano. Separe contas normal e privilegiada, use ativação temporária, MFA, logs e revisão de funções.

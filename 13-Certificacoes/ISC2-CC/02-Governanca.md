@@ -1,4 +1,4 @@
-# ISC2 CC — Governança de segurança
+# ISC2 CC: Governança de segurança
 
 [← Guia ISC2 CC](../ISC2-CC.md) · [Catálogo](../README.md)
 
@@ -37,8 +37,18 @@ Não. A frequência de cópia e a capacidade real de recuperação precisam aten
 
 ## Fontes e continuidade
 
-- [ISC2 CC — objetivos oficiais](https://www.isc2.org/certifications/cc/cc-certification-exam-outline)
+- [ISC2 CC: objetivos oficiais](https://www.isc2.org/certifications/cc/cc-certification-exam-outline)
 - [Segurança da informação](../../04-Seguranca-da-Informacao/README.md)
 - [Laboratórios práticos](../../12-Labs-Praticos/README.md)
 
 [Princípios de segurança](01-Principios-de-Seguranca.md) · [Identidade e controle de acesso](03-IAM.md) · [Redes e segurança de nuvem](04-Redes-e-Cloud.md) · [Operações de segurança e resposta a incidentes](05-Operacoes-e-Incidentes.md)
+
+## Documentos, métricas e continuidade
+
+Política estabelece obrigação; padrão define requisitos uniformes; procedimento descreve passos; diretriz orienta decisões. Documento não prova execução. Uma revisão de acesso exige evidências de análise, decisão e tratamento de exceções.
+
+KPI mede desempenho; KRI sinaliza exposição. Percentual de revisões no prazo pode ser KPI; número de contas privilegiadas sem revisão pode ser KRI. Defina fórmula, fonte, responsável e limites.
+
+BIA identifica processos críticos e dependências. BCP mantém atividades essenciais; DRP restaura capacidades técnicas. RTO de quatro horas e RPO de trinta minutos não são atendidos apenas por backup diário; teste consistência e recuperação.
+
+**Caso comentado:** fornecedor crítico não apresenta evidência de recuperação. Registre requisito, evidência ausente, impacto potencial, responsável e plano. Falta de evidência não prova falha real, mas impede confirmar eficácia.

@@ -1,4 +1,4 @@
-# ISC2 CC — Operações de segurança e resposta a incidentes
+# ISC2 CC: Operações de segurança e resposta a incidentes
 
 [← Guia ISC2 CC](../ISC2-CC.md) · [Catálogo](../README.md)
 
@@ -37,8 +37,25 @@ Não. São sinal para investigação; é preciso verificar contexto, origem, MFA
 
 ## Fontes e continuidade
 
-- [ISC2 CC — objetivos oficiais](https://www.isc2.org/certifications/cc/cc-certification-exam-outline)
+- [ISC2 CC: objetivos oficiais](https://www.isc2.org/certifications/cc/cc-certification-exam-outline)
 - [Segurança da informação](../../04-Seguranca-da-Informacao/README.md)
 - [Laboratórios práticos](../../12-Labs-Praticos/README.md)
 
 [Princípios de segurança](01-Principios-de-Seguranca.md) · [Governança de segurança](02-Governanca.md) · [Identidade e controle de acesso](03-IAM.md) · [Redes e segurança de nuvem](04-Redes-e-Cloud.md)
+
+## Ciclo de resposta a incidentes
+
+| Etapa | Pergunta central |
+| --- | --- |
+| Preparação | Quem responde e com quais fontes? |
+| Identificação | O que ocorreu e quais evidências existem? |
+| Contenção | Como reduzir impacto preservando evidências? |
+| Erradicação | A causa foi tratada? |
+| Recuperação | O serviço voltou de forma segura? |
+| Melhoria | Quais controles precisam mudar? |
+
+SIEM reúne telemetria; EDR observa e protege endpoints; SOAR orquestra tarefas. Automação precisa de permissões, critérios e tratamento de falhas.
+
+Classificação define proteção e manuseio; retenção define prazo; descarte encerra ciclo. Hash verifica integridade com referência; assinatura verifica origem e integridade; criptografia protege confidencialidade. Inventário e fim de suporte orientam atualização.
+
+**Caso comentado:** alerta indica criação de conta administrativa. Verifique ator, alvo, host, horário, autorização e atividades posteriores. Event ID isolado não comprova comprometimento.

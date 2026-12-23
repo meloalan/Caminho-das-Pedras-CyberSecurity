@@ -1,4 +1,4 @@
-# ISC2 CC — Certified in Cybersecurity
+# ISC2 CC: Certified in Cybersecurity
 
 [Voltar para Certificações](README.md) | [Roadmap por especialidade](../14-Roadmap/certificacoes-por-area.md)
 
@@ -35,11 +35,11 @@ Os pesos oficiais são aproximados por arredondamento. Conceitos básicos de seg
 
 ## Estudo aprofundado: um guia para cada domínio
 
-- [Princípios de segurança (24%)](ISC2-CC/01-Principios-de-Seguranca.md) — explicações, cenário prático, questão autoral e revisão.
-- [Governança de segurança (17,3%)](ISC2-CC/02-Governanca.md) — explicações, cenário prático, questão autoral e revisão.
-- [Identidade e controle de acesso (20%)](ISC2-CC/03-IAM.md) — explicações, cenário prático, questão autoral e revisão.
-- [Redes e segurança de nuvem (21,3%)](ISC2-CC/04-Redes-e-Cloud.md) — explicações, cenário prático, questão autoral e revisão.
-- [Operações de segurança e resposta a incidentes (17,3%)](ISC2-CC/05-Operacoes-e-Incidentes.md) — explicações, cenário prático, questão autoral e revisão.
+- [Princípios de segurança (24%)](ISC2-CC/01-Principios-de-Seguranca.md): explicações, cenário prático, questão autoral e revisão.
+- [Governança de segurança (17,3%)](ISC2-CC/02-Governanca.md): explicações, cenário prático, questão autoral e revisão.
+- [Identidade e controle de acesso (20%)](ISC2-CC/03-IAM.md): explicações, cenário prático, questão autoral e revisão.
+- [Redes e segurança de nuvem (21,3%)](ISC2-CC/04-Redes-e-Cloud.md): explicações, cenário prático, questão autoral e revisão.
+- [Operações de segurança e resposta a incidentes (17,3%)](ISC2-CC/05-Operacoes-e-Incidentes.md): explicações, cenário prático, questão autoral e revisão.
 
 ## Plano de estudos sugerido (6 semanas)
 
@@ -79,3 +79,25 @@ Material educacional independente, sem vínculo oficial com a ISC2.
 ## Comparação com outras credenciais
 
 A CC valida uma base conceitual. A [Security+](Security-Plus.md) também é generalista; a [SSCP](ISC2-SSCP.md) aprofunda administração e operação e possui requisitos de experiência. A [CISSP](ISC2-CISSP.md) é voltada a profissionais experientes. Não é preciso seguir toda a sequência. Consulte o [catálogo por emissor](catalogo-por-emissor.md) e o [guia de escolha](como-escolher.md).
+
+## Como interpretar cenários de prova
+
+A prova adaptativa avalia conhecimentos em diferentes níveis de dificuldade. Não deduza aprovação pela quantidade de questões. Procure entender o problema, identificar o objetivo do controle e eliminar alternativas que confundem etapas ou extrapolam autorização.
+
+| Conceitos | Diferença |
+| --- | --- |
+| Ameaça e vulnerabilidade | Ameaça é potencial causa de dano; vulnerabilidade é fraqueza. |
+| Autenticação e autorização | Verificar identidade não equivale a conceder acesso. |
+| Hash e criptografia | Hash verifica integridade com referência confiável; criptografia protege conteúdo. |
+| RTO e RPO | Tempo-alvo de recuperação e perda temporal tolerável, respectivamente. |
+| Evento e incidente | Atividade registrada não equivale a incidente confirmado. |
+
+## Questões autorais
+
+1. Uma conta precisa apenas ler relatórios. Qual princípio deve orientar o acesso? **Menor privilégio.** Conceder administração seria desproporcional.
+2. Um sistema tolera perder dados de 30 minutos. Qual objetivo é esse? **RPO.** O RTO representa tempo de recuperação.
+3. Um arquivo tem hash diferente da referência. Qual propriedade foi afetada? **Integridade.** A diferença não identifica quem alterou.
+4. Firewall permite conexão, mas aplicação nega leitura. Qual controle atua? **Autorização na aplicação.** A conectividade não garante acesso a dados.
+5. Um alerta de login incomum aparece no SIEM. O que concluir? **É necessário investigar.** O alerta não comprova comprometimento.
+
+Use os capítulos de cada domínio para aprofundar erros e explicar por que as alternativas seriam inadequadas.

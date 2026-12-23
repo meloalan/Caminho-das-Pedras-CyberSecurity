@@ -1,4 +1,4 @@
-# ISC2 CC — Redes e segurança de nuvem
+# ISC2 CC: Redes e segurança de nuvem
 
 [← Guia ISC2 CC](../ISC2-CC.md) · [Catálogo](../README.md)
 
@@ -37,8 +37,26 @@ Não. A divisão depende do serviço, mas o cliente continua responsável por de
 
 ## Fontes e continuidade
 
-- [ISC2 CC — objetivos oficiais](https://www.isc2.org/certifications/cc/cc-certification-exam-outline)
+- [ISC2 CC: objetivos oficiais](https://www.isc2.org/certifications/cc/cc-certification-exam-outline)
 - [Segurança da informação](../../04-Seguranca-da-Informacao/README.md)
 - [Laboratórios práticos](../../12-Labs-Praticos/README.md)
 
 [Princípios de segurança](01-Principios-de-Seguranca.md) · [Governança de segurança](02-Governanca.md) · [Identidade e controle de acesso](03-IAM.md) · [Operações de segurança e resposta a incidentes](05-Operacoes-e-Incidentes.md)
+
+## Protocolos, portas e comunicação
+
+| Protocolo | Porta comum | Finalidade |
+| --- | ---: | --- |
+| DNS | 53 | Resolução de nomes |
+| SSH | 22 | Administração remota |
+| HTTP | 80 | Comunicação web |
+| HTTPS | 443 | HTTP protegido por TLS |
+| DHCP | 67/68 UDP | Configuração IPv4 |
+| SMTP | 25 | Transporte de mensagens |
+| RDP | 3389 | Desktop remoto |
+
+Porta comum não prova serviço nem segurança. TLS depende de configuração e validação de certificado. TCP fornece fluxo confiável e ordenado; UDP não garante entrega por si só. IPv6 usa endereços de 128 bits.
+
+VLAN separa domínios lógicos; roteamento e políticas controlam comunicação. Zero Trust não pressupõe confiança apenas por localização. IaaS, PaaS e SaaS distribuem responsabilidades; identidade, dados e configuração continuam relevantes. IoT e ICS exigem atenção especial a disponibilidade e ciclo de vida.
+
+**Caso comentado:** serviço cloud não deve ser público. Desenhe conectividade privada, regras de rede, autenticação, criptografia e logs. Teste acesso permitido e negado.
