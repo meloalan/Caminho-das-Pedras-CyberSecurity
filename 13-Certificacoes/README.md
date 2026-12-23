@@ -13,6 +13,36 @@ Este módulo é uma biblioteca de preparação em português. Reúne **59 guias 
 | [ISC2 CC: guia completo](ISC2-CC.md) | Construir uma base de segurança e acessar os cinco domínios |
 | [Roadmap por área e nível](../14-Roadmap/certificacoes-por-area.md) | Comparar 20 especialidades do nível júnior ao sênior |
 
+## Mapa das áreas: competências e evidências
+Use este mapa para relacionar as áreas do catálogo a atividades e exemplos de portfólio. Os exemplos são orientativos, não requisitos de exame; escolha uma área pelo trabalho desejado e consulte o guia da credencial para detalhes e fontes oficiais.
+
+| Área | Competências em foco | Evidência prática possível |
+| --- | --- | --- |
+| Fundamentos | Redes, sistemas, identidade e conceitos de segurança | Inventário e diagrama de um ambiente fictício |
+| SOC e resposta a incidentes | Triagem, análise de eventos e comunicação | Relatório de um incidente simulado com linha do tempo |
+| Detection e hunting | Telemetria, hipóteses e avaliação de alertas | Registro de uma hipótese e seus resultados em dados de teste |
+| DFIR e malware | Preservação, análise de evidências e documentação | Linha do tempo com fontes, limitações e conclusões |
+| Pentest e AppSec | Avaliação autorizada e segurança do ciclo de desenvolvimento | Relatório com escopo, impacto e recomendações de correção |
+| Cloud e IA | Responsabilidade compartilhada, identidade, dados e riscos de IA | Diagrama de controles e decisões para um serviço fictício |
+| Redes, IAM e DLP | Acesso, segmentação e proteção de dados | Matriz de acesso e justificativa dos controles |
+| DevSecOps e containers | Controles no desenvolvimento, entrega e ambiente de execução | Modelo de ameaças e revisão de configuração de um projeto fictício |
+| GRC, auditoria e privacidade | Risco, controles, evidências e proteção de dados | Registro de riscos e mapeamento de controles para um cenário fictício |
+| OT e infraestrutura crítica | Segurança considerando disponibilidade, segurança física e operação | Inventário e avaliação de riscos de uma rede industrial fictícia |
+| Arquitetura e liderança | Modelagem de ameaças, decisões de projeto e comunicação de risco | Proposta de arquitetura com alternativas e justificativas |
+
+### Termos usados no catálogo
+
+| Termo | O que verificar |
+| --- | --- |
+| Guia de exame ou blueprint | Domínios, objetivos e versão aplicável à data da prova |
+| Elegibilidade | Experiência, pré-requisitos, documentação e eventuais caminhos alternativos |
+| Formato e modalidade | Questões ou laboratório, duração, idioma, local e regras do provedor |
+| CPE ou CEU | Créditos de educação continuada, atividades aceitas e ciclo de renovação definidos pelo emissor |
+| Custo total | Exame, impostos, material, prática, retake e manutenção, quando aplicáveis |
+| Escopo da credencial | Tecnologia de fabricante ou conceitos aplicáveis a diferentes plataformas; compare com o cargo desejado |
+
+Preços, disponibilidade, políticas e objetivos mudam. Consulte os catálogos oficiais reunidos no [catálogo por emissor](catalogo-por-emissor.md) e o roteiro [como escolher](como-escolher.md) antes de se inscrever.
+
 ## Catálogo por área
 
 ### Fundamentos
