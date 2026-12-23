@@ -1,4 +1,4 @@
-# GCIH — GIAC Certified Incident Handler
+# GCIH: GIAC Certified Incident Handler
 
 [← Catálogo de certificações](README.md) · [Comparação por emissor](catalogo-por-emissor.md) · [Trilhas de carreira](../14-Roadmap/certificacoes-por-area.md)
 
@@ -26,24 +26,36 @@ Prática relevante em redes e segurança; confirmar formato, taxa e renovação 
 
 O exame, o treinamento e a emissão da credencial podem ter condições distintas. Confirme na fonte: versão do programa, formato de avaliação, idiomas, modalidade, validade, renovação, taxas, impostos, retake, eventual treinamento obrigatório e documentação de experiência. Faça a inscrição exclusivamente pelos canais autorizados. Este guia não fixa valores nem duração de prova sem confirmação individual da edição.
 
-## Conteúdos a estudar
+## Conteúdos explicados e aplicação profissional
 
-Os temas são uma organização didática para preparação, não uma transcrição integral nem pesos oficiais de exame.
+### Preparação
 
-1. **Preparação e tratamento de incidentes.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-2. **Técnicas adversárias em contexto defensivo.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-3. **Logs e análise de evidências.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-4. **Contenção e recuperação.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-5. **Ameaças a credenciais e dados.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
+mantenha contatos, responsabilidades, critérios de severidade, playbooks e ferramentas aprovadas. Exercícios de mesa revelam falhas de comunicação.
+
+### Identificação
+
+correlacione sinais de identidade, processos, rede e sistemas. Técnica ATT&CK é descrição de comportamento, não prova de autoria.
+
+### Contenção e recuperação
+
+avalie escopo, impacto e autoridade. Isolamento, revogação de sessão e reset de credencial têm efeitos distintos. Valide causa e controles antes de recuperar.
+
+### Lições aprendidas
+
+registre timeline, causas, lacunas, ações e responsáveis. Converta resultados em regras, treinamento e controles mensuráveis.
+
+### Caso comentado
+
+suspeita de uso indevido de conta privilegiada. Preserve logs, investigue sessões e escopo, coordene contenção e confirme remoção de acessos indevidos.
 
 ## Plano de estudo sugerido
 
 | Etapa | Conteúdo | Entrega |
 | --- | --- | --- |
-| 1 — Diagnóstico | Preparação e tratamento de incidentes; técnicas adversárias em contexto defensivo | Mapa de lacunas com objetivos oficiais |
-| 2 — Consolidação | logs e análise de evidências; contenção e recuperação | Resumo de decisões e casos de uso |
-| 3 — Aplicação | contenção e recuperação; ameaças a credenciais e dados | Projeto de laboratório e revisão técnica |
-| 4 — Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
+| 1: Diagnóstico | Preparação e tratamento de incidentes; técnicas adversárias em contexto defensivo | Mapa de lacunas com objetivos oficiais |
+| 2: Consolidação | logs e análise de evidências; contenção e recuperação | Resumo de decisões e casos de uso |
+| 3: Aplicação | contenção e recuperação; ameaças a credenciais e dados | Projeto de laboratório e revisão técnica |
+| 4: Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
 
 A duração depende do ponto de partida e do formato. Para uma prova prática, repita exercícios sem depender de instruções passo a passo; para uma prova de conhecimentos, explique a justificativa das escolhas em cenários novos. Não use dumps ou material protegido.
 
@@ -72,7 +84,7 @@ Essas opções podem ser complementares ou alternativas; não formam uma cadeia 
 
 ## Fontes oficiais e atualização
 
-- [GIAC Certified Incident Handler — página ou catálogo oficial](https://www.giac.org/certifications/certified-incident-handler-gcih)
+- [GIAC Certified Incident Handler: página ou catálogo oficial](https://www.giac.org/certifications/certified-incident-handler-gcih)
 - [Catálogo de GIAC](https://www.giac.org/certifications/)
 - [Guia de escolha de certificações](como-escolher.md)
 

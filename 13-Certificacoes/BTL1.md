@@ -1,4 +1,4 @@
-# BTL1 — Blue Team Level 1
+# BTL1: Blue Team Level 1
 
 [← Catálogo de certificações](README.md) · [Comparação por emissor](catalogo-por-emissor.md) · [Trilhas de carreira](../14-Roadmap/certificacoes-por-area.md)
 
@@ -26,24 +26,36 @@ Verificar acesso ao treinamento, janela de prova, formato e política de retake 
 
 O exame, o treinamento e a emissão da credencial podem ter condições distintas. Confirme na fonte: versão do programa, formato de avaliação, idiomas, modalidade, validade, renovação, taxas, impostos, retake, eventual treinamento obrigatório e documentação de experiência. Faça a inscrição exclusivamente pelos canais autorizados. Este guia não fixa valores nem duração de prova sem confirmação individual da edição.
 
-## Conteúdos a estudar
+## Conteúdos explicados e aplicação profissional
 
-Os temas são uma organização didática para preparação, não uma transcrição integral nem pesos oficiais de exame.
+### Phishing
 
-1. **Análise de phishing.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-2. **Inteligência de ameaças.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-3. **Forense digital.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-4. **SIEM.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-5. **Resposta a incidentes.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
+examine remetente, cabeçalhos, URLs e contexto em artefatos de treinamento. Não abra anexos desconhecidos fora de ambiente isolado. SPF, DKIM e DMARC auxiliam avaliação, sem garantir legitimidade.
+
+### Inteligência
+
+IoCs como domínios e hashes podem expirar; TTPs descrevem comportamento. Registre origem, data e confiança e confirme aplicabilidade.
+
+### Forense
+
+preserve originais, registre hashes e horário, analise cópias. Artefato sozinho não comprova intenção; correlacione eventos.
+
+### SIEM e resposta
+
+identifique conta, host, janela, origem e atividade posterior. Registre triagem, evidências, escalonamento e ação proposta.
+
+### Caso comentado
+
+domínio em lista de ameaças aparece no DNS. Verifique se houve conexão ou apenas resolução, qual host fez a consulta e o contexto antes de declarar incidente.
 
 ## Plano de estudo sugerido
 
 | Etapa | Conteúdo | Entrega |
 | --- | --- | --- |
-| 1 — Diagnóstico | Análise de phishing; inteligência de ameaças | Mapa de lacunas com objetivos oficiais |
-| 2 — Consolidação | forense digital; SIEM | Resumo de decisões e casos de uso |
-| 3 — Aplicação | SIEM; resposta a incidentes | Projeto de laboratório e revisão técnica |
-| 4 — Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
+| 1: Diagnóstico | Análise de phishing; inteligência de ameaças | Mapa de lacunas com objetivos oficiais |
+| 2: Consolidação | forense digital; SIEM | Resumo de decisões e casos de uso |
+| 3: Aplicação | SIEM; resposta a incidentes | Projeto de laboratório e revisão técnica |
+| 4: Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
 
 A duração depende do ponto de partida e do formato. Para uma prova prática, repita exercícios sem depender de instruções passo a passo; para uma prova de conhecimentos, explique a justificativa das escolhas em cenários novos. Não use dumps ou material protegido.
 
@@ -72,7 +84,7 @@ Essas opções podem ser complementares ou alternativas; não formam uma cadeia 
 
 ## Fontes oficiais e atualização
 
-- [Blue Team Level 1 — página ou catálogo oficial](https://www.securityblue.team/)
+- [Blue Team Level 1: página ou catálogo oficial](https://www.securityblue.team/)
 - [Catálogo de Security Blue Team](https://www.securityblue.team/)
 - [Guia de escolha de certificações](como-escolher.md)
 

@@ -1,4 +1,4 @@
-# GCFE — GIAC Certified Forensic Examiner
+# GCFE: GIAC Certified Forensic Examiner
 
 [← Catálogo de certificações](README.md) · [Comparação por emissor](catalogo-por-emissor.md) · [Trilhas de carreira](../14-Roadmap/certificacoes-por-area.md)
 
@@ -26,24 +26,36 @@ Base em sistemas de arquivos e preservação de evidências; verificar catálogo
 
 O exame, o treinamento e a emissão da credencial podem ter condições distintas. Confirme na fonte: versão do programa, formato de avaliação, idiomas, modalidade, validade, renovação, taxas, impostos, retake, eventual treinamento obrigatório e documentação de experiência. Faça a inscrição exclusivamente pelos canais autorizados. Este guia não fixa valores nem duração de prova sem confirmação individual da edição.
 
-## Conteúdos a estudar
+## Conteúdos explicados e aplicação profissional
 
-Os temas são uma organização didática para preparação, não uma transcrição integral nem pesos oficiais de exame.
+### Preservação
 
-1. **Preservação de evidências.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-2. **Artefatos Windows.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-3. **Histórico de atividade.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-4. **Análise de sistema de arquivos.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-5. **Documentação forense.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
+registre origem, horário, hash e cadeia de custódia. Analise cópias; hash demonstra igualdade do conteúdo em relação à referência.
+
+### Windows
+
+estude logs, registry, artefatos de execução, histórico de arquivos e navegação. Cada artefato tem semântica e condições de atualização próprias.
+
+### Timeline
+
+normalize fusos, compare fontes independentes e diferencie presença de arquivo de execução. Timestamp isolado pode ser ambíguo.
+
+### Relatório
+
+descreva ferramenta, versão, método, achados, hipóteses e lacunas. Não atribua autoria sem evidência.
+
+### Caso comentado
+
+arquivo aparece em Downloads. Investigue metadados, histórico e artefatos de execução; presença indica armazenamento, não necessariamente abertura.
 
 ## Plano de estudo sugerido
 
 | Etapa | Conteúdo | Entrega |
 | --- | --- | --- |
-| 1 — Diagnóstico | Preservação de evidências; artefatos Windows | Mapa de lacunas com objetivos oficiais |
-| 2 — Consolidação | histórico de atividade; análise de sistema de arquivos | Resumo de decisões e casos de uso |
-| 3 — Aplicação | análise de sistema de arquivos; documentação forense | Projeto de laboratório e revisão técnica |
-| 4 — Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
+| 1: Diagnóstico | Preservação de evidências; artefatos Windows | Mapa de lacunas com objetivos oficiais |
+| 2: Consolidação | histórico de atividade; análise de sistema de arquivos | Resumo de decisões e casos de uso |
+| 3: Aplicação | análise de sistema de arquivos; documentação forense | Projeto de laboratório e revisão técnica |
+| 4: Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
 
 A duração depende do ponto de partida e do formato. Para uma prova prática, repita exercícios sem depender de instruções passo a passo; para uma prova de conhecimentos, explique a justificativa das escolhas em cenários novos. Não use dumps ou material protegido.
 
@@ -72,7 +84,7 @@ Essas opções podem ser complementares ou alternativas; não formam uma cadeia 
 
 ## Fontes oficiais e atualização
 
-- [GIAC Certified Forensic Examiner — página ou catálogo oficial](https://www.giac.org/certifications/)
+- [GIAC Certified Forensic Examiner: página ou catálogo oficial](https://www.giac.org/certifications/)
 - [Catálogo de GIAC](https://www.giac.org/certifications/)
 - [Guia de escolha de certificações](como-escolher.md)
 

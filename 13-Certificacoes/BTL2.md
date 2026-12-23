@@ -1,4 +1,4 @@
-# BTL2 — Blue Team Level 2
+# BTL2: Blue Team Level 2
 
 [← Catálogo de certificações](README.md) · [Comparação por emissor](catalogo-por-emissor.md) · [Trilhas de carreira](../14-Roadmap/certificacoes-por-area.md)
 
@@ -26,24 +26,36 @@ Ter prática em SOC e investigação; verificar se BTL1 é exigido ou apenas rec
 
 O exame, o treinamento e a emissão da credencial podem ter condições distintas. Confirme na fonte: versão do programa, formato de avaliação, idiomas, modalidade, validade, renovação, taxas, impostos, retake, eventual treinamento obrigatório e documentação de experiência. Faça a inscrição exclusivamente pelos canais autorizados. Este guia não fixa valores nem duração de prova sem confirmação individual da edição.
 
-## Conteúdos a estudar
+## Conteúdos explicados e aplicação profissional
 
-Os temas são uma organização didática para preparação, não uma transcrição integral nem pesos oficiais de exame.
+### Investigação
 
-1. **Análise de malware em ambiente controlado.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-2. **Hunting.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-3. **Análise de vulnerabilidades.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-4. **SIEM.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-5. **Investigação e resposta avançadas.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
+combine endpoint, rede, identidade e SIEM. Alinhe horários e entidades, identifique lacunas e construa timeline que separe fatos de inferências.
+
+### Malware
+
+análise estática observa características sem execução; dinâmica observa comportamento em laboratório isolado. Use amostras benignas ou treinamento autorizado.
+
+### Hunting
+
+formule hipótese, mapeie fontes e técnicas ATT&CK, defina filtros e critérios de conclusão. Ausência de resultados pode indicar falta de cobertura.
+
+### Vulnerabilidades e resposta
+
+relacione exposição a evidências de atividade, determine escopo e valide contenção. Explique impacto e próximos passos.
+
+### Caso comentado
+
+EDR indica comportamento suspeito, mas logs de rede faltam. Procure fontes alternativas e não afirme ausência de exfiltração sem evidência.
 
 ## Plano de estudo sugerido
 
 | Etapa | Conteúdo | Entrega |
 | --- | --- | --- |
-| 1 — Diagnóstico | Análise de malware em ambiente controlado; hunting | Mapa de lacunas com objetivos oficiais |
-| 2 — Consolidação | análise de vulnerabilidades; SIEM | Resumo de decisões e casos de uso |
-| 3 — Aplicação | SIEM; investigação e resposta avançadas | Projeto de laboratório e revisão técnica |
-| 4 — Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
+| 1: Diagnóstico | Análise de malware em ambiente controlado; hunting | Mapa de lacunas com objetivos oficiais |
+| 2: Consolidação | análise de vulnerabilidades; SIEM | Resumo de decisões e casos de uso |
+| 3: Aplicação | SIEM; investigação e resposta avançadas | Projeto de laboratório e revisão técnica |
+| 4: Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
 
 A duração depende do ponto de partida e do formato. Para uma prova prática, repita exercícios sem depender de instruções passo a passo; para uma prova de conhecimentos, explique a justificativa das escolhas em cenários novos. Não use dumps ou material protegido.
 
@@ -72,7 +84,7 @@ Essas opções podem ser complementares ou alternativas; não formam uma cadeia 
 
 ## Fontes oficiais e atualização
 
-- [Blue Team Level 2 — página ou catálogo oficial](https://www.securityblue.team/)
+- [Blue Team Level 2: página ou catálogo oficial](https://www.securityblue.team/)
 - [Catálogo de Security Blue Team](https://www.securityblue.team/)
 - [Guia de escolha de certificações](como-escolher.md)
 

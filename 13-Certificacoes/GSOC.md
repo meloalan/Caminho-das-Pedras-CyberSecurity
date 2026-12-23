@@ -1,4 +1,4 @@
-# GSOC — GIAC Security Operations Certified
+# GSOC: GIAC Security Operations Certified
 
 [← Catálogo de certificações](README.md) · [Comparação por emissor](catalogo-por-emissor.md) · [Trilhas de carreira](../14-Roadmap/certificacoes-por-area.md)
 
@@ -26,24 +26,36 @@ Base prática de SOC; conferir catálogo, objetivos e modalidade da tentativa.
 
 O exame, o treinamento e a emissão da credencial podem ter condições distintas. Confirme na fonte: versão do programa, formato de avaliação, idiomas, modalidade, validade, renovação, taxas, impostos, retake, eventual treinamento obrigatório e documentação de experiência. Faça a inscrição exclusivamente pelos canais autorizados. Este guia não fixa valores nem duração de prova sem confirmação individual da edição.
 
-## Conteúdos a estudar
+## Conteúdos explicados e aplicação profissional
 
-Os temas são uma organização didática para preparação, não uma transcrição integral nem pesos oficiais de exame.
+### Monitoramento
 
-1. **Monitoramento.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-2. **Triagem.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-3. **Análise de rede e endpoint.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-4. **Investigação.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-5. **Processos de SOC e comunicação.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
+selecione fontes conforme riscos. Valide ingestão, parsing, campos, horário e retenção; dashboard vazio pode indicar falha de coleta.
+
+### Triagem
+
+enriqueça alerta com ativo, identidade, severidade, histórico e contexto. Defina critérios para escalar, encerrar ou investigar.
+
+### Investigação
+
+correlacione entidades e fontes, valide hipótese e registre alternativas. Separe alerta duplicado de incidente recorrente.
+
+### Gestão de SOC
+
+estabeleça SLAs, handover, qualidade de tickets, tuning e feedback. Quantidade de alertas encerrados não mede sozinha qualidade.
+
+### Caso comentado
+
+volume de alertas aumenta após nova regra. Revise telemetria e casos legítimos, ajuste lógica com testes em vez de reduzir severidade indiscriminadamente.
 
 ## Plano de estudo sugerido
 
 | Etapa | Conteúdo | Entrega |
 | --- | --- | --- |
-| 1 — Diagnóstico | Monitoramento; triagem | Mapa de lacunas com objetivos oficiais |
-| 2 — Consolidação | análise de rede e endpoint; investigação | Resumo de decisões e casos de uso |
-| 3 — Aplicação | investigação; processos de SOC e comunicação | Projeto de laboratório e revisão técnica |
-| 4 — Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
+| 1: Diagnóstico | Monitoramento; triagem | Mapa de lacunas com objetivos oficiais |
+| 2: Consolidação | análise de rede e endpoint; investigação | Resumo de decisões e casos de uso |
+| 3: Aplicação | investigação; processos de SOC e comunicação | Projeto de laboratório e revisão técnica |
+| 4: Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
 
 A duração depende do ponto de partida e do formato. Para uma prova prática, repita exercícios sem depender de instruções passo a passo; para uma prova de conhecimentos, explique a justificativa das escolhas em cenários novos. Não use dumps ou material protegido.
 
@@ -72,7 +84,7 @@ Essas opções podem ser complementares ou alternativas; não formam uma cadeia 
 
 ## Fontes oficiais e atualização
 
-- [GIAC Security Operations Certified — página ou catálogo oficial](https://www.giac.org/certifications/)
+- [GIAC Security Operations Certified: página ou catálogo oficial](https://www.giac.org/certifications/)
 - [Catálogo de GIAC](https://www.giac.org/certifications/)
 - [Guia de escolha de certificações](como-escolher.md)
 

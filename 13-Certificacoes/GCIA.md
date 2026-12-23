@@ -1,4 +1,4 @@
-# GCIA — GIAC Certified Intrusion Analyst
+# GCIA: GIAC Certified Intrusion Analyst
 
 [← Catálogo de certificações](README.md) · [Comparação por emissor](catalogo-por-emissor.md) · [Trilhas de carreira](../14-Roadmap/certificacoes-por-area.md)
 
@@ -26,24 +26,36 @@ Domínio de TCP/IP e leitura de pacotes; conferir formato e objetivos GIAC.
 
 O exame, o treinamento e a emissão da credencial podem ter condições distintas. Confirme na fonte: versão do programa, formato de avaliação, idiomas, modalidade, validade, renovação, taxas, impostos, retake, eventual treinamento obrigatório e documentação de experiência. Faça a inscrição exclusivamente pelos canais autorizados. Este guia não fixa valores nem duração de prova sem confirmação individual da edição.
 
-## Conteúdos a estudar
+## Conteúdos explicados e aplicação profissional
 
-Os temas são uma organização didática para preparação, não uma transcrição integral nem pesos oficiais de exame.
+### TCP/IP
 
-1. **TCP/IP.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-2. **Análise de pacotes.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-3. **Protocolos.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-4. **Telemetria de rede.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-5. **Detecção e interpretação de anomalias.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
+entenda cabeçalhos, flags, sessões, portas e fragmentação. Porta sugere serviço, mas não comprova qual aplicação está em uso.
+
+### Captura
+
+PCAP registra pacotes disponíveis; flow resume comunicação; logs oferecem contexto. Criptografia limita conteúdo observável, mas metadados podem apoiar investigação.
+
+### Detecção
+
+estabeleça baseline, correlacione DNS, HTTP, TLS e fluxos e verifique frequência e destinos. Assinaturas precisam de contexto.
+
+### Qualidade
+
+considere perda de pacotes, assimetria, posição do sensor, NAT e relógios. Não atribua IP a usuário sem resolver identidade.
+
+### Caso comentado
+
+conexão incomum pela porta 443. Verifique destino, volume, duração e endpoint; porta 443 não garante tráfego benigno nem prova HTTPS.
 
 ## Plano de estudo sugerido
 
 | Etapa | Conteúdo | Entrega |
 | --- | --- | --- |
-| 1 — Diagnóstico | TCP/IP; análise de pacotes | Mapa de lacunas com objetivos oficiais |
-| 2 — Consolidação | protocolos; telemetria de rede | Resumo de decisões e casos de uso |
-| 3 — Aplicação | telemetria de rede; detecção e interpretação de anomalias | Projeto de laboratório e revisão técnica |
-| 4 — Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
+| 1: Diagnóstico | TCP/IP; análise de pacotes | Mapa de lacunas com objetivos oficiais |
+| 2: Consolidação | protocolos; telemetria de rede | Resumo de decisões e casos de uso |
+| 3: Aplicação | telemetria de rede; detecção e interpretação de anomalias | Projeto de laboratório e revisão técnica |
+| 4: Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
 
 A duração depende do ponto de partida e do formato. Para uma prova prática, repita exercícios sem depender de instruções passo a passo; para uma prova de conhecimentos, explique a justificativa das escolhas em cenários novos. Não use dumps ou material protegido.
 
@@ -72,7 +84,7 @@ Essas opções podem ser complementares ou alternativas; não formam uma cadeia 
 
 ## Fontes oficiais e atualização
 
-- [GIAC Certified Intrusion Analyst — página ou catálogo oficial](https://www.giac.org/certifications/)
+- [GIAC Certified Intrusion Analyst: página ou catálogo oficial](https://www.giac.org/certifications/)
 - [Catálogo de GIAC](https://www.giac.org/certifications/)
 - [Guia de escolha de certificações](como-escolher.md)
 

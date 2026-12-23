@@ -1,4 +1,4 @@
-# GCDA — GIAC Certified Detection Analyst
+# GCDA: GIAC Certified Detection Analyst
 
 [← Catálogo de certificações](README.md) · [Comparação por emissor](catalogo-por-emissor.md) · [Trilhas de carreira](../14-Roadmap/certificacoes-por-area.md)
 
@@ -26,24 +26,36 @@ Experiência em logs, SIEM e detecção; consultar objetivos e condições GIAC.
 
 O exame, o treinamento e a emissão da credencial podem ter condições distintas. Confirme na fonte: versão do programa, formato de avaliação, idiomas, modalidade, validade, renovação, taxas, impostos, retake, eventual treinamento obrigatório e documentação de experiência. Faça a inscrição exclusivamente pelos canais autorizados. Este guia não fixa valores nem duração de prova sem confirmação individual da edição.
 
-## Conteúdos a estudar
+## Conteúdos explicados e aplicação profissional
 
-Os temas são uma organização didática para preparação, não uma transcrição integral nem pesos oficiais de exame.
+### Pipeline
 
-1. **Fontes de dados.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-2. **Normalização.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-3. **Análise de telemetria.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-4. **Detecções e correlação.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-5. **Validação e qualidade.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
+comece por comportamento e telemetria. Parsing e normalização ajudam a comparar eventos; campos podem representar ator, alvo ou origem de formas diferentes.
+
+### Lógica
+
+escolha entidade, janela, condições e limiar conforme hipótese. Correlação temporal não comprova causalidade.
+
+### Validação
+
+crie casos positivos, negativos e de fronteira, teste atrasos e campos ausentes. Registre falsos positivos, cobertura ATT&CK e limitações.
+
+### Ciclo de vida
+
+versione regra, revisão, proprietário, severidade e ações de triagem. Monitore mudanças de esquema e retire regras obsoletas com justificativa.
+
+### Caso comentado
+
+regra conta falhas por IP compartilhado e gera alertas indevidos. Avalie agregação por conta e origem e contexto de NAT; teste a nova lógica.
 
 ## Plano de estudo sugerido
 
 | Etapa | Conteúdo | Entrega |
 | --- | --- | --- |
-| 1 — Diagnóstico | Fontes de dados; normalização | Mapa de lacunas com objetivos oficiais |
-| 2 — Consolidação | análise de telemetria; detecções e correlação | Resumo de decisões e casos de uso |
-| 3 — Aplicação | detecções e correlação; validação e qualidade | Projeto de laboratório e revisão técnica |
-| 4 — Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
+| 1: Diagnóstico | Fontes de dados; normalização | Mapa de lacunas com objetivos oficiais |
+| 2: Consolidação | análise de telemetria; detecções e correlação | Resumo de decisões e casos de uso |
+| 3: Aplicação | detecções e correlação; validação e qualidade | Projeto de laboratório e revisão técnica |
+| 4: Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
 
 A duração depende do ponto de partida e do formato. Para uma prova prática, repita exercícios sem depender de instruções passo a passo; para uma prova de conhecimentos, explique a justificativa das escolhas em cenários novos. Não use dumps ou material protegido.
 
@@ -72,7 +84,7 @@ Essas opções podem ser complementares ou alternativas; não formam uma cadeia 
 
 ## Fontes oficiais e atualização
 
-- [GIAC Certified Detection Analyst — página ou catálogo oficial](https://www.giac.org/certifications/)
+- [GIAC Certified Detection Analyst: página ou catálogo oficial](https://www.giac.org/certifications/)
 - [Catálogo de GIAC](https://www.giac.org/certifications/)
 - [Guia de escolha de certificações](como-escolher.md)
 

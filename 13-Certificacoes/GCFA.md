@@ -1,4 +1,4 @@
-# GCFA — GIAC Certified Forensic Analyst
+# GCFA: GIAC Certified Forensic Analyst
 
 [← Catálogo de certificações](README.md) · [Comparação por emissor](catalogo-por-emissor.md) · [Trilhas de carreira](../14-Roadmap/certificacoes-por-area.md)
 
@@ -26,24 +26,36 @@ Experiência em forense e investigação; verificar objetivos e formato da prova
 
 O exame, o treinamento e a emissão da credencial podem ter condições distintas. Confirme na fonte: versão do programa, formato de avaliação, idiomas, modalidade, validade, renovação, taxas, impostos, retake, eventual treinamento obrigatório e documentação de experiência. Faça a inscrição exclusivamente pelos canais autorizados. Este guia não fixa valores nem duração de prova sem confirmação individual da edição.
 
-## Conteúdos a estudar
+## Conteúdos explicados e aplicação profissional
 
-Os temas são uma organização didática para preparação, não uma transcrição integral nem pesos oficiais de exame.
+### Investigação de intrusão
 
-1. **Artefatos de sistema de arquivos.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-2. **Análise de memória.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-3. **Timeline.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-4. **Investigação de intrusão.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-5. **Reconstrução de atividades e hunting.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
+parta de hipótese e identifique escopo, hosts e período. Combine disco, memória e logs conforme coleta disponível.
+
+### Memória e disco
+
+artefatos voláteis podem revelar processos e conexões; disco oferece rastros persistentes. Documente aquisição e limitações.
+
+### Timeline
+
+correlacione mudanças em arquivos, identidades e processos, normalize relógios e reconheça lacunas. Sequência temporal não prova causalidade.
+
+### Hunting
+
+transforme padrões sustentados em hipóteses para outros hosts e recomendações de detecção, contenção e recuperação.
+
+### Caso comentado
+
+processo incomum existe na memória, sem registro de execução em disco. Avalie origem, contexto e coleta; procure fontes adicionais.
 
 ## Plano de estudo sugerido
 
 | Etapa | Conteúdo | Entrega |
 | --- | --- | --- |
-| 1 — Diagnóstico | Artefatos de sistema de arquivos; análise de memória | Mapa de lacunas com objetivos oficiais |
-| 2 — Consolidação | timeline; investigação de intrusão | Resumo de decisões e casos de uso |
-| 3 — Aplicação | investigação de intrusão; reconstrução de atividades e hunting | Projeto de laboratório e revisão técnica |
-| 4 — Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
+| 1: Diagnóstico | Artefatos de sistema de arquivos; análise de memória | Mapa de lacunas com objetivos oficiais |
+| 2: Consolidação | timeline; investigação de intrusão | Resumo de decisões e casos de uso |
+| 3: Aplicação | investigação de intrusão; reconstrução de atividades e hunting | Projeto de laboratório e revisão técnica |
+| 4: Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
 
 A duração depende do ponto de partida e do formato. Para uma prova prática, repita exercícios sem depender de instruções passo a passo; para uma prova de conhecimentos, explique a justificativa das escolhas em cenários novos. Não use dumps ou material protegido.
 
@@ -72,7 +84,7 @@ Essas opções podem ser complementares ou alternativas; não formam uma cadeia 
 
 ## Fontes oficiais e atualização
 
-- [GIAC Certified Forensic Analyst — página ou catálogo oficial](https://www.giac.org/certifications/certified-forensic-analyst-gcfa)
+- [GIAC Certified Forensic Analyst: página ou catálogo oficial](https://www.giac.org/certifications/certified-forensic-analyst-gcfa)
 - [Catálogo de GIAC](https://www.giac.org/certifications/)
 - [Guia de escolha de certificações](como-escolher.md)
 
