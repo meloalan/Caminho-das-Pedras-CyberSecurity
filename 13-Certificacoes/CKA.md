@@ -1,4 +1,4 @@
-# CKA — Certified Kubernetes Administrator
+# CKA: Certified Kubernetes Administrator
 
 [← Catálogo de certificações](README.md) · [Comparação por emissor](catalogo-por-emissor.md) · [Trilhas de carreira](../14-Roadmap/certificacoes-por-area.md)
 
@@ -26,24 +26,36 @@ Prova prática; conferir versão do Kubernetes, ambiente e regras vigentes.
 
 O exame, o treinamento e a emissão da credencial podem ter condições distintas. Confirme na fonte: versão do programa, formato de avaliação, idiomas, modalidade, validade, renovação, taxas, impostos, retake, eventual treinamento obrigatório e documentação de experiência. Faça a inscrição exclusivamente pelos canais autorizados. Este guia não fixa valores nem duração de prova sem confirmação individual da edição.
 
-## Conteúdos a estudar
+## Conteúdos explicados e aplicação profissional
 
-Os temas são uma organização didática para preparação, não uma transcrição integral nem pesos oficiais de exame.
+### Arquitetura
 
-1. **Arquitetura e configuração de cluster.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-2. **Workloads e agendamento.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-3. **Serviços e rede.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-4. **Armazenamento.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-5. **Troubleshooting.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
+entenda API server, scheduler, controllers, etcd e nós. O estado desejado é declarado em recursos; controladores reconciliam estado observado.
+
+### Workloads
+
+diferencie Pod, Deployment, StatefulSet, DaemonSet e Job. Requests e limits influenciam agendamento e recursos; probes verificam condições distintas.
+
+### Rede e armazenamento
+
+Services fornecem acesso estável, DNS resolve nomes internos e volumes persistentes preservam dados além do ciclo de um Pod. NetworkPolicy depende de suporte da rede.
+
+### Troubleshooting
+
+use eventos, estado, logs e configuração. Analise scheduling, imagem, readiness, serviço e dependências antes de recriar recursos.
+
+### Caso comentado
+
+Pod está Running, mas aplicação não recebe tráfego. Verifique readiness, seletor do Service, endpoints, porta e política de rede.
 
 ## Plano de estudo sugerido
 
 | Etapa | Conteúdo | Entrega |
 | --- | --- | --- |
-| 1 — Diagnóstico | Arquitetura e configuração de cluster; workloads e agendamento | Mapa de lacunas com objetivos oficiais |
-| 2 — Consolidação | serviços e rede; armazenamento | Resumo de decisões e casos de uso |
-| 3 — Aplicação | armazenamento; troubleshooting | Projeto de laboratório e revisão técnica |
-| 4 — Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
+| 1: Diagnóstico | Arquitetura e configuração de cluster; workloads e agendamento | Mapa de lacunas com objetivos oficiais |
+| 2: Consolidação | serviços e rede; armazenamento | Resumo de decisões e casos de uso |
+| 3: Aplicação | armazenamento; troubleshooting | Projeto de laboratório e revisão técnica |
+| 4: Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
 
 A duração depende do ponto de partida e do formato. Para uma prova prática, repita exercícios sem depender de instruções passo a passo; para uma prova de conhecimentos, explique a justificativa das escolhas em cenários novos. Não use dumps ou material protegido.
 
@@ -72,7 +84,7 @@ Essas opções podem ser complementares ou alternativas; não formam uma cadeia 
 
 ## Fontes oficiais e atualização
 
-- [Certified Kubernetes Administrator — página ou catálogo oficial](https://training.linuxfoundation.org/certification/certified-kubernetes-administrator-cka/)
+- [Certified Kubernetes Administrator: página ou catálogo oficial](https://training.linuxfoundation.org/certification/certified-kubernetes-administrator-cka/)
 - [Catálogo de Linux Foundation / CNCF](https://training.linuxfoundation.org/)
 - [Guia de escolha de certificações](como-escolher.md)
 

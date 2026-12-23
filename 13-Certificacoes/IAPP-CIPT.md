@@ -1,4 +1,4 @@
-# IAPP-CIPT — Certified Information Privacy Technologist
+# IAPP-CIPT: Certified Information Privacy Technologist
 
 [← Catálogo de certificações](README.md) · [Comparação por emissor](catalogo-por-emissor.md) · [Trilhas de carreira](../14-Roadmap/certificacoes-por-area.md)
 
@@ -26,24 +26,36 @@ Conhecimento de tecnologia e privacidade recomendado; conferir programa vigente.
 
 O exame, o treinamento e a emissão da credencial podem ter condições distintas. Confirme na fonte: versão do programa, formato de avaliação, idiomas, modalidade, validade, renovação, taxas, impostos, retake, eventual treinamento obrigatório e documentação de experiência. Faça a inscrição exclusivamente pelos canais autorizados. Este guia não fixa valores nem duração de prova sem confirmação individual da edição.
 
-## Conteúdos a estudar
+## Conteúdos explicados e aplicação profissional
 
-Os temas são uma organização didática para preparação, não uma transcrição integral nem pesos oficiais de exame.
+### Privacy by design
 
-1. **Privacy by design.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-2. **Minimização.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-3. **Tecnologias de proteção de dados.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-4. **Ameaças à privacidade.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-5. **Integração com engenharia.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
+incorpore minimização, finalidade, transparência e acesso desde requisitos e arquitetura, não apenas na revisão final.
+
+### Tecnologias
+
+compare criptografia, pseudonimização, anonimização, agregação e controle de acesso. Mecanismos tratam riscos distintos.
+
+### Engenharia
+
+modele fluxos, dependências, retenção, consentimento quando aplicável, exclusão e acesso de terceiros. Teste requisitos junto ao desenvolvimento.
+
+### Riscos
+
+avalie reidentificação, inferência, coleta excessiva e exposição de metadados. Documente limitações e escolhas de design.
+
+### Caso comentado
+
+analytics usa identificador estável em todos os serviços. Avalie necessidade, possibilidade de vinculação e minimização; pseudônimo não garante anonimato.
 
 ## Plano de estudo sugerido
 
 | Etapa | Conteúdo | Entrega |
 | --- | --- | --- |
-| 1 — Diagnóstico | Privacy by design; minimização | Mapa de lacunas com objetivos oficiais |
-| 2 — Consolidação | tecnologias de proteção de dados; ameaças à privacidade | Resumo de decisões e casos de uso |
-| 3 — Aplicação | ameaças à privacidade; integração com engenharia | Projeto de laboratório e revisão técnica |
-| 4 — Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
+| 1: Diagnóstico | Privacy by design; minimização | Mapa de lacunas com objetivos oficiais |
+| 2: Consolidação | tecnologias de proteção de dados; ameaças à privacidade | Resumo de decisões e casos de uso |
+| 3: Aplicação | ameaças à privacidade; integração com engenharia | Projeto de laboratório e revisão técnica |
+| 4: Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
 
 A duração depende do ponto de partida e do formato. Para uma prova prática, repita exercícios sem depender de instruções passo a passo; para uma prova de conhecimentos, explique a justificativa das escolhas em cenários novos. Não use dumps ou material protegido.
 
@@ -72,7 +84,7 @@ Essas opções podem ser complementares ou alternativas; não formam uma cadeia 
 
 ## Fontes oficiais e atualização
 
-- [Certified Information Privacy Technologist — página ou catálogo oficial](https://iapp.org/certify/cipt/)
+- [Certified Information Privacy Technologist: página ou catálogo oficial](https://iapp.org/certify/cipt/)
 - [Catálogo de IAPP](https://iapp.org/certify/)
 - [Guia de escolha de certificações](como-escolher.md)
 

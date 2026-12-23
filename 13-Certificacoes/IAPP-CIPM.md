@@ -1,4 +1,4 @@
-# IAPP-CIPM — Certified Information Privacy Manager
+# IAPP-CIPM: Certified Information Privacy Manager
 
 [← Catálogo de certificações](README.md) · [Comparação por emissor](catalogo-por-emissor.md) · [Trilhas de carreira](../14-Roadmap/certificacoes-por-area.md)
 
@@ -26,24 +26,36 @@ Conferir regras de prova e manutenção; não equivale automaticamente a habilit
 
 O exame, o treinamento e a emissão da credencial podem ter condições distintas. Confirme na fonte: versão do programa, formato de avaliação, idiomas, modalidade, validade, renovação, taxas, impostos, retake, eventual treinamento obrigatório e documentação de experiência. Faça a inscrição exclusivamente pelos canais autorizados. Este guia não fixa valores nem duração de prova sem confirmação individual da edição.
 
-## Conteúdos a estudar
+## Conteúdos explicados e aplicação profissional
 
-Os temas são uma organização didática para preparação, não uma transcrição integral nem pesos oficiais de exame.
+### Programa
 
-1. **Estrutura do programa.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-2. **Governança.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-3. **Inventário e avaliação.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-4. **Implementação de controles.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-5. **Monitoramento e resposta.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
+defina escopo, liderança, papéis, políticas, inventário e aprovação. Governança deve integrar atividades do negócio.
+
+### Implementação
+
+mapeie fluxos, terceiros, riscos, treinamento, direitos e retenção. Priorize lacunas por impacto e obrigação, com responsáveis e prazos.
+
+### Operação
+
+estabeleça canais para solicitações, incidentes, revisão de fornecedores e avaliações de impacto. Documente decisões e escalonamento jurídico.
+
+### Medição
+
+monitore prazo de resposta, cobertura do inventário, correções e revisão de controles. Métricas devem representar eficácia, não só volume documental.
+
+### Caso comentado
+
+pedido de exclusão inclui dados retidos por obrigação legal. Identifique escopo e obrigação, coordene decisão e comunique resultado conforme lei.
 
 ## Plano de estudo sugerido
 
 | Etapa | Conteúdo | Entrega |
 | --- | --- | --- |
-| 1 — Diagnóstico | Estrutura do programa; governança | Mapa de lacunas com objetivos oficiais |
-| 2 — Consolidação | inventário e avaliação; implementação de controles | Resumo de decisões e casos de uso |
-| 3 — Aplicação | implementação de controles; monitoramento e resposta | Projeto de laboratório e revisão técnica |
-| 4 — Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
+| 1: Diagnóstico | Estrutura do programa; governança | Mapa de lacunas com objetivos oficiais |
+| 2: Consolidação | inventário e avaliação; implementação de controles | Resumo de decisões e casos de uso |
+| 3: Aplicação | implementação de controles; monitoramento e resposta | Projeto de laboratório e revisão técnica |
+| 4: Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
 
 A duração depende do ponto de partida e do formato. Para uma prova prática, repita exercícios sem depender de instruções passo a passo; para uma prova de conhecimentos, explique a justificativa das escolhas em cenários novos. Não use dumps ou material protegido.
 
@@ -72,7 +84,7 @@ Essas opções podem ser complementares ou alternativas; não formam uma cadeia 
 
 ## Fontes oficiais e atualização
 
-- [Certified Information Privacy Manager — página ou catálogo oficial](https://iapp.org/certify/cipm/)
+- [Certified Information Privacy Manager: página ou catálogo oficial](https://iapp.org/certify/cipm/)
 - [Catálogo de IAPP](https://iapp.org/certify/)
 - [Guia de escolha de certificações](como-escolher.md)
 

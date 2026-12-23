@@ -1,4 +1,4 @@
-# CCNP-Security — Cisco Certified Network Professional Security
+# CCNP-Security: Cisco Certified Network Professional Security
 
 [← Catálogo de certificações](README.md) · [Comparação por emissor](catalogo-por-emissor.md) · [Trilhas de carreira](../14-Roadmap/certificacoes-por-area.md)
 
@@ -26,25 +26,36 @@ A credencial exige exame core e uma concentração elegível; verificar exames a
 
 O exame, o treinamento e a emissão da credencial podem ter condições distintas. Confirme na fonte: versão do programa, formato de avaliação, idiomas, modalidade, validade, renovação, taxas, impostos, retake, eventual treinamento obrigatório e documentação de experiência. Faça a inscrição exclusivamente pelos canais autorizados. Este guia não fixa valores nem duração de prova sem confirmação individual da edição.
 
-## Conteúdos a estudar
+## Conteúdos explicados e aplicação profissional
 
-Os temas são uma organização didática para preparação, não uma transcrição integral nem pesos oficiais de exame.
+### Arquitetura
 
-1. **Arquitetura de segurança de rede.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-2. **Acesso seguro.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-3. **Firewalls.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-4. **VPN.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-5. **Proteção de endpoints.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-6. **Monitoramento e automação.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
+relacione perímetro, segmentação, acesso remoto, identidade e proteção de aplicações. Defina políticas por zonas, fluxos e necessidade de negócio.
+
+### Firewalls e VPN
+
+compare regras com estado, inspeção, autenticação e proteção de túnel. VPN não significa que todos os recursos internos devam ser acessíveis.
+
+### Acesso e visibilidade
+
+integre identidade, dispositivos e políticas, monitore logs e investigue falhas. Valide interoperabilidade com serviços existentes.
+
+### Operação
+
+aprofunde a concentração escolhida, consulte documentação dos produtos vigentes, versione mudanças e teste rollback.
+
+### Caso comentado
+
+regra permite acesso amplo para resolver problema temporário. Restrinja origem, destino, serviço e duração, teste fluxo necessário e registre aprovação.
 
 ## Plano de estudo sugerido
 
 | Etapa | Conteúdo | Entrega |
 | --- | --- | --- |
-| 1 — Diagnóstico | Arquitetura de segurança de rede; acesso seguro | Mapa de lacunas com objetivos oficiais |
-| 2 — Consolidação | firewalls; VPN; proteção de endpoints | Resumo de decisões e casos de uso |
-| 3 — Aplicação | proteção de endpoints; monitoramento e automação | Projeto de laboratório e revisão técnica |
-| 4 — Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
+| 1: Diagnóstico | Arquitetura de segurança de rede; acesso seguro | Mapa de lacunas com objetivos oficiais |
+| 2: Consolidação | firewalls; VPN; proteção de endpoints | Resumo de decisões e casos de uso |
+| 3: Aplicação | proteção de endpoints; monitoramento e automação | Projeto de laboratório e revisão técnica |
+| 4: Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
 
 A duração depende do ponto de partida e do formato. Para uma prova prática, repita exercícios sem depender de instruções passo a passo; para uma prova de conhecimentos, explique a justificativa das escolhas em cenários novos. Não use dumps ou material protegido.
 
@@ -73,7 +84,7 @@ Essas opções podem ser complementares ou alternativas; não formam uma cadeia 
 
 ## Fontes oficiais e atualização
 
-- [Cisco Certified Network Professional Security — página ou catálogo oficial](https://www.cisco.com/site/us/en/learn/training-certifications/certifications/index.html)
+- [Cisco Certified Network Professional Security: página ou catálogo oficial](https://www.cisco.com/site/us/en/learn/training-certifications/certifications/index.html)
 - [Catálogo de Cisco](https://www.cisco.com/site/us/en/learn/training-certifications/certifications/index.html)
 - [Guia de escolha de certificações](como-escolher.md)
 

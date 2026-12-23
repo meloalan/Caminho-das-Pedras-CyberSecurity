@@ -1,4 +1,4 @@
-# IAPP-CIPP-E — Certified Information Privacy Professional/Europe
+# IAPP-CIPP-E: Certified Information Privacy Professional/Europe
 
 [← Catálogo de certificações](README.md) · [Comparação por emissor](catalogo-por-emissor.md) · [Trilhas de carreira](../14-Roadmap/certificacoes-por-area.md)
 
@@ -26,24 +26,36 @@ Conferir condições de prova, manutenção e versão do corpo de conhecimento.
 
 O exame, o treinamento e a emissão da credencial podem ter condições distintas. Confirme na fonte: versão do programa, formato de avaliação, idiomas, modalidade, validade, renovação, taxas, impostos, retake, eventual treinamento obrigatório e documentação de experiência. Faça a inscrição exclusivamente pelos canais autorizados. Este guia não fixa valores nem duração de prova sem confirmação individual da edição.
 
-## Conteúdos a estudar
+## Conteúdos explicados e aplicação profissional
 
-Os temas são uma organização didática para preparação, não uma transcrição integral nem pesos oficiais de exame.
+### GDPR
 
-1. **Conceitos de proteção de dados.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-2. **Fundamentos GDPR.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-3. **Direitos dos titulares.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-4. **Obrigações de controladores e operadores.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-5. **Transferências internacionais.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
+identifique controlador, processador, princípios, bases legais e direitos. Consentimento é uma base possível, não requisito universal.
+
+### Obrigações
+
+avalie transparência, minimização, segurança, retenção, registros e incidentes. Obrigações dependem de contexto e natureza do tratamento.
+
+### Transferências
+
+identifique países, fornecedores e mecanismos aplicáveis; consulte orientação jurídica para transferências internacionais e avaliações de impacto.
+
+### Brasil e UE
+
+compare GDPR e LGPD sem presumir equivalência de conceitos, prazos ou bases. Use fontes legais oficiais.
+
+### Caso comentado
+
+empresa quer reutilizar dados de clientes para finalidade nova. Avalie compatibilidade, base legal, transparência e minimização; consentimento anterior não autoriza automaticamente qualquer uso.
 
 ## Plano de estudo sugerido
 
 | Etapa | Conteúdo | Entrega |
 | --- | --- | --- |
-| 1 — Diagnóstico | Conceitos de proteção de dados; fundamentos GDPR | Mapa de lacunas com objetivos oficiais |
-| 2 — Consolidação | direitos dos titulares; obrigações de controladores e operadores | Resumo de decisões e casos de uso |
-| 3 — Aplicação | obrigações de controladores e operadores; transferências internacionais | Projeto de laboratório e revisão técnica |
-| 4 — Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
+| 1: Diagnóstico | Conceitos de proteção de dados; fundamentos GDPR | Mapa de lacunas com objetivos oficiais |
+| 2: Consolidação | direitos dos titulares; obrigações de controladores e operadores | Resumo de decisões e casos de uso |
+| 3: Aplicação | obrigações de controladores e operadores; transferências internacionais | Projeto de laboratório e revisão técnica |
+| 4: Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
 
 A duração depende do ponto de partida e do formato. Para uma prova prática, repita exercícios sem depender de instruções passo a passo; para uma prova de conhecimentos, explique a justificativa das escolhas em cenários novos. Não use dumps ou material protegido.
 
@@ -72,7 +84,7 @@ Essas opções podem ser complementares ou alternativas; não formam uma cadeia 
 
 ## Fontes oficiais e atualização
 
-- [Certified Information Privacy Professional/Europe — página ou catálogo oficial](https://iapp.org/certify/cippe/)
+- [Certified Information Privacy Professional/Europe: página ou catálogo oficial](https://iapp.org/certify/cippe/)
 - [Catálogo de IAPP](https://iapp.org/certify/)
 - [Guia de escolha de certificações](como-escolher.md)
 

@@ -1,4 +1,4 @@
-# ISO27001-Lead-Auditor — ISO/IEC 27001 Lead Auditor
+# ISO27001-Lead-Auditor: ISO/IEC 27001 Lead Auditor
 
 [← Catálogo de certificações](README.md) · [Comparação por emissor](catalogo-por-emissor.md) · [Trilhas de carreira](../14-Roadmap/certificacoes-por-area.md)
 
@@ -26,24 +26,36 @@ Regras variam por organismo certificador; certificado de conclusão de curso pod
 
 O exame, o treinamento e a emissão da credencial podem ter condições distintas. Confirme na fonte: versão do programa, formato de avaliação, idiomas, modalidade, validade, renovação, taxas, impostos, retake, eventual treinamento obrigatório e documentação de experiência. Faça a inscrição exclusivamente pelos canais autorizados. Este guia não fixa valores nem duração de prova sem confirmação individual da edição.
 
-## Conteúdos a estudar
+## Conteúdos explicados e aplicação profissional
 
-Os temas são uma organização didática para preparação, não uma transcrição integral nem pesos oficiais de exame.
+### Critérios
 
-1. **Princípios de auditoria.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-2. **Planejamento e amostragem.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-3. **Entrevistas e evidências.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-4. **Avaliação do SGSI.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-5. **Achados e acompanhamento.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
+delimite escopo, objetivos, requisitos e documentação aplicável. Preserve imparcialidade e evite auditar próprio trabalho sem salvaguardas.
+
+### Planejamento
+
+use entrevistas, observação, documentos e amostras. Evidência deve ser verificável e vinculada ao critério; amostragem não garante cobertura integral.
+
+### Achados
+
+compare condição observada com requisito, registre evidência e explique desvio. Diferencie oportunidade de melhoria de não conformidade conforme metodologia.
+
+### Acompanhamento
+
+avalie correção imediata, causa raiz, ação corretiva e eficácia. Conclusão deve refletir limites de escopo e amostra.
+
+### Caso comentado
+
+revisão de acesso está atrasada. Verifique critério, população, evidências e contexto antes de classificar achado; registre desvio sem inventar impacto.
 
 ## Plano de estudo sugerido
 
 | Etapa | Conteúdo | Entrega |
 | --- | --- | --- |
-| 1 — Diagnóstico | Princípios de auditoria; planejamento e amostragem | Mapa de lacunas com objetivos oficiais |
-| 2 — Consolidação | entrevistas e evidências; avaliação do SGSI | Resumo de decisões e casos de uso |
-| 3 — Aplicação | avaliação do SGSI; achados e acompanhamento | Projeto de laboratório e revisão técnica |
-| 4 — Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
+| 1: Diagnóstico | Princípios de auditoria; planejamento e amostragem | Mapa de lacunas com objetivos oficiais |
+| 2: Consolidação | entrevistas e evidências; avaliação do SGSI | Resumo de decisões e casos de uso |
+| 3: Aplicação | avaliação do SGSI; achados e acompanhamento | Projeto de laboratório e revisão técnica |
+| 4: Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
 
 A duração depende do ponto de partida e do formato. Para uma prova prática, repita exercícios sem depender de instruções passo a passo; para uma prova de conhecimentos, explique a justificativa das escolhas em cenários novos. Não use dumps ou material protegido.
 
@@ -72,7 +84,7 @@ Essas opções podem ser complementares ou alternativas; não formam uma cadeia 
 
 ## Fontes oficiais e atualização
 
-- [ISO/IEC 27001 Lead Auditor — página ou catálogo oficial](https://www.iso.org/standard/27001)
+- [ISO/IEC 27001 Lead Auditor: página ou catálogo oficial](https://www.iso.org/standard/27001)
 - [Catálogo de Organismos de certificação de pessoas](https://www.iso.org/standard/27001)
 - [Guia de escolha de certificações](como-escolher.md)
 

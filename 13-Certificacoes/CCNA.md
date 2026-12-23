@@ -1,4 +1,4 @@
-# CCNA — Cisco Certified Network Associate
+# CCNA: Cisco Certified Network Associate
 
 [← Catálogo de certificações](README.md) · [Comparação por emissor](catalogo-por-emissor.md) · [Trilhas de carreira](../14-Roadmap/certificacoes-por-area.md)
 
@@ -26,25 +26,36 @@ Sem pré-requisito formal típico; prática de redes e simulação é recomendad
 
 O exame, o treinamento e a emissão da credencial podem ter condições distintas. Confirme na fonte: versão do programa, formato de avaliação, idiomas, modalidade, validade, renovação, taxas, impostos, retake, eventual treinamento obrigatório e documentação de experiência. Faça a inscrição exclusivamente pelos canais autorizados. Este guia não fixa valores nem duração de prova sem confirmação individual da edição.
 
-## Conteúdos a estudar
+## Conteúdos explicados e aplicação profissional
 
-Os temas são uma organização didática para preparação, não uma transcrição integral nem pesos oficiais de exame.
+### Redes
 
-1. **Fundamentos de redes.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-2. **Acesso à rede.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-3. **Conectividade IP.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-4. **Serviços IP.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-5. **Segurança básica.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-6. **Automação e programabilidade.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
+compreenda Ethernet, endereçamento IPv4 e IPv6, sub-redes, ARP e roteamento. Diferencie quadro, pacote e segmento e acompanhe o caminho entre hosts.
+
+### Switching
+
+VLANs segmentam domínios, trunks transportam múltiplas VLANs e STP ajuda a evitar loops. Valide conectividade e políticas entre segmentos.
+
+### IP e serviços
+
+revise rotas, DNS, DHCP, NAT, NTP e monitoramento. Uma rota de ida não garante caminho de retorno; investigue ambos.
+
+### Segurança e automação
+
+aplique administração segura, ACLs e segmentação; conheça conceitos de APIs e automação. Documente configuração e teste mudanças em simulador.
+
+### Caso comentado
+
+hosts na mesma VLAN se comunicam, mas não chegam a outra rede. Verifique gateway, roteamento, ACL e caminho de retorno antes de alterar switches.
 
 ## Plano de estudo sugerido
 
 | Etapa | Conteúdo | Entrega |
 | --- | --- | --- |
-| 1 — Diagnóstico | Fundamentos de redes; acesso à rede | Mapa de lacunas com objetivos oficiais |
-| 2 — Consolidação | conectividade IP; serviços IP; segurança básica | Resumo de decisões e casos de uso |
-| 3 — Aplicação | segurança básica; automação e programabilidade | Projeto de laboratório e revisão técnica |
-| 4 — Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
+| 1: Diagnóstico | Fundamentos de redes; acesso à rede | Mapa de lacunas com objetivos oficiais |
+| 2: Consolidação | conectividade IP; serviços IP; segurança básica | Resumo de decisões e casos de uso |
+| 3: Aplicação | segurança básica; automação e programabilidade | Projeto de laboratório e revisão técnica |
+| 4: Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
 
 A duração depende do ponto de partida e do formato. Para uma prova prática, repita exercícios sem depender de instruções passo a passo; para uma prova de conhecimentos, explique a justificativa das escolhas em cenários novos. Não use dumps ou material protegido.
 
@@ -73,7 +84,7 @@ Essas opções podem ser complementares ou alternativas; não formam uma cadeia 
 
 ## Fontes oficiais e atualização
 
-- [Cisco Certified Network Associate — página ou catálogo oficial](https://www.cisco.com/site/us/en/learn/training-certifications/certifications/associate/ccna/index.html)
+- [Cisco Certified Network Associate: página ou catálogo oficial](https://www.cisco.com/site/us/en/learn/training-certifications/certifications/associate/ccna/index.html)
 - [Catálogo de Cisco](https://www.cisco.com/site/us/en/learn/training-certifications/certifications/index.html)
 - [Guia de escolha de certificações](como-escolher.md)
 

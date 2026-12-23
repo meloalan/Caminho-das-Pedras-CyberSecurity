@@ -1,4 +1,4 @@
-# ISO27001-Lead-Implementer — ISO/IEC 27001 Lead Implementer
+# ISO27001-Lead-Implementer: ISO/IEC 27001 Lead Implementer
 
 [← Catálogo de certificações](README.md) · [Comparação por emissor](catalogo-por-emissor.md) · [Trilhas de carreira](../14-Roadmap/certificacoes-por-area.md)
 
@@ -26,25 +26,36 @@ ISO publica a norma, mas não emite esta certificação individual; requisitos, 
 
 O exame, o treinamento e a emissão da credencial podem ter condições distintas. Confirme na fonte: versão do programa, formato de avaliação, idiomas, modalidade, validade, renovação, taxas, impostos, retake, eventual treinamento obrigatório e documentação de experiência. Faça a inscrição exclusivamente pelos canais autorizados. Este guia não fixa valores nem duração de prova sem confirmação individual da edição.
 
-## Conteúdos a estudar
+## Conteúdos explicados e aplicação profissional
 
-Os temas são uma organização didática para preparação, não uma transcrição integral nem pesos oficiais de exame.
+### Contexto
 
-1. **Contexto e escopo do SGSI.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-2. **Liderança.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-3. **Avaliação e tratamento de riscos.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-4. **Declaração de aplicabilidade.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-5. **Operação.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-6. **Avaliação e melhoria contínua.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
+identifique partes interessadas, requisitos, escopo e interfaces do SGSI. Liderança define política e responsabilidades; o sistema deve refletir riscos reais.
+
+### Risco
+
+estabeleça critérios, identifique cenários, avalie e trate riscos. A Declaração de Aplicabilidade (SoA) registra controles necessários, justificativas e status conforme a norma.
+
+### Operação
+
+implemente controles, competência, comunicação, documentação, mudanças e monitoramento. Anexo A é referência de completude, não lista para implantação indiscriminada.
+
+### Melhoria
+
+realize auditorias internas, análise crítica, tratamento de não conformidades e ações corretivas. Evidências precisam demonstrar funcionamento.
+
+### Caso comentado
+
+organização copia SoA de outra empresa. Reavalie escopo, riscos e obrigações, justifique controles e registre implementação; copiar documento não demonstra conformidade.
 
 ## Plano de estudo sugerido
 
 | Etapa | Conteúdo | Entrega |
 | --- | --- | --- |
-| 1 — Diagnóstico | Contexto e escopo do SGSI; liderança | Mapa de lacunas com objetivos oficiais |
-| 2 — Consolidação | avaliação e tratamento de riscos; declaração de aplicabilidade; operação | Resumo de decisões e casos de uso |
-| 3 — Aplicação | operação; avaliação e melhoria contínua | Projeto de laboratório e revisão técnica |
-| 4 — Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
+| 1: Diagnóstico | Contexto e escopo do SGSI; liderança | Mapa de lacunas com objetivos oficiais |
+| 2: Consolidação | avaliação e tratamento de riscos; declaração de aplicabilidade; operação | Resumo de decisões e casos de uso |
+| 3: Aplicação | operação; avaliação e melhoria contínua | Projeto de laboratório e revisão técnica |
+| 4: Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
 
 A duração depende do ponto de partida e do formato. Para uma prova prática, repita exercícios sem depender de instruções passo a passo; para uma prova de conhecimentos, explique a justificativa das escolhas em cenários novos. Não use dumps ou material protegido.
 
@@ -73,7 +84,7 @@ Essas opções podem ser complementares ou alternativas; não formam uma cadeia 
 
 ## Fontes oficiais e atualização
 
-- [ISO/IEC 27001 Lead Implementer — página ou catálogo oficial](https://www.iso.org/standard/27001)
+- [ISO/IEC 27001 Lead Implementer: página ou catálogo oficial](https://www.iso.org/standard/27001)
 - [Catálogo de Organismos de certificação de pessoas](https://www.iso.org/standard/27001)
 - [Guia de escolha de certificações](como-escolher.md)
 
