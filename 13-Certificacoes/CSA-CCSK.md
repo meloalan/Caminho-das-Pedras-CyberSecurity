@@ -1,4 +1,4 @@
-# CSA-CCSK — Certificate of Cloud Security Knowledge
+# CSA-CCSK: Certificate of Cloud Security Knowledge
 
 [← Catálogo de certificações](README.md) · [Comparação por emissor](catalogo-por-emissor.md) · [Trilhas de carreira](../14-Roadmap/certificacoes-por-area.md)
 
@@ -26,25 +26,36 @@ Certificado de conhecimento; conferir modalidade, edição e regras CSA. Não co
 
 O exame, o treinamento e a emissão da credencial podem ter condições distintas. Confirme na fonte: versão do programa, formato de avaliação, idiomas, modalidade, validade, renovação, taxas, impostos, retake, eventual treinamento obrigatório e documentação de experiência. Faça a inscrição exclusivamente pelos canais autorizados. Este guia não fixa valores nem duração de prova sem confirmação individual da edição.
 
-## Conteúdos a estudar
+## Conteúdos explicados e aplicação profissional
 
-Os temas são uma organização didática para preparação, não uma transcrição integral nem pesos oficiais de exame.
+### Governança
 
-1. **Governança cloud.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-2. **Risco e compliance.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-3. **Arquitetura.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-4. **IAM.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-5. **Segurança de dados e aplicações.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-6. **Monitoramento e resposta.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
+identifique responsabilidades do provedor e cliente, contratos, dados, portabilidade e risco de terceiros. Serviço certificado não torna aplicação automaticamente conforme.
+
+### Arquitetura
+
+compare IaaS, PaaS e SaaS, redes, identidades, APIs e isolamento. Defina fronteiras de confiança e requisitos de telemetria.
+
+### Dados
+
+classifique informações, controle chaves, retenção, localização e descarte. IAM, criptografia e políticas de exposição tratam riscos complementares.
+
+### Operação
+
+monitore postura, incidentes e mudanças, teste recuperação e plano de saída. Use frameworks CSA como apoio, verificando edição vigente.
+
+### Caso comentado
+
+fornecedor apresenta relatório de auditoria. Verifique período, escopo, exceções e responsabilidades do cliente antes de usá-lo como evidência de conformidade.
 
 ## Plano de estudo sugerido
 
 | Etapa | Conteúdo | Entrega |
 | --- | --- | --- |
-| 1 — Diagnóstico | Governança cloud; risco e compliance | Mapa de lacunas com objetivos oficiais |
-| 2 — Consolidação | arquitetura; IAM; segurança de dados e aplicações | Resumo de decisões e casos de uso |
-| 3 — Aplicação | segurança de dados e aplicações; monitoramento e resposta | Projeto de laboratório e revisão técnica |
-| 4 — Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
+| 1: Diagnóstico | Governança cloud; risco e compliance | Mapa de lacunas com objetivos oficiais |
+| 2: Consolidação | arquitetura; IAM; segurança de dados e aplicações | Resumo de decisões e casos de uso |
+| 3: Aplicação | segurança de dados e aplicações; monitoramento e resposta | Projeto de laboratório e revisão técnica |
+| 4: Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
 
 A duração depende do ponto de partida e do formato. Para uma prova prática, repita exercícios sem depender de instruções passo a passo; para uma prova de conhecimentos, explique a justificativa das escolhas em cenários novos. Não use dumps ou material protegido.
 
@@ -73,7 +84,7 @@ Essas opções podem ser complementares ou alternativas; não formam uma cadeia 
 
 ## Fontes oficiais e atualização
 
-- [Certificate of Cloud Security Knowledge — página ou catálogo oficial](https://cloudsecurityalliance.org/education/ccsk)
+- [Certificate of Cloud Security Knowledge: página ou catálogo oficial](https://cloudsecurityalliance.org/education/ccsk)
 - [Catálogo de Cloud Security Alliance](https://cloudsecurityalliance.org/education/ccsk)
 - [Guia de escolha de certificações](como-escolher.md)
 

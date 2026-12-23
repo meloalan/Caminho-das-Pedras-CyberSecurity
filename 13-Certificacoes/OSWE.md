@@ -1,4 +1,4 @@
-# OSWE — OffSec Web Expert
+# OSWE: OffSec Web Expert
 
 [← Catálogo de certificações](README.md) · [Comparação por emissor](catalogo-por-emissor.md) · [Trilhas de carreira](../14-Roadmap/certificacoes-por-area.md)
 
@@ -26,24 +26,36 @@ Domínio de programação, HTTP e segurança web; consultar requisitos do fornec
 
 O exame, o treinamento e a emissão da credencial podem ter condições distintas. Confirme na fonte: versão do programa, formato de avaliação, idiomas, modalidade, validade, renovação, taxas, impostos, retake, eventual treinamento obrigatório e documentação de experiência. Faça a inscrição exclusivamente pelos canais autorizados. Este guia não fixa valores nem duração de prova sem confirmação individual da edição.
 
-## Conteúdos a estudar
+## Conteúdos explicados e aplicação profissional
 
-Os temas são uma organização didática para preparação, não uma transcrição integral nem pesos oficiais de exame.
+### Revisão de código
 
-1. **Revisão de código.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-2. **Fluxos de autenticação e autorização.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-3. **Validação de entradas.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-4. **Análise de causa raiz.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-5. **Relatórios e correções.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
+mapeie pontos de entrada, rotas, serviços, dependências e fronteiras de confiança. Observe como dados percorrem validação, autenticação, autorização e persistência.
+
+### Identidade e sessão
+
+autenticação não garante autorização por recurso. Revise controle de acesso no servidor, isolamento entre usuários e ciclo de sessão.
+
+### Causa raiz
+
+diferencie sintoma, condição vulnerável e impacto. Use testes controlados em aplicação própria ou intencionalmente vulnerável, registrando versões e hipóteses.
+
+### Correções
+
+priorize controle no ponto adequado, bibliotecas seguras e testes de regressão. Revise ocorrências semelhantes para evitar corrigir apenas uma rota.
+
+### Caso comentado
+
+interface esconde função administrativa, mas servidor não valida papel. A correção é autorização no servidor com testes negativos; ocultar botão não é controle suficiente.
 
 ## Plano de estudo sugerido
 
 | Etapa | Conteúdo | Entrega |
 | --- | --- | --- |
-| 1 — Diagnóstico | Revisão de código; fluxos de autenticação e autorização | Mapa de lacunas com objetivos oficiais |
-| 2 — Consolidação | validação de entradas; análise de causa raiz | Resumo de decisões e casos de uso |
-| 3 — Aplicação | análise de causa raiz; relatórios e correções | Projeto de laboratório e revisão técnica |
-| 4 — Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
+| 1: Diagnóstico | Revisão de código; fluxos de autenticação e autorização | Mapa de lacunas com objetivos oficiais |
+| 2: Consolidação | validação de entradas; análise de causa raiz | Resumo de decisões e casos de uso |
+| 3: Aplicação | análise de causa raiz; relatórios e correções | Projeto de laboratório e revisão técnica |
+| 4: Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
 
 A duração depende do ponto de partida e do formato. Para uma prova prática, repita exercícios sem depender de instruções passo a passo; para uma prova de conhecimentos, explique a justificativa das escolhas em cenários novos. Não use dumps ou material protegido.
 
@@ -72,7 +84,7 @@ Essas opções podem ser complementares ou alternativas; não formam uma cadeia 
 
 ## Fontes oficiais e atualização
 
-- [OffSec Web Expert — página ou catálogo oficial](https://www.offsec.com/)
+- [OffSec Web Expert: página ou catálogo oficial](https://www.offsec.com/)
 - [Catálogo de OffSec](https://www.offsec.com/)
 - [Guia de escolha de certificações](como-escolher.md)
 

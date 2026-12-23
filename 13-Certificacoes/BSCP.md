@@ -1,4 +1,4 @@
-# BSCP — Burp Suite Certified Practitioner
+# BSCP: Burp Suite Certified Practitioner
 
 [← Catálogo de certificações](README.md) · [Comparação por emissor](catalogo-por-emissor.md) · [Trilhas de carreira](../14-Roadmap/certificacoes-por-area.md)
 
@@ -26,25 +26,36 @@ Conferir exigência de licença Burp Suite Professional, disponibilidade e regra
 
 O exame, o treinamento e a emissão da credencial podem ter condições distintas. Confirme na fonte: versão do programa, formato de avaliação, idiomas, modalidade, validade, renovação, taxas, impostos, retake, eventual treinamento obrigatório e documentação de experiência. Faça a inscrição exclusivamente pelos canais autorizados. Este guia não fixa valores nem duração de prova sem confirmação individual da edição.
 
-## Conteúdos a estudar
+## Conteúdos explicados e aplicação profissional
 
-Os temas são uma organização didática para preparação, não uma transcrição integral nem pesos oficiais de exame.
+### HTTP
 
-1. **HTTP e sessões.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-2. **Controle de acesso.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-3. **Validação de entradas.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-4. **Segurança de APIs.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-5. **Testes de aplicações web.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-6. **Interpretação de achados.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
+compreenda métodos, cabeçalhos, cookies, redirecionamentos e sessões. Proxy de teste autorizado permite observar requisições e respostas, mas não substitui análise de lógica.
+
+### Controle de acesso
+
+diferencie autenticação, autorização horizontal e vertical. Avalie se cada operação verifica identidade, papel e recurso no servidor.
+
+### Aplicações e APIs
+
+estude validação de entrada, tratamento de erros, serialização, origem de dados e limites de confiança. Use labs Web Security Academy conforme regras.
+
+### Relatórios
+
+registre causa, contexto, impacto e correção, incluindo teste de regressão. Resultado de scanner não comprova automaticamente vulnerabilidade.
+
+### Caso comentado
+
+aplicação retorna dados de outra conta mesmo com sessão válida. Problema é autorização por objeto, não falta de autenticação. Teste correção com contas fictícias.
 
 ## Plano de estudo sugerido
 
 | Etapa | Conteúdo | Entrega |
 | --- | --- | --- |
-| 1 — Diagnóstico | HTTP e sessões; controle de acesso | Mapa de lacunas com objetivos oficiais |
-| 2 — Consolidação | validação de entradas; segurança de APIs; testes de aplicações web | Resumo de decisões e casos de uso |
-| 3 — Aplicação | testes de aplicações web; interpretação de achados | Projeto de laboratório e revisão técnica |
-| 4 — Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
+| 1: Diagnóstico | HTTP e sessões; controle de acesso | Mapa de lacunas com objetivos oficiais |
+| 2: Consolidação | validação de entradas; segurança de APIs; testes de aplicações web | Resumo de decisões e casos de uso |
+| 3: Aplicação | testes de aplicações web; interpretação de achados | Projeto de laboratório e revisão técnica |
+| 4: Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
 
 A duração depende do ponto de partida e do formato. Para uma prova prática, repita exercícios sem depender de instruções passo a passo; para uma prova de conhecimentos, explique a justificativa das escolhas em cenários novos. Não use dumps ou material protegido.
 
@@ -73,7 +84,7 @@ Essas opções podem ser complementares ou alternativas; não formam uma cadeia 
 
 ## Fontes oficiais e atualização
 
-- [Burp Suite Certified Practitioner — página ou catálogo oficial](https://portswigger.net/web-security/certification)
+- [Burp Suite Certified Practitioner: página ou catálogo oficial](https://portswigger.net/web-security/certification)
 - [Catálogo de PortSwigger](https://portswigger.net/web-security/certification)
 - [Guia de escolha de certificações](como-escolher.md)
 

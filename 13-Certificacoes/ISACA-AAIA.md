@@ -1,4 +1,4 @@
-# ISACA-AAIA — Advanced in AI Audit
+# ISACA-AAIA: Advanced in AI Audit
 
 [← Catálogo de certificações](README.md) · [Comparação por emissor](catalogo-por-emissor.md) · [Trilhas de carreira](../14-Roadmap/certificacoes-por-area.md)
 
@@ -22,28 +22,40 @@ Antes de investir, compare a descrição da vaga desejada com os conhecimentos a
 
 ## Requisitos, inscrição e manutenção
 
-Verificar credenciais aceitas e requisitos de elegibilidade da ISACA; não é certificação de entrada.
+Para emissão, exige CISA ativo ou outra credencial avançada de auditoria aceita pela ISACA. Consulte a [lista oficial](https://www.isaca.org/credentialing/aaia/get-aaia-certified). Não é uma certificação de entrada.
 
 O exame, o treinamento e a emissão da credencial podem ter condições distintas. Confirme na fonte: versão do programa, formato de avaliação, idiomas, modalidade, validade, renovação, taxas, impostos, retake, eventual treinamento obrigatório e documentação de experiência. Faça a inscrição exclusivamente pelos canais autorizados. Este guia não fixa valores nem duração de prova sem confirmação individual da edição.
 
-## Conteúdos a estudar
+## Conteúdos explicados e aplicação profissional
 
-Os temas são uma organização didática para preparação, não uma transcrição integral nem pesos oficiais de exame.
+### Governança
 
-1. **Governança e riscos de IA.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-2. **Controles do ciclo de vida.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-3. **Qualidade de dados.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-4. **Avaliação e auditoria.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-5. **Comunicação de achados.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
+avalie inventário de IA, papéis, políticas, critérios de aprovação, terceiros e conformidade. Identifique sistemas efetivamente no escopo.
+
+### Ciclo de vida
+
+teste requisitos, dados, validação, monitoramento e aprovação de mudanças. Rastreie versão e origem de dados para permitir revisão.
+
+### Controles
+
+examine IAM de modelos e agentes, classificação, proteção de dados, ambientes separados e resposta a incidentes conforme risco.
+
+### IA na auditoria
+
+ferramentas podem ajudar na análise de populações e evidências, mas exigem validação, proteção de dados e registro de limites. Independência continua necessária.
+
+### Caso comentado
+
+fornecedor afirma ter validado modelo, mas não mostra critérios ou resultados. Solicite evidência adequada e registre achado ou restrição de escopo, sem presumir eficácia.
 
 ## Plano de estudo sugerido
 
 | Etapa | Conteúdo | Entrega |
 | --- | --- | --- |
-| 1 — Diagnóstico | Governança e riscos de IA; controles do ciclo de vida | Mapa de lacunas com objetivos oficiais |
-| 2 — Consolidação | qualidade de dados; avaliação e auditoria | Resumo de decisões e casos de uso |
-| 3 — Aplicação | avaliação e auditoria; comunicação de achados | Projeto de laboratório e revisão técnica |
-| 4 — Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
+| 1: Diagnóstico | Governança e riscos de IA; controles do ciclo de vida | Mapa de lacunas com objetivos oficiais |
+| 2: Consolidação | qualidade de dados; avaliação e auditoria | Resumo de decisões e casos de uso |
+| 3: Aplicação | avaliação e auditoria; comunicação de achados | Projeto de laboratório e revisão técnica |
+| 4: Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
 
 A duração depende do ponto de partida e do formato. Para uma prova prática, repita exercícios sem depender de instruções passo a passo; para uma prova de conhecimentos, explique a justificativa das escolhas em cenários novos. Não use dumps ou material protegido.
 
@@ -72,7 +84,7 @@ Essas opções podem ser complementares ou alternativas; não formam uma cadeia 
 
 ## Fontes oficiais e atualização
 
-- [Advanced in AI Audit — página ou catálogo oficial](https://www.isaca.org/credentialing)
+- [Advanced in AI Audit: página ou catálogo oficial](https://www.isaca.org/credentialing)
 - [Catálogo de ISACA](https://www.isaca.org/credentialing)
 - [Guia de escolha de certificações](como-escolher.md)
 

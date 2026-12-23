@@ -1,4 +1,4 @@
-# OSCP — OffSec Certified Professional / OSCP+
+# OSCP: OffSec Certified Professional / OSCP+
 
 [← Catálogo de certificações](README.md) · [Comparação por emissor](catalogo-por-emissor.md) · [Trilhas de carreira](../14-Roadmap/certificacoes-por-area.md)
 
@@ -26,24 +26,36 @@ Base prática sólida; confira relação entre exame, OSCP e designação OSCP+,
 
 O exame, o treinamento e a emissão da credencial podem ter condições distintas. Confirme na fonte: versão do programa, formato de avaliação, idiomas, modalidade, validade, renovação, taxas, impostos, retake, eventual treinamento obrigatório e documentação de experiência. Faça a inscrição exclusivamente pelos canais autorizados. Este guia não fixa valores nem duração de prova sem confirmação individual da edição.
 
-## Conteúdos a estudar
+## Conteúdos explicados e aplicação profissional
 
-Os temas são uma organização didática para preparação, não uma transcrição integral nem pesos oficiais de exame.
+### Base técnica
 
-1. **Metodologia de avaliação.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-2. **Redes e sistemas.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-3. **Avaliação de aplicações e identidade.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-4. **Validação em laboratório.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-5. **Documentação técnica.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
+consolide redes, Linux, Windows, HTTP e identidade antes de prova prática. Entenda serviços e permissões para formular hipóteses em vez de apenas reproduzir ferramentas.
+
+### Metodologia
+
+organize notas por ativo autorizado, observação, hipótese, teste e resultado. Respeite limites de ambiente e regras de ferramentas da prova.
+
+### Avaliação controlada
+
+pratique em plataformas de treinamento, investigando configurações, serviços e aplicações. Confirme causa e impacto sem extrapolar para sistemas reais.
+
+### Documentação
+
+registre evidência suficiente, procedimento reproduzível dentro do laboratório e correções. Treine gestão de tempo e revisão de relatórios, sem dumps.
+
+### Caso comentado
+
+máquina de treinamento fica indisponível. Verifique conectividade, escopo e estado do ambiente antes de interpretar como efeito do teste. Registre a limitação.
 
 ## Plano de estudo sugerido
 
 | Etapa | Conteúdo | Entrega |
 | --- | --- | --- |
-| 1 — Diagnóstico | Metodologia de avaliação; redes e sistemas | Mapa de lacunas com objetivos oficiais |
-| 2 — Consolidação | avaliação de aplicações e identidade; validação em laboratório | Resumo de decisões e casos de uso |
-| 3 — Aplicação | validação em laboratório; documentação técnica | Projeto de laboratório e revisão técnica |
-| 4 — Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
+| 1: Diagnóstico | Metodologia de avaliação; redes e sistemas | Mapa de lacunas com objetivos oficiais |
+| 2: Consolidação | avaliação de aplicações e identidade; validação em laboratório | Resumo de decisões e casos de uso |
+| 3: Aplicação | validação em laboratório; documentação técnica | Projeto de laboratório e revisão técnica |
+| 4: Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
 
 A duração depende do ponto de partida e do formato. Para uma prova prática, repita exercícios sem depender de instruções passo a passo; para uma prova de conhecimentos, explique a justificativa das escolhas em cenários novos. Não use dumps ou material protegido.
 
@@ -72,7 +84,7 @@ Essas opções podem ser complementares ou alternativas; não formam uma cadeia 
 
 ## Fontes oficiais e atualização
 
-- [OffSec Certified Professional / OSCP+ — página ou catálogo oficial](https://www.offsec.com/)
+- [OffSec Certified Professional / OSCP+: página ou catálogo oficial](https://www.offsec.com/)
 - [Catálogo de OffSec](https://www.offsec.com/)
 - [Guia de escolha de certificações](como-escolher.md)
 

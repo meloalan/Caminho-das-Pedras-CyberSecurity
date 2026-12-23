@@ -1,4 +1,4 @@
-# eJPT — eLearnSecurity Junior Penetration Tester
+# eJPT: eLearnSecurity Junior Penetration Tester
 
 [← Catálogo de certificações](README.md) · [Comparação por emissor](catalogo-por-emissor.md) · [Trilhas de carreira](../14-Roadmap/certificacoes-por-area.md)
 
@@ -26,24 +26,36 @@ Consultar plano de acesso, voucher, formato e validade do fornecedor.
 
 O exame, o treinamento e a emissão da credencial podem ter condições distintas. Confirme na fonte: versão do programa, formato de avaliação, idiomas, modalidade, validade, renovação, taxas, impostos, retake, eventual treinamento obrigatório e documentação de experiência. Faça a inscrição exclusivamente pelos canais autorizados. Este guia não fixa valores nem duração de prova sem confirmação individual da edição.
 
-## Conteúdos a estudar
+## Conteúdos explicados e aplicação profissional
 
-Os temas são uma organização didática para preparação, não uma transcrição integral nem pesos oficiais de exame.
+### Fundamentos
 
-1. **Metodologia e escopo.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-2. **Fundamentos de redes e hosts.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-3. **Avaliação de serviços.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-4. **Segurança web básica.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-5. **Interpretação de resultados.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
+domine IP, portas, serviços, HTTP e Linux; diferencie host, aplicação, conta e processo. Inventário orienta avaliação.
+
+### Metodologia
+
+comece por autorização e escopo, registre ativos e resultados observados. Priorize hipóteses de segurança em ambiente de treinamento, sem tocar serviços externos.
+
+### Avaliação
+
+compare configuração esperada e observada, identifique vulnerabilidades e valide achados de forma controlada. Ausência de resposta pode significar filtragem ou indisponibilidade.
+
+### Comunicação
+
+mantenha notas, evidências e recomendações; diferencie risco potencial de achado confirmado. Reproduza exercícios apenas em ambientes próprios ou autorizados.
+
+### Caso comentado
+
+serviço responde na rede de laboratório, mas scanner não detecta falha. Isso indica apenas que a ferramenta não encontrou falha no teste; não comprova segurança completa.
 
 ## Plano de estudo sugerido
 
 | Etapa | Conteúdo | Entrega |
 | --- | --- | --- |
-| 1 — Diagnóstico | Metodologia e escopo; fundamentos de redes e hosts | Mapa de lacunas com objetivos oficiais |
-| 2 — Consolidação | avaliação de serviços; segurança web básica | Resumo de decisões e casos de uso |
-| 3 — Aplicação | segurança web básica; interpretação de resultados | Projeto de laboratório e revisão técnica |
-| 4 — Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
+| 1: Diagnóstico | Metodologia e escopo; fundamentos de redes e hosts | Mapa de lacunas com objetivos oficiais |
+| 2: Consolidação | avaliação de serviços; segurança web básica | Resumo de decisões e casos de uso |
+| 3: Aplicação | segurança web básica; interpretação de resultados | Projeto de laboratório e revisão técnica |
+| 4: Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
 
 A duração depende do ponto de partida e do formato. Para uma prova prática, repita exercícios sem depender de instruções passo a passo; para uma prova de conhecimentos, explique a justificativa das escolhas em cenários novos. Não use dumps ou material protegido.
 
@@ -72,7 +84,7 @@ Essas opções podem ser complementares ou alternativas; não formam uma cadeia 
 
 ## Fontes oficiais e atualização
 
-- [eLearnSecurity Junior Penetration Tester — página ou catálogo oficial](https://security.ine.com/)
+- [eLearnSecurity Junior Penetration Tester: página ou catálogo oficial](https://security.ine.com/)
 - [Catálogo de INE Security](https://security.ine.com/)
 - [Guia de escolha de certificações](como-escolher.md)
 

@@ -1,4 +1,4 @@
-# PNPT — Practical Network Penetration Tester
+# PNPT: Practical Network Penetration Tester
 
 [← Catálogo de certificações](README.md) · [Comparação por emissor](catalogo-por-emissor.md) · [Trilhas de carreira](../14-Roadmap/certificacoes-por-area.md)
 
@@ -26,24 +26,36 @@ Base prática em redes, Linux e identidade; verificar regras de exame, relatóri
 
 O exame, o treinamento e a emissão da credencial podem ter condições distintas. Confirme na fonte: versão do programa, formato de avaliação, idiomas, modalidade, validade, renovação, taxas, impostos, retake, eventual treinamento obrigatório e documentação de experiência. Faça a inscrição exclusivamente pelos canais autorizados. Este guia não fixa valores nem duração de prova sem confirmação individual da edição.
 
-## Conteúdos a estudar
+## Conteúdos explicados e aplicação profissional
 
-Os temas são uma organização didática para preparação, não uma transcrição integral nem pesos oficiais de exame.
+### Escopo e metodologia
 
-1. **Escopo.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-2. **Avaliação de rede e identidade em laboratório.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-3. **Análise de evidências.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-4. **Relatório profissional.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-5. **Comunicação e recomendações.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
+defina autorização, limites de dados, critérios de interrupção e comunicação. Planeje inventário e validação em redes de treinamento.
+
+### Identidade corporativa
+
+compreenda usuários, grupos, funções, autenticação, delegações e relações de confiança. Permissões indevidas podem criar riscos mesmo sem vulnerabilidade de software.
+
+### Evidências
+
+registre condições e impacto de achados, diferencie configuração vulnerável de comprovação de acesso. Evite alteração de dados e interrupção fora do permitido.
+
+### Relatório e apresentação
+
+explique causa raiz, impacto, recomendação e prioridade a públicos técnico e executivo. Prepare respostas sobre limitações e reteste.
+
+### Caso comentado
+
+avaliação encontra acesso excessivo a compartilhamento interno. Documente permissões, dados fictícios afetados e correção por grupos e menor privilégio, sem expor conteúdo desnecessário.
 
 ## Plano de estudo sugerido
 
 | Etapa | Conteúdo | Entrega |
 | --- | --- | --- |
-| 1 — Diagnóstico | Escopo; avaliação de rede e identidade em laboratório | Mapa de lacunas com objetivos oficiais |
-| 2 — Consolidação | análise de evidências; relatório profissional | Resumo de decisões e casos de uso |
-| 3 — Aplicação | relatório profissional; comunicação e recomendações | Projeto de laboratório e revisão técnica |
-| 4 — Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
+| 1: Diagnóstico | Escopo; avaliação de rede e identidade em laboratório | Mapa de lacunas com objetivos oficiais |
+| 2: Consolidação | análise de evidências; relatório profissional | Resumo de decisões e casos de uso |
+| 3: Aplicação | relatório profissional; comunicação e recomendações | Projeto de laboratório e revisão técnica |
+| 4: Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
 
 A duração depende do ponto de partida e do formato. Para uma prova prática, repita exercícios sem depender de instruções passo a passo; para uma prova de conhecimentos, explique a justificativa das escolhas em cenários novos. Não use dumps ou material protegido.
 
@@ -72,7 +84,7 @@ Essas opções podem ser complementares ou alternativas; não formam uma cadeia 
 
 ## Fontes oficiais e atualização
 
-- [Practical Network Penetration Tester — página ou catálogo oficial](https://certifications.tcm-sec.com/)
+- [Practical Network Penetration Tester: página ou catálogo oficial](https://certifications.tcm-sec.com/)
 - [Catálogo de TCM Security](https://certifications.tcm-sec.com/)
 - [Guia de escolha de certificações](como-escolher.md)
 

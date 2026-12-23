@@ -1,4 +1,4 @@
-# OSEP — OffSec Experienced Penetration Tester
+# OSEP: OffSec Experienced Penetration Tester
 
 [← Catálogo de certificações](README.md) · [Comparação por emissor](catalogo-por-emissor.md) · [Trilhas de carreira](../14-Roadmap/certificacoes-por-area.md)
 
@@ -26,23 +26,36 @@ Experiência equivalente a pentest intermediário e programação; conferir regr
 
 O exame, o treinamento e a emissão da credencial podem ter condições distintas. Confirme na fonte: versão do programa, formato de avaliação, idiomas, modalidade, validade, renovação, taxas, impostos, retake, eventual treinamento obrigatório e documentação de experiência. Faça a inscrição exclusivamente pelos canais autorizados. Este guia não fixa valores nem duração de prova sem confirmação individual da edição.
 
-## Conteúdos a estudar
+## Conteúdos explicados e aplicação profissional
 
-Os temas são uma organização didática para preparação, não uma transcrição integral nem pesos oficiais de exame.
+### Ambientes corporativos
 
-1. **Avaliação avançada de ambientes corporativos.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-2. **Controles de defesa e suas limitações.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-3. **Cadeias de risco em laboratório.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-4. **Documentação e mitigação.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
+compreenda integração entre identidade, sistemas, redes e controles defensivos. Avaliações avançadas exigem escopo detalhado e critérios de interrupção.
+
+### Validação de defesa
+
+teste hipóteses exclusivamente em laboratório autorizado e avalie se telemetria, alertas e processos sustentam conclusões.
+
+### Cadeias de risco
+
+documente dependências entre configurações, privilégios e exposição, sem confundir possibilidade teórica com impacto demonstrado. Avalie controles compensatórios.
+
+### Purple Team
+
+traduza achados em hipóteses defensivas, melhorias de cobertura e testes de regressão. Relacione evidências a comportamentos com limites claros.
+
+### Caso comentado
+
+equipe identifica lacuna de visibilidade em exercício. Determine fonte ausente, proponha coleta e regra testável e valide sem aumentar risco do ambiente.
 
 ## Plano de estudo sugerido
 
 | Etapa | Conteúdo | Entrega |
 | --- | --- | --- |
-| 1 — Diagnóstico | Avaliação avançada de ambientes corporativos; controles de defesa e suas limitações | Mapa de lacunas com objetivos oficiais |
-| 2 — Consolidação | cadeias de risco em laboratório; documentação e mitigação | Resumo de decisões e casos de uso |
-| 3 — Aplicação | cadeias de risco em laboratório; documentação e mitigação | Projeto de laboratório e revisão técnica |
-| 4 — Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
+| 1: Diagnóstico | Avaliação avançada de ambientes corporativos; controles de defesa e suas limitações | Mapa de lacunas com objetivos oficiais |
+| 2: Consolidação | cadeias de risco em laboratório; documentação e mitigação | Resumo de decisões e casos de uso |
+| 3: Aplicação | cadeias de risco em laboratório; documentação e mitigação | Projeto de laboratório e revisão técnica |
+| 4: Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
 
 A duração depende do ponto de partida e do formato. Para uma prova prática, repita exercícios sem depender de instruções passo a passo; para uma prova de conhecimentos, explique a justificativa das escolhas em cenários novos. Não use dumps ou material protegido.
 
@@ -71,7 +84,7 @@ Essas opções podem ser complementares ou alternativas; não formam uma cadeia 
 
 ## Fontes oficiais e atualização
 
-- [OffSec Experienced Penetration Tester — página ou catálogo oficial](https://www.offsec.com/)
+- [OffSec Experienced Penetration Tester: página ou catálogo oficial](https://www.offsec.com/)
 - [Catálogo de OffSec](https://www.offsec.com/)
 - [Guia de escolha de certificações](como-escolher.md)
 

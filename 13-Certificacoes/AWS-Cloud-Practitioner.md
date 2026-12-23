@@ -1,4 +1,4 @@
-# AWS-Cloud-Practitioner — AWS Certified Cloud Practitioner
+# AWS-Cloud-Practitioner: AWS Certified Cloud Practitioner
 
 [← Catálogo de certificações](README.md) · [Comparação por emissor](catalogo-por-emissor.md) · [Trilhas de carreira](../14-Roadmap/certificacoes-por-area.md)
 
@@ -26,24 +26,36 @@ Sem pré-requisito formal típico; verificar versão, idiomas e validade.
 
 O exame, o treinamento e a emissão da credencial podem ter condições distintas. Confirme na fonte: versão do programa, formato de avaliação, idiomas, modalidade, validade, renovação, taxas, impostos, retake, eventual treinamento obrigatório e documentação de experiência. Faça a inscrição exclusivamente pelos canais autorizados. Este guia não fixa valores nem duração de prova sem confirmação individual da edição.
 
-## Conteúdos a estudar
+## Conteúdos explicados e aplicação profissional
 
-Os temas são uma organização didática para preparação, não uma transcrição integral nem pesos oficiais de exame.
+### Conceitos cloud
 
-1. **Conceitos de cloud.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-2. **Responsabilidade compartilhada.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-3. **Serviços e tecnologias AWS.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-4. **Segurança e conformidade.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-5. **Custos e suporte.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
+diferencie escalabilidade, elasticidade, disponibilidade e tolerância a falhas. Compare modelos de contratação e responsabilidades conforme serviço.
+
+### Serviços AWS
+
+EC2 fornece computação; S3 armazena objetos; VPC oferece rede lógica; RDS gerencia bancos. IAM controla permissões e CloudTrail registra atividades de API conforme configuração.
+
+### Segurança
+
+proteja conta raiz, aplique MFA e menor privilégio, classifique dados e entenda responsabilidade compartilhada. Serviços gerenciados não eliminam riscos de configuração.
+
+### Custos
+
+avalie região, volume, tráfego, armazenamento e suporte. Orçamento e alertas ajudam monitorar custos, mas não são necessariamente bloqueio automático.
+
+### Caso comentado
+
+usuário acredita que AWS protege automaticamente dados S3 de compartilhamento indevido. Cliente deve configurar acesso, classificação e proteção conforme serviço.
 
 ## Plano de estudo sugerido
 
 | Etapa | Conteúdo | Entrega |
 | --- | --- | --- |
-| 1 — Diagnóstico | Conceitos de cloud; responsabilidade compartilhada | Mapa de lacunas com objetivos oficiais |
-| 2 — Consolidação | serviços e tecnologias AWS; segurança e conformidade | Resumo de decisões e casos de uso |
-| 3 — Aplicação | segurança e conformidade; custos e suporte | Projeto de laboratório e revisão técnica |
-| 4 — Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
+| 1: Diagnóstico | Conceitos de cloud; responsabilidade compartilhada | Mapa de lacunas com objetivos oficiais |
+| 2: Consolidação | serviços e tecnologias AWS; segurança e conformidade | Resumo de decisões e casos de uso |
+| 3: Aplicação | segurança e conformidade; custos e suporte | Projeto de laboratório e revisão técnica |
+| 4: Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
 
 A duração depende do ponto de partida e do formato. Para uma prova prática, repita exercícios sem depender de instruções passo a passo; para uma prova de conhecimentos, explique a justificativa das escolhas em cenários novos. Não use dumps ou material protegido.
 
@@ -72,7 +84,7 @@ Essas opções podem ser complementares ou alternativas; não formam uma cadeia 
 
 ## Fontes oficiais e atualização
 
-- [AWS Certified Cloud Practitioner — página ou catálogo oficial](https://aws.amazon.com/certification/certified-cloud-practitioner/)
+- [AWS Certified Cloud Practitioner: página ou catálogo oficial](https://aws.amazon.com/certification/certified-cloud-practitioner/)
 - [Catálogo de AWS](https://aws.amazon.com/certification/)
 - [Guia de escolha de certificações](como-escolher.md)
 
