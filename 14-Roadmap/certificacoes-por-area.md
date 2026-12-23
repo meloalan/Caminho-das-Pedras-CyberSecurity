@@ -4,6 +4,8 @@
 
 Atualizado em 23/12/2026. Este guia conecta habilidades, prática e credenciais para orientar a evolução profissional. As sequências são sugestões editoriais, não pré-requisitos oficiais, equivalências ou garantias de promoção. Não é necessário obter todas as certificações de uma linha: escolha as que se encaixam no cargo, na tecnologia e no orçamento.
 
+Acesse também a [biblioteca de 59 guias individuais](../13-Certificacoes/README.md) e o [catálogo por emissor](../13-Certificacoes/catalogo-por-emissor.md) para estudar cada credencial separadamente.
+
 ## 1. Base comum
 
 Comece com redes, Linux/Windows, identidade, segurança, Git e noções de programação. A [ISC2 CC](../13-Certificacoes/ISC2-CC.md) é uma opção inicial sem exigência de experiência. Security+ também é uma opção generalista; Network+ ou CCNA podem apoiar quem precisa reforçar redes. SC-900 e AZ-900 são complementos opcionais de plataforma.

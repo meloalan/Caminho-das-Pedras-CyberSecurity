@@ -1,14 +1,152 @@
-# 13 — Certificações
+# 13 — Certificações em Cybersecurity
 
-[← Voltar para página principal](../README.md)
+[← Voltar à página principal](../README.md) · [Roadmap por área](../14-Roadmap/certificacoes-por-area.md)
 
-Certificações organizam objetivos de estudo; o portfólio precisa mostrar execução, raciocínio e limites reais. Nenhuma certificação é declarada como obtida neste projeto.
+Este módulo é uma biblioteca de preparação em português. Reúne **59 guias individuais de credenciais ou caminhos de certificação**, cinco capítulos dedicados à ISC2 CC e trilhas de carreira. Certificações ajudam a estruturar conhecimento; experiência, prática, ética, comunicação e portfólio continuam essenciais. Não há declaração de certificações obtidas pelo autor.
 
-- [ISC2 CC: Certified in Cybersecurity](ISC2-CC.md)
-- [Roadmap de certificações por área e senioridade](../14-Roadmap/certificacoes-por-area.md)
-- [SC-900: segurança, conformidade e identidade](SC-900.md)
-- [AZ-900: fundamentos Azure](AZ-900.md)
-- [SC-200: operações de segurança](SC-200.md)
-- [Security+: fundamentos de segurança](Security-Plus.md)
+## Comece aqui
 
-Escolha conforme sua base: CC é uma opção generalista de entrada sem experiência obrigatória; SC-900 e AZ-900 apoiam os fundamentos Microsoft; Security+ amplia fundamentos gerais; SC-200 exige aprofundar operação e investigação. O conteúdo dos labs cobre apenas parte dos objetivos.
+| Página | Quando usar |
+| --- | --- |
+| [Como escolher uma certificação](como-escolher.md) | Definir objetivo, investimento, requisitos e estratégia de estudos |
+| [Catálogo por emissor](catalogo-por-emissor.md) | Encontrar credenciais da ISC2, Microsoft, CompTIA, GIAC, ISACA e outros |
+| [ISC2 CC: guia completo](ISC2-CC.md) | Construir uma base de segurança e acessar os cinco domínios |
+| [Roadmap por área e nível](../14-Roadmap/certificacoes-por-area.md) | Comparar 20 especialidades do nível júnior ao sênior |
+
+## Catálogo por área
+
+### Fundamentos
+
+| Certificação | Nível sugerido | Nome / foco |
+| --- | --- | --- |
+| [ISC2-CC](ISC2-CC.md) | Fundamentos | Certified in Cybersecurity |
+| [Security-Plus](Security-Plus.md) | Fundamentos | Security+ |
+| [SC-900](SC-900.md) | Fundamentos | Security, Compliance and Identity Fundamentals |
+| [AZ-900](AZ-900.md) | Fundamentos | Azure Fundamentals |
+| [Network-Plus](Network-Plus.md) | Fundamentos | Network+ |
+| [CCNA](CCNA.md) | Fundamentos a intermediário | Cisco Certified Network Associate |
+| [AWS-Cloud-Practitioner](AWS-Cloud-Practitioner.md) | Fundamentos | AWS Certified Cloud Practitioner |
+
+### SOC, Blue Team e resposta a incidentes
+
+| Certificação | Nível sugerido | Nome / foco |
+| --- | --- | --- |
+| [SC-200](SC-200.md) | Intermediário | Security Operations Analyst Associate |
+| [CySA-Plus](CySA-Plus.md) | Intermediário | Cybersecurity Analyst (CySA+) |
+| [BTL1](BTL1.md) | Entrada prática | Blue Team Level 1 |
+| [BTL2](BTL2.md) | Avançado | Blue Team Level 2 |
+| [GSOC](GSOC.md) | Intermediário a avançado | GIAC Security Operations Certified |
+| [GCIH](GCIH.md) | Intermediário a avançado | GIAC Certified Incident Handler |
+| [ISC2-SSCP](ISC2-SSCP.md) | Intermediário | Systems Security Certified Practitioner |
+
+### Detection Engineering, hunting e inteligência
+
+| Certificação | Nível sugerido | Nome / foco |
+| --- | --- | --- |
+| [SC-200](SC-200.md) | Intermediário | Security Operations Analyst Associate |
+| [GCDA](GCDA.md) | Avançado | GIAC Certified Detection Analyst |
+| [GCIA](GCIA.md) | Avançado | GIAC Certified Intrusion Analyst |
+| [GCFA](GCFA.md) | Avançado | GIAC Certified Forensic Analyst |
+| [GCTI](GCTI.md) | Especialista | GIAC Cyber Threat Intelligence |
+| [GCIH](GCIH.md) | Intermediário a avançado | GIAC Certified Incident Handler |
+
+### DFIR e malware
+
+| Certificação | Nível sugerido | Nome / foco |
+| --- | --- | --- |
+| [BTL1](BTL1.md) | Entrada prática | Blue Team Level 1 |
+| [GCFE](GCFE.md) | Intermediário a avançado | GIAC Certified Forensic Examiner |
+| [GCFA](GCFA.md) | Avançado | GIAC Certified Forensic Analyst |
+| [GREM](GREM.md) | Avançado | GIAC Reverse Engineering Malware |
+| [GCIH](GCIH.md) | Intermediário a avançado | GIAC Certified Incident Handler |
+
+### Pentest, Red Team e AppSec
+
+| Certificação | Nível sugerido | Nome / foco |
+| --- | --- | --- |
+| [eJPT](eJPT.md) | Entrada prática | eLearnSecurity Junior Penetration Tester |
+| [PenTest-Plus](PenTest-Plus.md) | Intermediário | PenTest+ |
+| [PNPT](PNPT.md) | Intermediário | Practical Network Penetration Tester |
+| [OSCP](OSCP.md) | Intermediário a avançado | OffSec Certified Professional / OSCP+ |
+| [OSEP](OSEP.md) | Avançado | OffSec Experienced Penetration Tester |
+| [OSWE](OSWE.md) | Avançado | OffSec Web Expert |
+| [GXPN](GXPN.md) | Especialista | GIAC Exploit Researcher and Advanced Penetration Tester |
+| [BSCP](BSCP.md) | Intermediário | Burp Suite Certified Practitioner |
+| [ISC2-CSSLP](ISC2-CSSLP.md) | Avançado | Certified Secure Software Lifecycle Professional |
+
+### Cloud Security e segurança de IA
+
+| Certificação | Nível sugerido | Nome / foco |
+| --- | --- | --- |
+| [AZ-900](AZ-900.md) | Fundamentos | Azure Fundamentals |
+| [AWS-Cloud-Practitioner](AWS-Cloud-Practitioner.md) | Fundamentos | AWS Certified Cloud Practitioner |
+| [SC-500](SC-500.md) | Intermediário | Cloud and AI Security Engineer Associate |
+| [AWS-Security-Specialty](AWS-Security-Specialty.md) | Avançado | AWS Certified Security – Specialty |
+| [CSA-CCSK](CSA-CCSK.md) | Intermediário | Certificate of Cloud Security Knowledge |
+| [ISC2-CCSP](ISC2-CCSP.md) | Avançado | Certified Cloud Security Professional |
+| [ISACA-AAISM](ISACA-AAISM.md) | Especialista | Advanced in AI Security Management |
+| [ISACA-AAIA](ISACA-AAIA.md) | Especialista | Advanced in AI Audit |
+
+### Redes, IAM e DLP
+
+| Certificação | Nível sugerido | Nome / foco |
+| --- | --- | --- |
+| [Network-Plus](Network-Plus.md) | Fundamentos | Network+ |
+| [CCNA](CCNA.md) | Fundamentos a intermediário | Cisco Certified Network Associate |
+| [CCNP-Security](CCNP-Security.md) | Avançado | Cisco Certified Network Professional Security |
+| [CCIE-Security](CCIE-Security.md) | Especialista | Cisco Certified Internetwork Expert Security |
+| [SC-300](SC-300.md) | Intermediário | Identity and Access Administrator Associate |
+| [SC-401](SC-401.md) | Intermediário | Information Security Administrator Associate |
+| [GCIA](GCIA.md) | Avançado | GIAC Certified Intrusion Analyst |
+
+### DevSecOps e containers
+
+| Certificação | Nível sugerido | Nome / foco |
+| --- | --- | --- |
+| [CKA](CKA.md) | Intermediário | Certified Kubernetes Administrator |
+| [CKS](CKS.md) | Avançado | Certified Kubernetes Security Specialist |
+| [GCSA](GCSA.md) | Avançado | GIAC Cloud Security Automation |
+| [ISC2-CSSLP](ISC2-CSSLP.md) | Avançado | Certified Secure Software Lifecycle Professional |
+
+### GRC, riscos, auditoria e privacidade
+
+| Certificação | Nível sugerido | Nome / foco |
+| --- | --- | --- |
+| [ISC2-CGRC](ISC2-CGRC.md) | Intermediário | Certified in Governance, Risk and Compliance |
+| [ISACA-CRISC](ISACA-CRISC.md) | Avançado | Certified in Risk and Information Systems Control |
+| [ISACA-CISA](ISACA-CISA.md) | Avançado | Certified Information Systems Auditor |
+| [ISO27001-Lead-Implementer](ISO27001-Lead-Implementer.md) | Intermediário a avançado | ISO/IEC 27001 Lead Implementer |
+| [ISO27001-Lead-Auditor](ISO27001-Lead-Auditor.md) | Intermediário a avançado | ISO/IEC 27001 Lead Auditor |
+| [ISACA-CDPSE](ISACA-CDPSE.md) | Avançado | Certified Data Privacy Solutions Engineer |
+| [IAPP-CIPP-E](IAPP-CIPP-E.md) | Intermediário | Certified Information Privacy Professional/Europe |
+| [IAPP-CIPM](IAPP-CIPM.md) | Intermediário a avançado | Certified Information Privacy Manager |
+| [IAPP-CIPT](IAPP-CIPT.md) | Intermediário a avançado | Certified Information Privacy Technologist |
+| [ISACA-AAIA](ISACA-AAIA.md) | Especialista | Advanced in AI Audit |
+
+### OT, ICS e infraestrutura crítica
+
+| Certificação | Nível sugerido | Nome / foco |
+| --- | --- | --- |
+| [GICSP](GICSP.md) | Intermediário a avançado | Global Industrial Cyber Security Professional |
+| [GRID](GRID.md) | Avançado | GIAC Response and Industrial Defense |
+| [GCIP](GCIP.md) | Especialista | GIAC Critical Infrastructure Protection |
+
+### Arquitetura, engenharia e liderança
+
+| Certificação | Nível sugerido | Nome / foco |
+| --- | --- | --- |
+| [ISC2-SSCP](ISC2-SSCP.md) | Intermediário | Systems Security Certified Practitioner |
+| [SecurityX](SecurityX.md) | Avançado | SecurityX (anteriormente CASP+) |
+| [ISC2-CISSP](ISC2-CISSP.md) | Avançado | Certified Information Systems Security Professional |
+| [ISC2-ISSAP](ISC2-ISSAP.md) | Especialista | Information Systems Security Architecture Professional |
+| [SC-100](SC-100.md) | Avançado | Cybersecurity Architect Expert |
+| [ISACA-CISM](ISACA-CISM.md) | Avançado | Certified Information Security Manager |
+| [ISACA-AAISM](ISACA-AAISM.md) | Especialista | Advanced in AI Security Management |
+
+## Como interpretar este material
+
+Os níveis são orientativos e não equivalem a promoções. Algumas credenciais exigem experiência comprovada, outras têm avaliações práticas ou regras próprias de renovação. A inclusão de ISO 27001 Lead Auditor/Implementer descreve caminhos oferecidos por organismos independentes, não uma certificação de pessoa emitida pela ISO. Alguns títulos representam programas de certificado de conhecimento, não credenciais profissionais equivalentes.
+
+Cada guia explica público, temas de estudo, requisitos ou pontos a conferir, plano sugerido, prática, portfólio e fontes oficiais. As trilhas especializadas ampliam o foco original de Blue Team, mas nem todos os exercícios estão implementados como labs. Os objetivos oficiais e regras da edição vigente prevalecem sobre resumos editoriais. Não use dumps.
+
+Última revisão editorial: 23/12/2026.

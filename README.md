@@ -456,6 +456,8 @@ Um Event ID isolado não prova que uma técnica adversária ocorreu. O 4720 regi
 | [SC-200](13-Certificacoes/SC-200.md) | Operações de segurança, investigação e hunting. |
 | [Security+](13-Certificacoes/Security-Plus.md) | Fundamentos de segurança em uma abordagem independente de fabricante. |
 
+**Biblioteca de certificações:** [59 guias individuais em português](13-Certificacoes/README.md), [catálogo por emissor](13-Certificacoes/catalogo-por-emissor.md) e [como escolher e estudar](13-Certificacoes/como-escolher.md).
+
 **Quer saber qual certificação fazer depois?** Consulte o [roadmap de certificações por área](14-Roadmap/certificacoes-por-area.md), com 20 especialidades, opções do nível júnior ao sênior e projetos de portfólio.
 
 Uma certificação pode validar conhecimentos e organizar objetivos. O laboratório ajuda a desenvolver prática, testar entendimento e lidar com resultados inesperados. As duas formas de estudo podem se complementar.

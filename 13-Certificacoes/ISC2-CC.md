@@ -33,6 +33,14 @@ Após aprovação, complete a solicitação de certificação, aceite as condiç
 
 Os pesos oficiais são aproximados por arredondamento. Conceitos básicos de segurança de IA atravessam os cinco domínios: proteção de dados e modelos, identidade de agentes, riscos e monitoramento. Não confunda o programa anterior a setembro de 2026 com o atual.
 
+## Estudo aprofundado: um guia para cada domínio
+
+- [Princípios de segurança (24%)](ISC2-CC/01-Principios-de-Seguranca.md) — explicações, cenário prático, questão autoral e revisão.
+- [Governança de segurança (17,3%)](ISC2-CC/02-Governanca.md) — explicações, cenário prático, questão autoral e revisão.
+- [Identidade e controle de acesso (20%)](ISC2-CC/03-IAM.md) — explicações, cenário prático, questão autoral e revisão.
+- [Redes e segurança de nuvem (21,3%)](ISC2-CC/04-Redes-e-Cloud.md) — explicações, cenário prático, questão autoral e revisão.
+- [Operações de segurança e resposta a incidentes (17,3%)](ISC2-CC/05-Operacoes-e-Incidentes.md) — explicações, cenário prático, questão autoral e revisão.
+
 ## Plano de estudos sugerido (6 semanas)
 
 | Semana | Foco | Entrega |
@@ -67,3 +75,7 @@ Escolha uma área em vez de acumular certificações introdutórias. Security+ �
 - [Políticas de manutenção](https://www.isc2.org/policies-procedures/member-policies)
 
 Material educacional independente, sem vínculo oficial com a ISC2.
+
+## Comparação com outras credenciais
+
+A CC valida uma base conceitual. A [Security+](Security-Plus.md) também é generalista; a [SSCP](ISC2-SSCP.md) aprofunda administração e operação e possui requisitos de experiência. A [CISSP](ISC2-CISSP.md) é voltada a profissionais experientes. Não é preciso seguir toda a sequência. Consulte o [catálogo por emissor](catalogo-por-emissor.md) e o [guia de escolha](como-escolher.md).
