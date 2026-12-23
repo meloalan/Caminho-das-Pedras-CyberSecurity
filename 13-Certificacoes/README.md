@@ -1,4 +1,4 @@
-# 13 — Certificações em Cybersecurity
+# 13: Certificações em Cybersecurity
 
 [← Voltar à página principal](../README.md) · [Roadmap por área](../14-Roadmap/certificacoes-por-area.md)
 
