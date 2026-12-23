@@ -21,6 +21,12 @@ Dados consultados em 23/12/2026. O conteúdo atualizado entrou em vigor em 01/09
 
 Após aprovação, complete a solicitação de certificação, aceite as condições aplicáveis e pague a primeira AMF após aprovação da solicitação. Aprovação na prova não equivale automaticamente à emissão da credencial. Consulte taxas, disponibilidade, regras de remarcação e eventuais programas promocionais antes de agendar; não presuma que a prova seja gratuita.
 
+## Visão visual do exame
+
+![Gráfico de barras dos pesos médios dos cinco domínios ISC2 CC e resumo do exame](../assets/images/certificacoes/isc2-cc-dominios.svg)
+
+Fonte de referência: [programa oficial da ISC2 CC](https://www.isc2.org/certifications/cc/cc-certification-exam-outline), edição indicada neste guia. Os dados textuais abaixo complementam a imagem.
+
 ## Domínios vigentes
 
 | Domínio | Peso médio | O que estudar |

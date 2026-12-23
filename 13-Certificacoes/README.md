@@ -1,5 +1,7 @@
 # 13: Certificações em Cybersecurity
 
+![Capa da biblioteca de certificações em Cybersecurity](../assets/images/certificacoes/capa-certificacoes.svg)
+
 [← Voltar à página principal](../README.md) · [Roadmap por área](../14-Roadmap/certificacoes-por-area.md)
 
 Este módulo é uma biblioteca de preparação em português. Reúne **59 guias individuais de credenciais ou caminhos de certificação**, cinco capítulos dedicados à ISC2 CC e trilhas de carreira. Certificações ajudam a estruturar conhecimento; experiência, prática, ética, comunicação e portfólio continuam essenciais. Não há declaração de certificações obtidas pelo autor.
@@ -12,6 +14,12 @@ Este módulo é uma biblioteca de preparação em português. Reúne **59 guias 
 | [Catálogo por emissor](catalogo-por-emissor.md) | Encontrar credenciais da ISC2, Microsoft, CompTIA, GIAC, ISACA e outros |
 | [ISC2 CC: guia completo](ISC2-CC.md) | Construir uma base de segurança e acessar os cinco domínios |
 | [Roadmap por área e nível](../14-Roadmap/certificacoes-por-area.md) | Comparar 20 especialidades do nível júnior ao sênior |
+
+## Visão visual das trilhas
+
+![Matriz de certificações por área e nível de estudo](../assets/images/certificacoes/trilhas-por-nivel.svg)
+
+Os níveis são orientativos. Consulte o [roadmap completo](../14-Roadmap/certificacoes-por-area.md) para as 20 especialidades e os requisitos de cada credencial.
 
 ## Mapa das áreas: competências e evidências
 Use este mapa para relacionar as áreas do catálogo a atividades e exemplos de portfólio. Os exemplos são orientativos, não requisitos de exame; escolha uma área pelo trabalho desejado e consulte o guia da credencial para detalhes e fontes oficiais.

@@ -2,6 +2,12 @@
 
 [← Certificações](README.md) · [Catálogo por emissor](catalogo-por-emissor.md)
 
+## Fluxograma de decisão
+
+![Fluxograma com objetivos de carreira e exemplos de certificações](../assets/images/certificacoes/fluxograma-escolha.svg)
+
+A imagem apresenta possibilidades, não sequências obrigatórias. As tabelas e orientações abaixo complementam a escolha.
+
 ## 1. Defina o cargo antes da certificação
 
 Leia vagas reais do cargo pretendido. Registre habilidades recorrentes, tecnologias, experiência e requisitos obrigatórios versus desejáveis. Um analista SOC precisa de triagem, redes, identidade e investigação; um auditor precisa de evidência, critérios e avaliação de controles; um engenheiro cloud precisa entender a plataforma e seus riscos. O roadmap é uma direção, não uma lista de compras.

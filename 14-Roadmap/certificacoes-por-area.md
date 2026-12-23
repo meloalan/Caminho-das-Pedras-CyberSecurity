@@ -36,6 +36,12 @@ flowchart TD
     H --> I
 ```
 
+## Comparação visual por nível
+
+![Matriz resumida de certificações por área e nível](../assets/images/certificacoes/trilhas-por-nivel.svg)
+
+A matriz apresenta seis grupos como visão resumida. A tabela seguinte detalha as 20 especialidades.
+
 ## 3. Trilhas de certificação
 
 | Área de atuação | Júnior / entrada | Pleno / consolidação | Sênior / especialização |
