@@ -450,10 +450,13 @@ Um Event ID isolado não prova que uma técnica adversária ocorreu. O 4720 regi
 
 | Trilha | Como se conecta aos estudos |
 | --- | --- |
+| [ISC2 CC](13-Certificacoes/ISC2-CC.md) | Fundamentos gerais de cybersecurity, sem exigência de experiência prévia. |
 | [SC-900](13-Certificacoes/SC-900.md) | Fundamentos de segurança, conformidade e identidade no ecossistema Microsoft. |
 | [AZ-900](13-Certificacoes/AZ-900.md) | Conceitos de nuvem, serviços Azure e governança. |
 | [SC-200](13-Certificacoes/SC-200.md) | Operações de segurança, investigação e hunting. |
 | [Security+](13-Certificacoes/Security-Plus.md) | Fundamentos de segurança em uma abordagem independente de fabricante. |
+
+**Quer saber qual certificação fazer depois?** Consulte o [roadmap de certificações por área](14-Roadmap/certificacoes-por-area.md), com 20 especialidades, opções do nível júnior ao sênior e projetos de portfólio.
 
 Uma certificação pode validar conhecimentos e organizar objetivos. O laboratório ajuda a desenvolver prática, testar entendimento e lidar com resultados inesperados. As duas formas de estudo podem se complementar.
 

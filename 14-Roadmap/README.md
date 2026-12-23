@@ -14,6 +14,10 @@ Avance por entregas, não por prazo fixo. Linux e Windows acompanham os fundamen
 | 6 — [Detection Engineering](../08-Detection-Engineering/README.md) | Casos de uso, regras, tuning, false positives, Sigma e MITRE ATT&CK | Regra documentada com testes positivos e negativos |
 | 7 — [Threat Hunting](../09-Threat-Hunting/README.md) | Hipóteses, TTPs, IoCs, comportamentos, KQL e investigação avançada | Relatório de hunt com conclusão e limites |
 
+## Certificações por carreira
+
+Explore o [roadmap de certificações por área](certificacoes-por-area.md): SOC, Red Team, Cloud, GRC, IAM, DFIR, AppSec, OT, IA e outras especialidades. Comece pela [ISC2 CC](../13-Certificacoes/ISC2-CC.md) ou outra base adequada e evolua com prática.
+
 ## Rotas
 
 - [Iniciante](iniciante.md): níveis 1–3 e primeiros eventos Windows.
