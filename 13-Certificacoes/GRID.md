@@ -1,4 +1,4 @@
-# GRID — GIAC Response and Industrial Defense
+# GRID: GIAC Response and Industrial Defense
 
 [← Catálogo de certificações](README.md) · [Comparação por emissor](catalogo-por-emissor.md) · [Trilhas de carreira](../14-Roadmap/certificacoes-por-area.md)
 
@@ -26,24 +26,36 @@ Experiência em ICS e incidentes; conferir catálogo. Não aplicar procedimentos
 
 O exame, o treinamento e a emissão da credencial podem ter condições distintas. Confirme na fonte: versão do programa, formato de avaliação, idiomas, modalidade, validade, renovação, taxas, impostos, retake, eventual treinamento obrigatório e documentação de experiência. Faça a inscrição exclusivamente pelos canais autorizados. Este guia não fixa valores nem duração de prova sem confirmação individual da edição.
 
-## Conteúdos a estudar
+## Conteúdos explicados e aplicação profissional
 
-Os temas são uma organização didática para preparação, não uma transcrição integral nem pesos oficiais de exame.
+### Telemetria industrial
 
-1. **Telemetria industrial.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-2. **Monitoramento.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-3. **Ameaças ICS.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-4. **Investigação.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-5. **Resposta coordenada com engenharia e segurança de processo.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
+compreenda topologia, sinais de processo e logs disponíveis. Alterações legítimas podem parecer anomalias sem contexto de engenharia.
+
+### Detecção
+
+modele comportamento esperado e não autorizado, mudanças de configuração e acessos remotos. Valide cobertura sem comprometer equipamentos sensíveis.
+
+### Investigação
+
+correlacione eventos TI e OT, confirme com responsáveis de processo e preserve evidências. Determine impacto antes de isolar ativos.
+
+### Resposta coordenada
+
+operação e segurança de processo devem aprovar intervenções críticas. Planeje continuidade, recuperação e documentação.
+
+### Caso comentado
+
+tráfego incomum entre estação de engenharia e controlador. Confirme manutenção e impacto da interrupção; escale conforme plano, sem desligar automaticamente.
 
 ## Plano de estudo sugerido
 
 | Etapa | Conteúdo | Entrega |
 | --- | --- | --- |
-| 1 — Diagnóstico | Telemetria industrial; monitoramento | Mapa de lacunas com objetivos oficiais |
-| 2 — Consolidação | ameaças ICS; investigação | Resumo de decisões e casos de uso |
-| 3 — Aplicação | investigação; resposta coordenada com engenharia e segurança de processo | Projeto de laboratório e revisão técnica |
-| 4 — Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
+| 1: Diagnóstico | Telemetria industrial; monitoramento | Mapa de lacunas com objetivos oficiais |
+| 2: Consolidação | ameaças ICS; investigação | Resumo de decisões e casos de uso |
+| 3: Aplicação | investigação; resposta coordenada com engenharia e segurança de processo | Projeto de laboratório e revisão técnica |
+| 4: Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
 
 A duração depende do ponto de partida e do formato. Para uma prova prática, repita exercícios sem depender de instruções passo a passo; para uma prova de conhecimentos, explique a justificativa das escolhas em cenários novos. Não use dumps ou material protegido.
 
@@ -72,7 +84,7 @@ Essas opções podem ser complementares ou alternativas; não formam uma cadeia 
 
 ## Fontes oficiais e atualização
 
-- [GIAC Response and Industrial Defense — página ou catálogo oficial](https://www.giac.org/certifications/)
+- [GIAC Response and Industrial Defense: página ou catálogo oficial](https://www.giac.org/certifications/)
 - [Catálogo de GIAC](https://www.giac.org/certifications/)
 - [Guia de escolha de certificações](como-escolher.md)
 

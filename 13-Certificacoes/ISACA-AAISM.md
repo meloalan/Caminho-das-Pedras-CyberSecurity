@@ -1,4 +1,4 @@
-# ISACA-AAISM — Advanced in AI Security Management
+# ISACA-AAISM: Advanced in AI Security Management
 
 [← Catálogo de certificações](README.md) · [Comparação por emissor](catalogo-por-emissor.md) · [Trilhas de carreira](../14-Roadmap/certificacoes-por-area.md)
 
@@ -22,28 +22,40 @@ Antes de investir, compare a descrição da vaga desejada com os conhecimentos a
 
 ## Requisitos, inscrição e manutenção
 
-Credencial avançada com requisitos de elegibilidade próprios; consultar pré-requisitos ISACA antes de investir, inclusive credenciais aceitas.
+Para solicitar a credencial, a ISACA exige CISM ou CISSP ativo, além dos demais requisitos. Consulte [requisitos oficiais](https://www.isaca.org/credentialing/aaism/get-aaism-certified) antes da inscrição.
 
 O exame, o treinamento e a emissão da credencial podem ter condições distintas. Confirme na fonte: versão do programa, formato de avaliação, idiomas, modalidade, validade, renovação, taxas, impostos, retake, eventual treinamento obrigatório e documentação de experiência. Faça a inscrição exclusivamente pelos canais autorizados. Este guia não fixa valores nem duração de prova sem confirmação individual da edição.
 
-## Conteúdos a estudar
+## Conteúdos explicados e aplicação profissional
 
-Os temas são uma organização didática para preparação, não uma transcrição integral nem pesos oficiais de exame.
+### Governança de IA
 
-1. **Governança de segurança de IA.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-2. **Avaliação de risco.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-3. **Controles e operações.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-4. **Monitoramento.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-5. **Resposta e reporte.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
+inventarie modelos, agentes e fornecedores; defina papéis, política, aprovação e critérios de risco. Integre IA ao programa de segurança.
+
+### Risco
+
+avalie dados sensíveis, entradas não confiáveis, permissões de ferramentas, dependências e saída indevida. Defina impacto, controles e risco residual por caso de uso.
+
+### Ciclo de vida
+
+examine seleção, configuração, validação, implantação e monitoramento. Mudanças no modelo ou fonte de dados podem alterar exposição.
+
+### Operação
+
+defina detecção, resposta, revisão de fornecedores, métricas e escalonamento. Revisão humana precisa de autoridade e evidência.
+
+### Caso comentado
+
+área usa IA externa para analisar documentos internos. Verifique finalidade, autorização, contrato, tratamento de dados e retenção; prefira ambiente aprovado.
 
 ## Plano de estudo sugerido
 
 | Etapa | Conteúdo | Entrega |
 | --- | --- | --- |
-| 1 — Diagnóstico | Governança de segurança de IA; avaliação de risco | Mapa de lacunas com objetivos oficiais |
-| 2 — Consolidação | controles e operações; monitoramento | Resumo de decisões e casos de uso |
-| 3 — Aplicação | monitoramento; resposta e reporte | Projeto de laboratório e revisão técnica |
-| 4 — Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
+| 1: Diagnóstico | Governança de segurança de IA; avaliação de risco | Mapa de lacunas com objetivos oficiais |
+| 2: Consolidação | controles e operações; monitoramento | Resumo de decisões e casos de uso |
+| 3: Aplicação | monitoramento; resposta e reporte | Projeto de laboratório e revisão técnica |
+| 4: Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
 
 A duração depende do ponto de partida e do formato. Para uma prova prática, repita exercícios sem depender de instruções passo a passo; para uma prova de conhecimentos, explique a justificativa das escolhas em cenários novos. Não use dumps ou material protegido.
 
@@ -72,7 +84,7 @@ Essas opções podem ser complementares ou alternativas; não formam uma cadeia 
 
 ## Fontes oficiais e atualização
 
-- [Advanced in AI Security Management — página ou catálogo oficial](https://www.isaca.org/credentialing)
+- [Advanced in AI Security Management: página ou catálogo oficial](https://www.isaca.org/credentialing)
 - [Catálogo de ISACA](https://www.isaca.org/credentialing)
 - [Guia de escolha de certificações](como-escolher.md)
 

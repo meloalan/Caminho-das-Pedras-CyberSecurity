@@ -1,4 +1,4 @@
-# GICSP — Global Industrial Cyber Security Professional
+# GICSP: Global Industrial Cyber Security Professional
 
 [← Catálogo de certificações](README.md) · [Comparação por emissor](catalogo-por-emissor.md) · [Trilhas de carreira](../14-Roadmap/certificacoes-por-area.md)
 
@@ -26,25 +26,36 @@ Conhecimento de redes e processos industriais; práticas apenas em simuladores, 
 
 O exame, o treinamento e a emissão da credencial podem ter condições distintas. Confirme na fonte: versão do programa, formato de avaliação, idiomas, modalidade, validade, renovação, taxas, impostos, retake, eventual treinamento obrigatório e documentação de experiência. Faça a inscrição exclusivamente pelos canais autorizados. Este guia não fixa valores nem duração de prova sem confirmação individual da edição.
 
-## Conteúdos a estudar
+## Conteúdos explicados e aplicação profissional
 
-Os temas são uma organização didática para preparação, não uma transcrição integral nem pesos oficiais de exame.
+### Arquitetura
 
-1. **Arquiteturas ICS.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-2. **Redes industriais.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-3. **Risco e segurança de processo.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-4. **Segmentação.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-5. **Monitoramento.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-6. **Resposta e continuidade.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
+diferencie sensores, atuadores, controladores, supervisão e sistemas corporativos. Entenda zonas, conduítes e dependências de processo.
+
+### Risco OT
+
+disponibilidade, integridade e segurança de pessoas e ambiente podem ter prioridade especial. Reiniciar equipamento, prática comum em TI, pode ser inadequado em planta.
+
+### Redes e controles
+
+segmente, restrinja acesso remoto, inventarie ativos de forma compatível com processo e coordene mudanças com engenharia. Monitoramento passivo pode ser preferível.
+
+### Resposta
+
+prepare planos com operação, segurança de processo e manutenção. Valide backups de configuração e retorno seguro.
+
+### Caso comentado
+
+vulnerabilidade em controlador. Avalie criticidade, exposição, fabricante, janela de manutenção e compensações; não aplique patch indiscriminadamente.
 
 ## Plano de estudo sugerido
 
 | Etapa | Conteúdo | Entrega |
 | --- | --- | --- |
-| 1 — Diagnóstico | Arquiteturas ICS; redes industriais | Mapa de lacunas com objetivos oficiais |
-| 2 — Consolidação | risco e segurança de processo; segmentação; monitoramento | Resumo de decisões e casos de uso |
-| 3 — Aplicação | monitoramento; resposta e continuidade | Projeto de laboratório e revisão técnica |
-| 4 — Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
+| 1: Diagnóstico | Arquiteturas ICS; redes industriais | Mapa de lacunas com objetivos oficiais |
+| 2: Consolidação | risco e segurança de processo; segmentação; monitoramento | Resumo de decisões e casos de uso |
+| 3: Aplicação | monitoramento; resposta e continuidade | Projeto de laboratório e revisão técnica |
+| 4: Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
 
 A duração depende do ponto de partida e do formato. Para uma prova prática, repita exercícios sem depender de instruções passo a passo; para uma prova de conhecimentos, explique a justificativa das escolhas em cenários novos. Não use dumps ou material protegido.
 
@@ -73,7 +84,7 @@ Essas opções podem ser complementares ou alternativas; não formam uma cadeia 
 
 ## Fontes oficiais e atualização
 
-- [Global Industrial Cyber Security Professional — página ou catálogo oficial](https://www.giac.org/certifications/global-industrial-cyber-security-professional-gicsp)
+- [Global Industrial Cyber Security Professional: página ou catálogo oficial](https://www.giac.org/certifications/global-industrial-cyber-security-professional-gicsp)
 - [Catálogo de GIAC](https://www.giac.org/certifications/)
 - [Guia de escolha de certificações](como-escolher.md)
 

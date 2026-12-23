@@ -1,4 +1,4 @@
-# GCIP — GIAC Critical Infrastructure Protection
+# GCIP: GIAC Critical Infrastructure Protection
 
 [← Catálogo de certificações](README.md) · [Comparação por emissor](catalogo-por-emissor.md) · [Trilhas de carreira](../14-Roadmap/certificacoes-por-area.md)
 
@@ -26,24 +26,36 @@ Verificar se o escopo regulatório da credencial corresponde à jurisdição e s
 
 O exame, o treinamento e a emissão da credencial podem ter condições distintas. Confirme na fonte: versão do programa, formato de avaliação, idiomas, modalidade, validade, renovação, taxas, impostos, retake, eventual treinamento obrigatório e documentação de experiência. Faça a inscrição exclusivamente pelos canais autorizados. Este guia não fixa valores nem duração de prova sem confirmação individual da edição.
 
-## Conteúdos a estudar
+## Conteúdos explicados e aplicação profissional
 
-Os temas são uma organização didática para preparação, não uma transcrição integral nem pesos oficiais de exame.
+### Escopo
 
-1. **Ativos críticos.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-2. **Requisitos de conformidade.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-3. **Documentação de controles.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-4. **Acesso e segurança eletrônica.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-5. **Monitoramento e evidências.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
+identifique jurisdição, setor, sistemas e critérios. NERC CIP se aplica ao contexto pertinente de confiabilidade elétrica, não é obrigação universal no Brasil.
+
+### Ativos e acesso
+
+inventarie sistemas críticos, defina responsáveis, restrinja acessos e documente alterações. Avalie evidência conforme requisito.
+
+### Conformidade
+
+relacione obrigação, procedimento, responsável, periodicidade e evidência. Controle técnico existente pode não cumprir exigência de teste ou documentação.
+
+### Monitoramento
+
+registre exceções, remediação e revisão. Separe não conformidade de risco técnico e trate ambos.
+
+### Caso comentado
+
+fornecedor exige norma estrangeira. Verifique aplicabilidade legal e contratual e compare com obrigações locais antes de afirmar exigência universal.
 
 ## Plano de estudo sugerido
 
 | Etapa | Conteúdo | Entrega |
 | --- | --- | --- |
-| 1 — Diagnóstico | Ativos críticos; requisitos de conformidade | Mapa de lacunas com objetivos oficiais |
-| 2 — Consolidação | documentação de controles; acesso e segurança eletrônica | Resumo de decisões e casos de uso |
-| 3 — Aplicação | acesso e segurança eletrônica; monitoramento e evidências | Projeto de laboratório e revisão técnica |
-| 4 — Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
+| 1: Diagnóstico | Ativos críticos; requisitos de conformidade | Mapa de lacunas com objetivos oficiais |
+| 2: Consolidação | documentação de controles; acesso e segurança eletrônica | Resumo de decisões e casos de uso |
+| 3: Aplicação | acesso e segurança eletrônica; monitoramento e evidências | Projeto de laboratório e revisão técnica |
+| 4: Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
 
 A duração depende do ponto de partida e do formato. Para uma prova prática, repita exercícios sem depender de instruções passo a passo; para uma prova de conhecimentos, explique a justificativa das escolhas em cenários novos. Não use dumps ou material protegido.
 
@@ -72,7 +84,7 @@ Essas opções podem ser complementares ou alternativas; não formam uma cadeia 
 
 ## Fontes oficiais e atualização
 
-- [GIAC Critical Infrastructure Protection — página ou catálogo oficial](https://www.giac.org/certifications/)
+- [GIAC Critical Infrastructure Protection: página ou catálogo oficial](https://www.giac.org/certifications/)
 - [Catálogo de GIAC](https://www.giac.org/certifications/)
 - [Guia de escolha de certificações](como-escolher.md)
 

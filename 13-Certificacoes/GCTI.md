@@ -1,4 +1,4 @@
-# GCTI — GIAC Cyber Threat Intelligence
+# GCTI: GIAC Cyber Threat Intelligence
 
 [← Catálogo de certificações](README.md) · [Comparação por emissor](catalogo-por-emissor.md) · [Trilhas de carreira](../14-Roadmap/certificacoes-por-area.md)
 
@@ -26,24 +26,36 @@ Conhecimento de ameaças, fontes e análise; conferir detalhes GIAC.
 
 O exame, o treinamento e a emissão da credencial podem ter condições distintas. Confirme na fonte: versão do programa, formato de avaliação, idiomas, modalidade, validade, renovação, taxas, impostos, retake, eventual treinamento obrigatório e documentação de experiência. Faça a inscrição exclusivamente pelos canais autorizados. Este guia não fixa valores nem duração de prova sem confirmação individual da edição.
 
-## Conteúdos a estudar
+## Conteúdos explicados e aplicação profissional
 
-Os temas são uma organização didática para preparação, não uma transcrição integral nem pesos oficiais de exame.
+### Direção
 
-1. **Ciclo de inteligência.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-2. **Coleta e tratamento de dados.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-3. **Análise e hipóteses.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-4. **TTPs e relacionamentos.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-5. **Produção e disseminação de inteligência.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
+defina requisitos de inteligência ligados a decisões, como riscos a ativos, setores ou fornecedores. Coletar notícias sem objetivo gera volume, não necessariamente valor.
+
+### Coleta e análise
+
+registre origem, data, confiabilidade e contexto. Diferencie IoC, TTP, vulnerabilidade e atribuição. Compare fontes independentes e hipóteses alternativas.
+
+### Produção
+
+adapte inteligência estratégica, operacional e técnica ao público. Indique confiança, evidências, impacto e ações defensivas.
+
+### Disseminação
+
+compartilhe conforme autorização, mantenha indicadores atualizados e avalie se produtos apoiaram decisões.
+
+### Caso comentado
+
+dois relatórios atribuem atividade semelhante a grupos diferentes. Compare evidências e metodologia, declare incerteza e foque controles úteis independentemente da atribuição.
 
 ## Plano de estudo sugerido
 
 | Etapa | Conteúdo | Entrega |
 | --- | --- | --- |
-| 1 — Diagnóstico | Ciclo de inteligência; coleta e tratamento de dados | Mapa de lacunas com objetivos oficiais |
-| 2 — Consolidação | análise e hipóteses; TTPs e relacionamentos | Resumo de decisões e casos de uso |
-| 3 — Aplicação | TTPs e relacionamentos; produção e disseminação de inteligência | Projeto de laboratório e revisão técnica |
-| 4 — Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
+| 1: Diagnóstico | Ciclo de inteligência; coleta e tratamento de dados | Mapa de lacunas com objetivos oficiais |
+| 2: Consolidação | análise e hipóteses; TTPs e relacionamentos | Resumo de decisões e casos de uso |
+| 3: Aplicação | TTPs e relacionamentos; produção e disseminação de inteligência | Projeto de laboratório e revisão técnica |
+| 4: Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
 
 A duração depende do ponto de partida e do formato. Para uma prova prática, repita exercícios sem depender de instruções passo a passo; para uma prova de conhecimentos, explique a justificativa das escolhas em cenários novos. Não use dumps ou material protegido.
 
@@ -72,7 +84,7 @@ Essas opções podem ser complementares ou alternativas; não formam uma cadeia 
 
 ## Fontes oficiais e atualização
 
-- [GIAC Cyber Threat Intelligence — página ou catálogo oficial](https://www.giac.org/certifications/cyber-threat-intelligence-gcti)
+- [GIAC Cyber Threat Intelligence: página ou catálogo oficial](https://www.giac.org/certifications/cyber-threat-intelligence-gcti)
 - [Catálogo de GIAC](https://www.giac.org/certifications/)
 - [Guia de escolha de certificações](como-escolher.md)
 

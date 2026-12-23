@@ -1,4 +1,4 @@
-# GCSA — GIAC Cloud Security Automation
+# GCSA: GIAC Cloud Security Automation
 
 [← Catálogo de certificações](README.md) · [Comparação por emissor](catalogo-por-emissor.md) · [Trilhas de carreira](../14-Roadmap/certificacoes-por-area.md)
 
@@ -26,24 +26,36 @@ Experiência em cloud, scripts e CI/CD; consultar objetivos e modalidade GIAC.
 
 O exame, o treinamento e a emissão da credencial podem ter condições distintas. Confirme na fonte: versão do programa, formato de avaliação, idiomas, modalidade, validade, renovação, taxas, impostos, retake, eventual treinamento obrigatório e documentação de experiência. Faça a inscrição exclusivamente pelos canais autorizados. Este guia não fixa valores nem duração de prova sem confirmação individual da edição.
 
-## Conteúdos a estudar
+## Conteúdos explicados e aplicação profissional
 
-Os temas são uma organização didática para preparação, não uma transcrição integral nem pesos oficiais de exame.
+### IaC
 
-1. **Automação cloud.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-2. **Infraestrutura como código.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-3. **Segurança de pipelines.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-4. **Gestão de segredos.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-5. **Controles e monitoramento automatizados.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
+versione configuração cloud, revise mudanças e verifique políticas antes de aplicar. Estado real pode divergir do declarado; monitore drift.
+
+### Pipelines
+
+proteja identidades, permissões, segredos e artefatos. Valide dependências, assinaturas e origem, separando ambientes e aprovações.
+
+### Automação
+
+testes de IaC, políticas de configuração, inventário e monitoramento ajudam a prevenir mudanças inseguras. Preveja falha, exceção e rollback.
+
+### Operação
+
+integre logs e resultados ao processo de resposta, monitore postura e defina responsáveis por correções.
+
+### Caso comentado
+
+pipeline usa token com acesso global. Use identidade de escopo mínimo e credenciais temporárias quando suportadas, teste permissões e registre mudança.
 
 ## Plano de estudo sugerido
 
 | Etapa | Conteúdo | Entrega |
 | --- | --- | --- |
-| 1 — Diagnóstico | Automação cloud; infraestrutura como código | Mapa de lacunas com objetivos oficiais |
-| 2 — Consolidação | segurança de pipelines; gestão de segredos | Resumo de decisões e casos de uso |
-| 3 — Aplicação | gestão de segredos; controles e monitoramento automatizados | Projeto de laboratório e revisão técnica |
-| 4 — Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
+| 1: Diagnóstico | Automação cloud; infraestrutura como código | Mapa de lacunas com objetivos oficiais |
+| 2: Consolidação | segurança de pipelines; gestão de segredos | Resumo de decisões e casos de uso |
+| 3: Aplicação | gestão de segredos; controles e monitoramento automatizados | Projeto de laboratório e revisão técnica |
+| 4: Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
 
 A duração depende do ponto de partida e do formato. Para uma prova prática, repita exercícios sem depender de instruções passo a passo; para uma prova de conhecimentos, explique a justificativa das escolhas em cenários novos. Não use dumps ou material protegido.
 
@@ -72,7 +84,7 @@ Essas opções podem ser complementares ou alternativas; não formam uma cadeia 
 
 ## Fontes oficiais e atualização
 
-- [GIAC Cloud Security Automation — página ou catálogo oficial](https://www.giac.org/certifications/)
+- [GIAC Cloud Security Automation: página ou catálogo oficial](https://www.giac.org/certifications/)
 - [Catálogo de GIAC](https://www.giac.org/certifications/)
 - [Guia de escolha de certificações](como-escolher.md)
 

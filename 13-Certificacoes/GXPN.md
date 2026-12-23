@@ -1,4 +1,4 @@
-# GXPN — GIAC Exploit Researcher and Advanced Penetration Tester
+# GXPN: GIAC Exploit Researcher and Advanced Penetration Tester
 
 [← Catálogo de certificações](README.md) · [Comparação por emissor](catalogo-por-emissor.md) · [Trilhas de carreira](../14-Roadmap/certificacoes-por-area.md)
 
@@ -26,24 +26,36 @@ Base sólida em programação, redes, sistemas e pentest autorizado. Conferir re
 
 O exame, o treinamento e a emissão da credencial podem ter condições distintas. Confirme na fonte: versão do programa, formato de avaliação, idiomas, modalidade, validade, renovação, taxas, impostos, retake, eventual treinamento obrigatório e documentação de experiência. Faça a inscrição exclusivamente pelos canais autorizados. Este guia não fixa valores nem duração de prova sem confirmação individual da edição.
 
-## Conteúdos a estudar
+## Conteúdos explicados e aplicação profissional
 
-Os temas são uma organização didática para preparação, não uma transcrição integral nem pesos oficiais de exame.
+### Pesquisa
 
-1. **Fundamentos de pesquisa de vulnerabilidades.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-2. **Arquitetura de sistemas.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-3. **Análise técnica.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-4. **Validação de achados.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-5. **Comunicação e mitigação.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
+estude causas de defeitos em código, limites de confiança, memória e validação de entradas. Realize experimentos somente em sistemas próprios ou autorizados.
+
+### Arquitetura
+
+compreenda proteções do sistema e relação com impacto. Crash pode indicar defeito, mas não comprova exploração ou acesso a dados.
+
+### Validação
+
+use casos controlados, registre versão, condições, evidências e causa provável. Priorize reprodução segura e correção verificável.
+
+### Mitigação
+
+compare correção de código, configuração, isolamento e monitoramento; documente limites e testes de regressão.
+
+### Caso comentado
+
+teste provoca falha de aplicação em laboratório. Registre contexto, preserve logs e avalie causa e impacto antes de classificar severidade; indisponibilidade não implica execução de código.
 
 ## Plano de estudo sugerido
 
 | Etapa | Conteúdo | Entrega |
 | --- | --- | --- |
-| 1 — Diagnóstico | Fundamentos de pesquisa de vulnerabilidades; arquitetura de sistemas | Mapa de lacunas com objetivos oficiais |
-| 2 — Consolidação | análise técnica; validação de achados | Resumo de decisões e casos de uso |
-| 3 — Aplicação | validação de achados; comunicação e mitigação | Projeto de laboratório e revisão técnica |
-| 4 — Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
+| 1: Diagnóstico | Fundamentos de pesquisa de vulnerabilidades; arquitetura de sistemas | Mapa de lacunas com objetivos oficiais |
+| 2: Consolidação | análise técnica; validação de achados | Resumo de decisões e casos de uso |
+| 3: Aplicação | validação de achados; comunicação e mitigação | Projeto de laboratório e revisão técnica |
+| 4: Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
 
 A duração depende do ponto de partida e do formato. Para uma prova prática, repita exercícios sem depender de instruções passo a passo; para uma prova de conhecimentos, explique a justificativa das escolhas em cenários novos. Não use dumps ou material protegido.
 
@@ -72,7 +84,7 @@ Essas opções podem ser complementares ou alternativas; não formam uma cadeia 
 
 ## Fontes oficiais e atualização
 
-- [GIAC Exploit Researcher and Advanced Penetration Tester — página ou catálogo oficial](https://www.giac.org/certifications/)
+- [GIAC Exploit Researcher and Advanced Penetration Tester: página ou catálogo oficial](https://www.giac.org/certifications/)
 - [Catálogo de GIAC](https://www.giac.org/certifications/)
 - [Guia de escolha de certificações](como-escolher.md)
 

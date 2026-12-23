@@ -1,4 +1,4 @@
-# ISACA-CRISC — Certified in Risk and Information Systems Control
+# ISACA-CRISC: Certified in Risk and Information Systems Control
 
 [← Catálogo de certificações](README.md) · [Comparação por emissor](catalogo-por-emissor.md) · [Trilhas de carreira](../14-Roadmap/certificacoes-por-area.md)
 
@@ -26,23 +26,36 @@ Em regra, três anos de experiência relevante; verificar domínios aceitos e re
 
 O exame, o treinamento e a emissão da credencial podem ter condições distintas. Confirme na fonte: versão do programa, formato de avaliação, idiomas, modalidade, validade, renovação, taxas, impostos, retake, eventual treinamento obrigatório e documentação de experiência. Faça a inscrição exclusivamente pelos canais autorizados. Este guia não fixa valores nem duração de prova sem confirmação individual da edição.
 
-## Conteúdos a estudar
+## Conteúdos explicados e aplicação profissional
 
-Os temas são uma organização didática para preparação, não uma transcrição integral nem pesos oficiais de exame.
+### Governança
 
-1. **Governança de risco.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-2. **Avaliação de risco.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-3. **Resposta e reporte.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-4. **Tecnologia e segurança.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
+estabeleça contexto, taxonomia, critérios e responsáveis. Apetite expressa disposição de assumir risco; tolerância define limites conforme modelo adotado.
+
+### Avaliação
+
+descreva evento, causa, ativo e consequência; estime probabilidade e impacto de forma consistente. Diferencie risco inerente, residual e alvo.
+
+### Resposta
+
+compare evitar, reduzir, transferir ou aceitar. Defina dono, prazo, controles e evidência de eficácia. Transferência financeira não elimina risco operacional.
+
+### Monitoramento
+
+use KRIs e thresholds, revise mudanças e escale desvios. KPI mede desempenho; KRI sinaliza exposição.
+
+### Caso comentado
+
+contas privilegiadas sem revisão ultrapassam limite. Valide dados, escale ao responsável e acompanhe correção; não altere limite para melhorar dashboard.
 
 ## Plano de estudo sugerido
 
 | Etapa | Conteúdo | Entrega |
 | --- | --- | --- |
-| 1 — Diagnóstico | Governança de risco; avaliação de risco | Mapa de lacunas com objetivos oficiais |
-| 2 — Consolidação | resposta e reporte; tecnologia e segurança | Resumo de decisões e casos de uso |
-| 3 — Aplicação | resposta e reporte; tecnologia e segurança | Projeto de laboratório e revisão técnica |
-| 4 — Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
+| 1: Diagnóstico | Governança de risco; avaliação de risco | Mapa de lacunas com objetivos oficiais |
+| 2: Consolidação | resposta e reporte; tecnologia e segurança | Resumo de decisões e casos de uso |
+| 3: Aplicação | resposta e reporte; tecnologia e segurança | Projeto de laboratório e revisão técnica |
+| 4: Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
 
 A duração depende do ponto de partida e do formato. Para uma prova prática, repita exercícios sem depender de instruções passo a passo; para uma prova de conhecimentos, explique a justificativa das escolhas em cenários novos. Não use dumps ou material protegido.
 
@@ -71,7 +84,7 @@ Essas opções podem ser complementares ou alternativas; não formam uma cadeia 
 
 ## Fontes oficiais e atualização
 
-- [Certified in Risk and Information Systems Control — página ou catálogo oficial](https://www.isaca.org/credentialing/crisc)
+- [Certified in Risk and Information Systems Control: página ou catálogo oficial](https://www.isaca.org/credentialing/crisc)
 - [Catálogo de ISACA](https://www.isaca.org/credentialing)
 - [Guia de escolha de certificações](como-escolher.md)
 

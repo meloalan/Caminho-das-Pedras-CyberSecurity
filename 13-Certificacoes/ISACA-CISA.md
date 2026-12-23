@@ -1,4 +1,4 @@
-# ISACA-CISA — Certified Information Systems Auditor
+# ISACA-CISA: Certified Information Systems Auditor
 
 [← Catálogo de certificações](README.md) · [Comparação por emissor](catalogo-por-emissor.md) · [Trilhas de carreira](../14-Roadmap/certificacoes-por-area.md)
 
@@ -26,24 +26,36 @@ Em regra, cinco anos de experiência aplicável, com possíveis dispensas previs
 
 O exame, o treinamento e a emissão da credencial podem ter condições distintas. Confirme na fonte: versão do programa, formato de avaliação, idiomas, modalidade, validade, renovação, taxas, impostos, retake, eventual treinamento obrigatório e documentação de experiência. Faça a inscrição exclusivamente pelos canais autorizados. Este guia não fixa valores nem duração de prova sem confirmação individual da edição.
 
-## Conteúdos a estudar
+## Conteúdos explicados e aplicação profissional
 
-Os temas são uma organização didática para preparação, não uma transcrição integral nem pesos oficiais de exame.
+### Auditoria
 
-1. **Processo de auditoria.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-2. **Governança e gestão de TI.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-3. **Aquisição e implementação.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-4. **Operações e resiliência.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-5. **Proteção de ativos.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
+estabeleça objetivo, critérios, escopo, riscos, população e amostra. Independência, evidência suficiente e rastreabilidade são fundamentais.
+
+### Governança e projetos
+
+avalie alinhamento entre objetivos de TI, responsabilidades, investimentos, mudanças e aceitação de sistemas. Diferencie requisito de controle efetivamente aplicado.
+
+### Operação e resiliência
+
+verifique capacidade, incidentes, acessos, backups e recuperação. Backup bem-sucedido não comprova restauração bem-sucedida.
+
+### Proteção de ativos
+
+examine acesso, classificação, segurança física e lógica, monitoramento e terceiros. Teste desenho e eficácia conforme critérios.
+
+### Caso comentado
+
+gestor apresenta política de revisão trimestral. Solicite evidências das revisões, amostre registros e verifique exceções; política não demonstra execução.
 
 ## Plano de estudo sugerido
 
 | Etapa | Conteúdo | Entrega |
 | --- | --- | --- |
-| 1 — Diagnóstico | Processo de auditoria; governança e gestão de TI | Mapa de lacunas com objetivos oficiais |
-| 2 — Consolidação | aquisição e implementação; operações e resiliência | Resumo de decisões e casos de uso |
-| 3 — Aplicação | operações e resiliência; proteção de ativos | Projeto de laboratório e revisão técnica |
-| 4 — Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
+| 1: Diagnóstico | Processo de auditoria; governança e gestão de TI | Mapa de lacunas com objetivos oficiais |
+| 2: Consolidação | aquisição e implementação; operações e resiliência | Resumo de decisões e casos de uso |
+| 3: Aplicação | operações e resiliência; proteção de ativos | Projeto de laboratório e revisão técnica |
+| 4: Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
 
 A duração depende do ponto de partida e do formato. Para uma prova prática, repita exercícios sem depender de instruções passo a passo; para uma prova de conhecimentos, explique a justificativa das escolhas em cenários novos. Não use dumps ou material protegido.
 
@@ -72,7 +84,7 @@ Essas opções podem ser complementares ou alternativas; não formam uma cadeia 
 
 ## Fontes oficiais e atualização
 
-- [Certified Information Systems Auditor — página ou catálogo oficial](https://www.isaca.org/credentialing/cisa)
+- [Certified Information Systems Auditor: página ou catálogo oficial](https://www.isaca.org/credentialing/cisa)
 - [Catálogo de ISACA](https://www.isaca.org/credentialing)
 - [Guia de escolha de certificações](como-escolher.md)
 

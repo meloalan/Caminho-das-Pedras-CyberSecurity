@@ -1,4 +1,4 @@
-# ISACA-CDPSE — Certified Data Privacy Solutions Engineer
+# ISACA-CDPSE: Certified Data Privacy Solutions Engineer
 
 [← Catálogo de certificações](README.md) · [Comparação por emissor](catalogo-por-emissor.md) · [Trilhas de carreira](../14-Roadmap/certificacoes-por-area.md)
 
@@ -26,23 +26,36 @@ Experiência profissional relevante exigida para emissão; conferir critérios a
 
 O exame, o treinamento e a emissão da credencial podem ter condições distintas. Confirme na fonte: versão do programa, formato de avaliação, idiomas, modalidade, validade, renovação, taxas, impostos, retake, eventual treinamento obrigatório e documentação de experiência. Faça a inscrição exclusivamente pelos canais autorizados. Este guia não fixa valores nem duração de prova sem confirmação individual da edição.
 
-## Conteúdos a estudar
+## Conteúdos explicados e aplicação profissional
 
-Os temas são uma organização didática para preparação, não uma transcrição integral nem pesos oficiais de exame.
+### Governança
 
-1. **Governança de privacidade.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-2. **Arquitetura de privacidade.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-3. **Ciclo de vida de dados.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-4. **Controles técnicos e avaliação de riscos.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
+converta finalidades, obrigações, direitos e políticas em requisitos técnicos. Determine responsáveis e bases aplicáveis com orientação jurídica quando necessária.
+
+### Arquitetura
+
+mapeie fluxos, minimize coleta, separe identidades e controle acesso. Pseudonimização reduz associação direta, mas não garante anonimização.
+
+### Ciclo de vida
+
+defina coleta, uso, compartilhamento, retenção, exclusão e tratamento de backups. Teste se políticas são aplicadas nos sistemas.
+
+### Avaliação
+
+identifique riscos de reidentificação, exposição e uso secundário. Valide evidências e documente decisões de engenharia.
+
+### Caso comentado
+
+aplicativo coleta nascimento completo quando só precisa confirmar maioridade. Reavalie finalidade e minimize dados; teste acesso e exclusão.
 
 ## Plano de estudo sugerido
 
 | Etapa | Conteúdo | Entrega |
 | --- | --- | --- |
-| 1 — Diagnóstico | Governança de privacidade; arquitetura de privacidade | Mapa de lacunas com objetivos oficiais |
-| 2 — Consolidação | ciclo de vida de dados; controles técnicos e avaliação de riscos | Resumo de decisões e casos de uso |
-| 3 — Aplicação | ciclo de vida de dados; controles técnicos e avaliação de riscos | Projeto de laboratório e revisão técnica |
-| 4 — Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
+| 1: Diagnóstico | Governança de privacidade; arquitetura de privacidade | Mapa de lacunas com objetivos oficiais |
+| 2: Consolidação | ciclo de vida de dados; controles técnicos e avaliação de riscos | Resumo de decisões e casos de uso |
+| 3: Aplicação | ciclo de vida de dados; controles técnicos e avaliação de riscos | Projeto de laboratório e revisão técnica |
+| 4: Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
 
 A duração depende do ponto de partida e do formato. Para uma prova prática, repita exercícios sem depender de instruções passo a passo; para uma prova de conhecimentos, explique a justificativa das escolhas em cenários novos. Não use dumps ou material protegido.
 
@@ -71,7 +84,7 @@ Essas opções podem ser complementares ou alternativas; não formam uma cadeia 
 
 ## Fontes oficiais e atualização
 
-- [Certified Data Privacy Solutions Engineer — página ou catálogo oficial](https://www.isaca.org/credentialing/cdpse)
+- [Certified Data Privacy Solutions Engineer: página ou catálogo oficial](https://www.isaca.org/credentialing/cdpse)
 - [Catálogo de ISACA](https://www.isaca.org/credentialing)
 - [Guia de escolha de certificações](como-escolher.md)
 

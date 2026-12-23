@@ -1,4 +1,4 @@
-# ISACA-CISM — Certified Information Security Manager
+# ISACA-CISM: Certified Information Security Manager
 
 [← Catálogo de certificações](README.md) · [Comparação por emissor](catalogo-por-emissor.md) · [Trilhas de carreira](../14-Roadmap/certificacoes-por-area.md)
 
@@ -26,23 +26,36 @@ Experiência relevante em gestão de segurança exigida para emissão; conferir 
 
 O exame, o treinamento e a emissão da credencial podem ter condições distintas. Confirme na fonte: versão do programa, formato de avaliação, idiomas, modalidade, validade, renovação, taxas, impostos, retake, eventual treinamento obrigatório e documentação de experiência. Faça a inscrição exclusivamente pelos canais autorizados. Este guia não fixa valores nem duração de prova sem confirmação individual da edição.
 
-## Conteúdos a estudar
+## Conteúdos explicados e aplicação profissional
 
-Os temas são uma organização didática para preparação, não uma transcrição integral nem pesos oficiais de exame.
+### Governança
 
-1. **Governança de segurança.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-2. **Gestão de risco.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-3. **Programa de segurança.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-4. **Gestão de incidentes.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
+alinhe estratégia a objetivos, responsabilidades, apetite e requisitos. Gestor comunica impacto e decisões, não apenas problemas técnicos.
+
+### Risco
+
+identifique ativos e cenários, avalie impacto e probabilidade, escolha tratamento e responsável. Aceitação cabe à autoridade apropriada.
+
+### Programa
+
+priorize iniciativas, orçamento, pessoas, fornecedores, controles e métricas. Diferencie indicador de atividade e de eficácia.
+
+### Incidentes
+
+defina papéis, escalonamento, comunicação, continuidade e aprendizado. Integre resposta técnica a decisões de negócio.
+
+### Caso comentado
+
+orçamento não permite corrigir todos os riscos. Priorize impacto e apetite, proponha compensações e apresente risco residual à governança.
 
 ## Plano de estudo sugerido
 
 | Etapa | Conteúdo | Entrega |
 | --- | --- | --- |
-| 1 — Diagnóstico | Governança de segurança; gestão de risco | Mapa de lacunas com objetivos oficiais |
-| 2 — Consolidação | programa de segurança; gestão de incidentes | Resumo de decisões e casos de uso |
-| 3 — Aplicação | programa de segurança; gestão de incidentes | Projeto de laboratório e revisão técnica |
-| 4 — Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
+| 1: Diagnóstico | Governança de segurança; gestão de risco | Mapa de lacunas com objetivos oficiais |
+| 2: Consolidação | programa de segurança; gestão de incidentes | Resumo de decisões e casos de uso |
+| 3: Aplicação | programa de segurança; gestão de incidentes | Projeto de laboratório e revisão técnica |
+| 4: Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
 
 A duração depende do ponto de partida e do formato. Para uma prova prática, repita exercícios sem depender de instruções passo a passo; para uma prova de conhecimentos, explique a justificativa das escolhas em cenários novos. Não use dumps ou material protegido.
 
@@ -71,7 +84,7 @@ Essas opções podem ser complementares ou alternativas; não formam uma cadeia 
 
 ## Fontes oficiais e atualização
 
-- [Certified Information Security Manager — página ou catálogo oficial](https://www.isaca.org/credentialing/cism)
+- [Certified Information Security Manager: página ou catálogo oficial](https://www.isaca.org/credentialing/cism)
 - [Catálogo de ISACA](https://www.isaca.org/credentialing)
 - [Guia de escolha de certificações](como-escolher.md)
 
