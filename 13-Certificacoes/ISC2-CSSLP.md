@@ -1,4 +1,4 @@
-# ISC2-CSSLP — Certified Secure Software Lifecycle Professional
+# ISC2-CSSLP: Certified Secure Software Lifecycle Professional
 
 [← Catálogo de certificações](README.md) · [Comparação por emissor](catalogo-por-emissor.md) · [Trilhas de carreira](../14-Roadmap/certificacoes-por-area.md)
 
@@ -26,27 +26,36 @@ Em regra, quatro anos em domínios pertinentes; verificar dispensas e Associate.
 
 O exame, o treinamento e a emissão da credencial podem ter condições distintas. Confirme na fonte: versão do programa, formato de avaliação, idiomas, modalidade, validade, renovação, taxas, impostos, retake, eventual treinamento obrigatório e documentação de experiência. Faça a inscrição exclusivamente pelos canais autorizados. Este guia não fixa valores nem duração de prova sem confirmação individual da edição.
 
-## Conteúdos a estudar
+## Conteúdos explicados e aplicação profissional
 
-Os temas são uma organização didática para preparação, não uma transcrição integral nem pesos oficiais de exame.
+### Requisitos e arquitetura
 
-1. **Conceitos de software seguro.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-2. **Requisitos.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-3. **Arquitetura.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-4. **Implementação.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-5. **Testes.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-6. **Gestão do ciclo de vida.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-7. **Implantação e operações.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-8. **Cadeia de suprimentos de software.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
+converta ameaças em critérios testáveis. Modele atores, dados, componentes e fronteiras; autorização define quais ações cada papel pode executar sobre cada recurso.
+
+### Implementação
+
+valide entradas, centralize autorização, use bibliotecas mantidas e não coloque segredos no código. Consultas parametrizadas separam dados de instruções; validação no navegador não substitui controle no servidor.
+
+### Testes
+
+SAST analisa código, DAST observa aplicação em execução, SCA identifica dependências e licenças. Resultados precisam de contexto, revisão manual e testes de regressão.
+
+### Ciclo de vida
+
+controle mudanças, procedência de artefatos, dependências, implantação, rollback e resposta a vulnerabilidades. Defina responsável por correções após lançamento.
+
+### Caso comentado
+
+API permite leitura de registros alheios ao trocar identificador. Implemente autorização por objeto no servidor e teste acessos permitidos e negados. Ocultar identificador não resolve.
 
 ## Plano de estudo sugerido
 
 | Etapa | Conteúdo | Entrega |
 | --- | --- | --- |
-| 1 — Diagnóstico | Conceitos de software seguro; requisitos | Mapa de lacunas com objetivos oficiais |
-| 2 — Consolidação | arquitetura; implementação; testes; gestão do ciclo de vida; implantação e operações | Resumo de decisões e casos de uso |
-| 3 — Aplicação | implantação e operações; cadeia de suprimentos de software | Projeto de laboratório e revisão técnica |
-| 4 — Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
+| 1: Diagnóstico | Conceitos de software seguro; requisitos | Mapa de lacunas com objetivos oficiais |
+| 2: Consolidação | arquitetura; implementação; testes; gestão do ciclo de vida; implantação e operações | Resumo de decisões e casos de uso |
+| 3: Aplicação | implantação e operações; cadeia de suprimentos de software | Projeto de laboratório e revisão técnica |
+| 4: Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
 
 A duração depende do ponto de partida e do formato. Para uma prova prática, repita exercícios sem depender de instruções passo a passo; para uma prova de conhecimentos, explique a justificativa das escolhas em cenários novos. Não use dumps ou material protegido.
 
@@ -75,7 +84,7 @@ Essas opções podem ser complementares ou alternativas; não formam uma cadeia 
 
 ## Fontes oficiais e atualização
 
-- [Certified Secure Software Lifecycle Professional — página ou catálogo oficial](https://www.isc2.org/certifications/csslp)
+- [Certified Secure Software Lifecycle Professional: página ou catálogo oficial](https://www.isc2.org/certifications/csslp)
 - [Catálogo de ISC2](https://www.isc2.org/certifications)
 - [Guia de escolha de certificações](como-escolher.md)
 

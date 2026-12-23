@@ -1,4 +1,4 @@
-# ISC2-SSCP — Systems Security Certified Practitioner
+# ISC2-SSCP: Systems Security Certified Practitioner
 
 [← Catálogo de certificações](README.md) · [Comparação por emissor](catalogo-por-emissor.md) · [Trilhas de carreira](../14-Roadmap/certificacoes-por-area.md)
 
@@ -26,26 +26,32 @@ Em regra, um ano de experiência em domínio SSCP; verificar alternativas de for
 
 O exame, o treinamento e a emissão da credencial podem ter condições distintas. Confirme na fonte: versão do programa, formato de avaliação, idiomas, modalidade, validade, renovação, taxas, impostos, retake, eventual treinamento obrigatório e documentação de experiência. Faça a inscrição exclusivamente pelos canais autorizados. Este guia não fixa valores nem duração de prova sem confirmação individual da edição.
 
-## Conteúdos a estudar
+## Conteúdos explicados e aplicação profissional
 
-Os temas são uma organização didática para preparação, não uma transcrição integral nem pesos oficiais de exame.
+### Administração de segurança
 
-1. **Administração de segurança e controles.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-2. **Identidade, autenticação e autorização.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-3. **Risco e monitoramento.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-4. **Incidentes e recuperação.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-5. **Criptografia.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-6. **Redes e comunicações.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-7. **Segurança de sistemas e aplicações.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
+transforme políticas em configurações verificáveis. Menor privilégio requer grupos, permissões e revisões de acesso; hardening reduz serviços desnecessários e uma baseline permite detectar desvios.
+
+### Identidade e criptografia
+
+autenticação confirma identidade, autorização limita ações e auditoria registra uso. Hash verifica integridade com referência confiável, criptografia protege confidencialidade e assinatura digital verifica origem e integridade.
+
+### Risco e monitoramento
+
+priorize correções conforme criticidade, exposição e impacto. Correlacione logs de autenticação e mudanças administrativas; diferencie firewall, IDS, IPS e EDR.
+
+### Caso comentado
+
+conta de serviço tem privilégio administrativo global. Restrinja operações ao necessário, teste o funcionamento, registre mudança e monitore falhas. Trocar senha não corrige privilégio excessivo.
 
 ## Plano de estudo sugerido
 
 | Etapa | Conteúdo | Entrega |
 | --- | --- | --- |
-| 1 — Diagnóstico | Administração de segurança e controles; identidade, autenticação e autorização | Mapa de lacunas com objetivos oficiais |
-| 2 — Consolidação | risco e monitoramento; incidentes e recuperação; criptografia; redes e comunicações | Resumo de decisões e casos de uso |
-| 3 — Aplicação | redes e comunicações; segurança de sistemas e aplicações | Projeto de laboratório e revisão técnica |
-| 4 — Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
+| 1: Diagnóstico | Administração de segurança e controles; identidade, autenticação e autorização | Mapa de lacunas com objetivos oficiais |
+| 2: Consolidação | risco e monitoramento; incidentes e recuperação; criptografia; redes e comunicações | Resumo de decisões e casos de uso |
+| 3: Aplicação | redes e comunicações; segurança de sistemas e aplicações | Projeto de laboratório e revisão técnica |
+| 4: Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
 
 A duração depende do ponto de partida e do formato. Para uma prova prática, repita exercícios sem depender de instruções passo a passo; para uma prova de conhecimentos, explique a justificativa das escolhas em cenários novos. Não use dumps ou material protegido.
 
@@ -74,7 +80,7 @@ Essas opções podem ser complementares ou alternativas; não formam uma cadeia 
 
 ## Fontes oficiais e atualização
 
-- [Systems Security Certified Practitioner — página ou catálogo oficial](https://www.isc2.org/certifications/sscp)
+- [Systems Security Certified Practitioner: página ou catálogo oficial](https://www.isc2.org/certifications/sscp)
 - [Catálogo de ISC2](https://www.isc2.org/certifications)
 - [Guia de escolha de certificações](como-escolher.md)
 

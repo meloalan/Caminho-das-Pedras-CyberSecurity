@@ -1,4 +1,4 @@
-# ISC2-CISSP — Certified Information Systems Security Professional
+# ISC2-CISSP: Certified Information Systems Security Professional
 
 [← Catálogo de certificações](README.md) · [Comparação por emissor](catalogo-por-emissor.md) · [Trilhas de carreira](../14-Roadmap/certificacoes-por-area.md)
 
@@ -26,27 +26,40 @@ Em regra, cinco anos em pelo menos dois domínios; pode haver redução de um an
 
 O exame, o treinamento e a emissão da credencial podem ter condições distintas. Confirme na fonte: versão do programa, formato de avaliação, idiomas, modalidade, validade, renovação, taxas, impostos, retake, eventual treinamento obrigatório e documentação de experiência. Faça a inscrição exclusivamente pelos canais autorizados. Este guia não fixa valores nem duração de prova sem confirmação individual da edição.
 
-## Conteúdos a estudar
+## Conteúdos explicados e aplicação profissional
 
-Os temas são uma organização didática para preparação, não uma transcrição integral nem pesos oficiais de exame.
+### Risco e governança
 
-1. **Risco e governança.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-2. **Segurança de ativos.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-3. **Arquitetura e engenharia.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-4. **Redes e comunicações.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-5. **IAM.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-6. **Avaliação e testes.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-7. **Operações.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-8. **Desenvolvimento seguro.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
+determine contexto, proprietário do risco, impacto, obrigações e apetite antes de escolher controles. Risco inerente é avaliado sem considerar controles; residual considera controles existentes. Aceitação cabe à autoridade apropriada.
+
+### Segurança de ativos
+
+inventarie dados e sistemas, atribua responsáveis, classifique informações e estabeleça retenção, manuseio e descarte. Criptografia de disco não impede divulgação por usuário autorizado.
+
+### Arquitetura e engenharia
+
+modele fronteiras de confiança, falhas, isolamento, criptografia e disponibilidade. Defesa em profundidade evita depender de barreira única. Bell-LaPadula enfatiza confidencialidade; Biba, integridade.
+
+### Redes e IAM
+
+segmentação controla caminhos de comunicação; autenticação e autorização controlam acesso. SSO exige proteção do provedor de identidade. Use MFA, privilégio temporário e revisão de acesso.
+
+### Avaliação, operações e desenvolvimento
+
+teste desenho e eficácia de controles. Inclua monitoramento, recuperação testada, resposta a incidentes, requisitos de segurança e threat modeling desde o início do SDLC.
+
+### Caso comentado
+
+empresa quer comprar ferramenta antes de identificar riscos. Primeiro entenda ativos, requisitos e lacunas; depois compare alternativas, custo, impacto e risco residual.
 
 ## Plano de estudo sugerido
 
 | Etapa | Conteúdo | Entrega |
 | --- | --- | --- |
-| 1 — Diagnóstico | Risco e governança; segurança de ativos | Mapa de lacunas com objetivos oficiais |
-| 2 — Consolidação | arquitetura e engenharia; redes e comunicações; IAM; avaliação e testes; operações | Resumo de decisões e casos de uso |
-| 3 — Aplicação | operações; desenvolvimento seguro | Projeto de laboratório e revisão técnica |
-| 4 — Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
+| 1: Diagnóstico | Risco e governança; segurança de ativos | Mapa de lacunas com objetivos oficiais |
+| 2: Consolidação | arquitetura e engenharia; redes e comunicações; IAM; avaliação e testes; operações | Resumo de decisões e casos de uso |
+| 3: Aplicação | operações; desenvolvimento seguro | Projeto de laboratório e revisão técnica |
+| 4: Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
 
 A duração depende do ponto de partida e do formato. Para uma prova prática, repita exercícios sem depender de instruções passo a passo; para uma prova de conhecimentos, explique a justificativa das escolhas em cenários novos. Não use dumps ou material protegido.
 
@@ -75,7 +88,7 @@ Essas opções podem ser complementares ou alternativas; não formam uma cadeia 
 
 ## Fontes oficiais e atualização
 
-- [Certified Information Systems Security Professional — página ou catálogo oficial](https://www.isc2.org/certifications/cissp)
+- [Certified Information Systems Security Professional: página ou catálogo oficial](https://www.isc2.org/certifications/cissp)
 - [Catálogo de ISC2](https://www.isc2.org/certifications)
 - [Guia de escolha de certificações](como-escolher.md)
 

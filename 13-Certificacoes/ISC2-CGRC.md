@@ -1,4 +1,4 @@
-# ISC2-CGRC — Certified in Governance, Risk and Compliance
+# ISC2-CGRC: Certified in Governance, Risk and Compliance
 
 [← Catálogo de certificações](README.md) · [Comparação por emissor](catalogo-por-emissor.md) · [Trilhas de carreira](../14-Roadmap/certificacoes-por-area.md)
 
@@ -26,26 +26,36 @@ Em regra, dois anos de experiência relevante; consulte Associate e regras de co
 
 O exame, o treinamento e a emissão da credencial podem ter condições distintas. Confirme na fonte: versão do programa, formato de avaliação, idiomas, modalidade, validade, renovação, taxas, impostos, retake, eventual treinamento obrigatório e documentação de experiência. Faça a inscrição exclusivamente pelos canais autorizados. Este guia não fixa valores nem duração de prova sem confirmação individual da edição.
 
-## Conteúdos a estudar
+## Conteúdos explicados e aplicação profissional
 
-Os temas são uma organização didática para preparação, não uma transcrição integral nem pesos oficiais de exame.
+### Governança e categorização
 
-1. **Governança e contexto.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-2. **Escopo e categorização de sistemas.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-3. **Seleção de controles.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-4. **Implementação.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-5. **Avaliação.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-6. **Autorização.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
-7. **Monitoramento contínuo.** Estude o conceito, sua relação com os demais tópicos e como identificar evidência de aplicação. Registre um cenário em que a escolha de controle ou procedimento muda conforme o risco.
+delimite sistema, fronteiras, proprietários, dados e impacto de perda de confidencialidade, integridade ou disponibilidade. A categorização orienta profundidade dos controles.
+
+### Seleção e implementação
+
+escolha controles conforme requisitos e riscos, adapte parâmetros e documente responsáveis. Controle herdado de fornecedor ainda exige conhecer cobertura e responsabilidades.
+
+### Avaliação
+
+diferencie desenho de eficácia operacional. Política assinada demonstra existência da regra, não que revisões ocorreram. Examine registros, entrevistas e testes amostrais.
+
+### Autorização e monitoramento
+
+registre risco residual, ações, prazos e autoridade. Monitore mudanças e exceções para reavaliar decisões. CGRC inclui gestão de risco de sistemas e estruturas de autorização, não apenas ISO 27001.
+
+### Caso comentado
+
+controle obrigatório falha em teste. Documente requisito, condição, impacto, compensações e plano. Não declare conformidade nem aceite risco sem autoridade.
 
 ## Plano de estudo sugerido
 
 | Etapa | Conteúdo | Entrega |
 | --- | --- | --- |
-| 1 — Diagnóstico | Governança e contexto; escopo e categorização de sistemas | Mapa de lacunas com objetivos oficiais |
-| 2 — Consolidação | seleção de controles; implementação; avaliação; autorização | Resumo de decisões e casos de uso |
-| 3 — Aplicação | autorização; monitoramento contínuo | Projeto de laboratório e revisão técnica |
-| 4 — Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
+| 1: Diagnóstico | Governança e contexto; escopo e categorização de sistemas | Mapa de lacunas com objetivos oficiais |
+| 2: Consolidação | seleção de controles; implementação; avaliação; autorização | Resumo de decisões e casos de uso |
+| 3: Aplicação | autorização; monitoramento contínuo | Projeto de laboratório e revisão técnica |
+| 4: Preparação final | Simulados autorais, revisão de lacunas e condições do exame | Diário de erros, checklist e nova avaliação |
 
 A duração depende do ponto de partida e do formato. Para uma prova prática, repita exercícios sem depender de instruções passo a passo; para uma prova de conhecimentos, explique a justificativa das escolhas em cenários novos. Não use dumps ou material protegido.
 
@@ -74,7 +84,7 @@ Essas opções podem ser complementares ou alternativas; não formam uma cadeia 
 
 ## Fontes oficiais e atualização
 
-- [Certified in Governance, Risk and Compliance — página ou catálogo oficial](https://www.isc2.org/certifications/cgrc)
+- [Certified in Governance, Risk and Compliance: página ou catálogo oficial](https://www.isc2.org/certifications/cgrc)
 - [Catálogo de ISC2](https://www.isc2.org/certifications)
 - [Guia de escolha de certificações](como-escolher.md)
 
